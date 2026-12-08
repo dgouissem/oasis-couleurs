@@ -1,0 +1,6 @@
+/*
+ * Surcharges RTL pour la version arabe.
+ * WordPress charge ce fichier en plus de style.css quand la langue
+ * active s'écrit de droite à gauche (is_rtl()), via locale_stylesheet().
+ * Les ajustements détaillés (menus, boutons, icônes, formulaires) arrivent à l'étape 2.
+ */
