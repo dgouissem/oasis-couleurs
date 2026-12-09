@@ -76,7 +76,7 @@ Codes courts (bloc « Code court ») : `[pcc_quote_form]`, `[pcc_contact_form]`,
   administrateur ou un éditeur, toujours en téléchargement (jamais affichés).
 - Recommandé en production : stocker ces fichiers **hors du dossier `www`** en ajoutant
   dans `wp-config.php` : `define( 'PCC_PRIVATE_DIR', '/homez.xxx/votrecompte/pcc-private' );`
-  (chemin exact à confirmer à l'étape 4).
+  (chemin exact : [mise en ligne, § 7.3](deploiement-ovhcloud.md#73-pièces-jointes-des-devis-hors-de-www-recommandé)).
 - Seuls les administrateurs et éditeurs voient les demandes (capacités dédiées).
 
 ### RGPD

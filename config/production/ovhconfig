@@ -1,0 +1,8 @@
+; .ovhconfig – environnement PHP de l'hébergement OVHcloud.
+; À envoyer à la racine de l'hébergement (à côté du dossier www) sous le nom « .ovhconfig ».
+; Référence : https://docs.ovhcloud.com/fr/guides/web-cloud/web-hosting/configure-your-web-hosting
+app.engine=php
+app.engine.version=8.4
+http.firewall=none
+environment=production
+container.image=stable64

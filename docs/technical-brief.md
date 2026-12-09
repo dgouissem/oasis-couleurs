@@ -23,6 +23,9 @@ des thèmes et extensions) ; elles seront re-vérifiées au moment de l'installa
 | SEO | The SEO Framework (gratuit) | GPL | 5.2.3 | Non |
 | Formulaires + anti-spam | Développés dans `printing-company-core` | GPLv2+ | — | Non |
 | Sauvegardes / migration | UpdraftPlus (gratuit) | GPLv3+ | 1.26.16 | Non |
+| Envoi des e-mails (SMTP) | FluentSMTP (gratuit, sans version payante) — choisi à l'étape 4 | open source, compatible GPL (exigé par wordpress.org) | 2.5.0 | Non |
+| Remplacement d'adresses sans ligne de commande | Better Search Replace (gratuit), seulement pendant la migration | open source, compatible GPL | 1.4.11 | Non |
+| Transfert de fichiers | FileZilla Client | GPLv2+ | — | Non |
 | Polices | Polices libres auto-hébergées (licence SIL OFL) | OFL 1.1 | — | Non |
 
 ## 2. Thème parent : GeneratePress (gratuit)
@@ -123,14 +126,23 @@ reste dans l'extension métier.
 - **Payant (non nécessaire)** : sauvegarde avant mise à jour, SFTP, sauvegardes
   incrémentales, etc.
 - Complété par les sauvegardes de l'hébergement OVHcloud et par des exports
-  manuels de la base (phpMyAdmin), détaillés à l'étape 4.
+  manuels de la base (phpMyAdmin) : voir [sauvegarde et maintenance](sauvegarde-et-maintenance.md).
+- La mise en ligne initiale n'utilise pas UpdraftPlus : `scripts/prepare-ovh.sh`
+  remplace les adresses avec WP-CLI (`wp search-replace`, compatible données
+  sérialisées) ; Better Search Replace (gratuit, open source) sert de solution
+  sans ligne de commande. Voir [mise en ligne](deploiement-ovhcloud.md).
 
 ## 8. E-mails
 
 Les notifications utilisent `wp_mail()`. En local, elles sont capturées par
 Mailpit (rien ne part réellement). En production, l'envoi passera par la
-messagerie OVHcloud en SMTP ; l'extension SMTP gratuite sera choisie et
-vérifiée à l'étape 4.
+messagerie OVHcloud en SMTP (`smtp.mail.ovh.net`, port 465 SSL) avec
+**FluentSMTP** (open source, entièrement gratuite, sans version payante, testée
+jusqu'à WordPress 7.2, version 2.5.0 en décembre 2026). Les identifiants SMTP
+sont lus dans `wp-config.php` (constantes `FLUENTMAIL_SMTP_USERNAME` /
+`FLUENTMAIL_SMTP_PASSWORD`), jamais stockés en base. WP Mail SMTP (version
+gratuite d'un produit payant) reste un plan B. Voir
+[mise en ligne, § 9.4](deploiement-ovhcloud.md#94-notifications-e-mail-fluentsmtp).
 
 ## 9. Polices et identité visuelle
 
