@@ -16,6 +16,7 @@ uniquement avec des outils gratuits et libres, hébergé sur OVHcloud.
 | `docs/` | Documentation technique et guides |
 | `assets/brand/` | Logo et palette de couleurs |
 | `config/`, `scripts/`, `docker-compose.yml` | Environnement de développement local |
+| `tests/`, `tools/` | Tests sans WordPress, outils de traduction |
 
 Le cœur WordPress, le thème parent et les extensions tierces ne sont pas
 versionnés : ils sont installés à part et ne sont jamais modifiés.
@@ -35,13 +36,14 @@ Puis ouvrir http://localhost:8080. Détails et alternative XAMPP :
 
 - [Note technique : choix des outils et licences](docs/technical-brief.md)
 - [Installation locale (Docker ou XAMPP)](docs/local-setup.md)
+- [Extension métier et thème enfant : fonctionnement, administration, tests](docs/plugin-and-theme.md)
 - À venir : guide de déploiement OVHcloud + FileZilla, sauvegardes et
   maintenance, guide d'administration.
 
 ## Avancement
 
-1. ✅ Fondations : dépôt, environnement local, choix des outils (ce lot)
-2. ⏳ Extension `printing-company-core` et thème enfant
+1. ✅ Fondations : dépôt, environnement local, choix des outils
+2. ✅ Extension `printing-company-core` et thème enfant
 3. ⏳ Contenus FR / EN / AR et SEO
 4. ⏳ Déploiement OVHcloud et documentation de maintenance
 

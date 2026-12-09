@@ -1,0 +1,13 @@
+/*
+ * Block editor styles: same fonts, colours and sections as the public site.
+ * (theme.css is loaded before this file; the Customizer colours apply on the public site.)
+ */
+.editor-styles-wrapper {
+	font-family: var(--oc-font);
+	color: var(--oc-black);
+}
+
+.editor-styles-wrapper:lang(ar),
+.rtl .editor-styles-wrapper {
+	font-family: var(--oc-font-ar);
+}

@@ -1,10 +1,10 @@
 /*
 Theme Name:   Oasis Couleurs
 Theme URI:    https://oasiscouleurs.com
-Description:  Thème enfant d'Oasis Couleurs (Design & Print) basé sur GeneratePress. Couleurs de marque CMJN, prise en charge FR / EN / AR (RTL).
+Description:  Thème enfant d'Oasis Couleurs (Design & Print) basé sur GeneratePress. Couleurs de marque CMJN modifiables, logo provisoire, sélecteur de langue, sections prêtes à l'emploi (compositions de blocs), prise en charge FR / EN / AR (RTL).
 Author:       Oasis Couleurs
 Template:     generatepress
-Version:      0.1.0
+Version:      0.2.0
 Requires at least: 6.8
 Requires PHP: 8.1
 License:      GNU General Public License v2 or later
@@ -14,16 +14,7 @@ Domain Path:  /languages
 */
 
 /*
- * Palette de marque, relevée sur le logo (palmiers CMJN).
- * Valeurs par défaut uniquement : elles deviendront modifiables
- * depuis l'administration à l'étape 2 (Personnaliser > Couleurs).
+ * Theme styles live in assets/css/ (fonts.css, theme.css, rtl.css, editor.css).
+ * Brand colours are editable in Appearance > Customize > Oasis Couleurs.
+ * Small custom tweaks can be added below or in Customize > Additional CSS.
  */
-:root {
-	--oc-cyan: #08a2ed;
-	--oc-magenta: #f50683;
-	--oc-yellow: #fad20f;
-	--oc-black: #111111;
-	--oc-white: #ffffff;
-	--oc-neutral-100: #f6f6f4;
-	--oc-neutral-700: #3d3d3d;
-}

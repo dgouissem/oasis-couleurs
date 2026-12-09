@@ -37,6 +37,10 @@ echo "→ Extensions libres retenues (voir docs/technical-brief.md)"
 wp plugin install polylang autodescription updraftplus --activate
 wp plugin activate printing-company-core || true
 
+echo "→ Contenus initiaux (8 services, catégories, pages Devis et Contact) + démonstration signalée"
+wp pcc seed || true
+wp option update blogdescription "Donnez vie à vos idées, imprimez vos couleurs."
+
 echo "→ Réglages de base"
 wp rewrite structure '/%postname%/' --hard
 wp option update blog_public 0   # pas d'indexation en local

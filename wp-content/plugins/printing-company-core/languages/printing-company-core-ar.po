@@ -1,0 +1,975 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: printing-company-core\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"X-Domain: printing-company-core\n"
+
+#: includes/class-dashboard.php:34 includes/class-dashboard.php:35
+msgid "Oasis Couleurs"
+msgstr "Oasis Couleurs"
+
+#: includes/class-dashboard.php:42 includes/class-dashboard.php:42
+msgid "Dashboard"
+msgstr "لوحة التحكم"
+
+#: includes/class-dashboard.php:87
+msgid "Requests received"
+msgstr ""
+
+#: includes/class-dashboard.php:88
+msgid "New"
+msgstr ""
+
+#: includes/class-dashboard.php:89
+msgid "In progress"
+msgstr ""
+
+#: includes/class-dashboard.php:90
+msgid "On hold"
+msgstr ""
+
+#: includes/class-dashboard.php:99
+msgid "Latest requests"
+msgstr ""
+
+#: includes/class-dashboard.php:102 includes/class-post-types.php:155
+msgid "No request yet."
+msgstr ""
+
+#: includes/class-dashboard.php:105 includes/class-post-types.php:150 includes/class-quotes-admin.php:61
+msgid "Request"
+msgstr "طلب"
+
+#: includes/class-dashboard.php:105 includes/class-quotes-admin.php:62 includes/class-quotes-admin.php:309
+msgid "Status"
+msgstr "الحالة"
+
+#: includes/class-dashboard.php:105 includes/class-privacy.php:89 includes/class-quotes-admin.php:66
+msgid "Received"
+msgstr "تاريخ الاستلام"
+
+#: includes/class-dashboard.php:116
+msgid "All requests"
+msgstr ""
+
+#: includes/class-dashboard.php:123
+msgid "Oasis Couleurs – Dashboard"
+msgstr ""
+
+#: includes/class-dashboard.php:126
+msgid "Demonstration content is visible on the public site. Hide it or delete it before the final launch."
+msgstr ""
+
+#: includes/class-dashboard.php:126
+msgid "Manage demonstration content"
+msgstr ""
+
+#: includes/class-dashboard.php:132
+msgid "Quick access"
+msgstr ""
+
+#: includes/class-dashboard.php:134 includes/class-post-types.php:86
+msgid "Services"
+msgstr "خدماتنا"
+
+#: includes/class-dashboard.php:135 includes/class-post-types.php:101
+msgid "Products"
+msgstr "منتجاتنا"
+
+#: includes/class-dashboard.php:136 includes/class-post-types.php:118
+msgid "Portfolio"
+msgstr "أعمالنا"
+
+#: includes/class-dashboard.php:137 includes/class-post-types.php:133
+msgid "Testimonials"
+msgstr "آراء العملاء"
+
+#: includes/class-dashboard.php:141
+msgid "Manage"
+msgstr ""
+
+#: includes/class-dashboard.php:142
+msgid "Add"
+msgstr ""
+
+#: includes/class-dashboard.php:145
+msgid "Contact details and settings"
+msgstr ""
+
+#: includes/class-dashboard.php:145 includes/class-quotes-admin.php:173
+msgid "Open"
+msgstr ""
+
+#: includes/class-dashboard.php:146
+msgid "Logo, colours and menus"
+msgstr ""
+
+#: includes/class-dashboard.php:146
+msgid "Customise"
+msgstr ""
+
+#: includes/class-dashboard.php:159
+msgid "public email"
+msgstr ""
+
+#: includes/class-dashboard.php:160
+msgid "phone"
+msgstr ""
+
+#: includes/class-dashboard.php:161
+msgid "address"
+msgstr ""
+
+#: includes/class-dashboard.php:162
+msgid "opening hours"
+msgstr ""
+
+#: includes/class-dashboard.php:174
+msgid "quote request page"
+msgstr ""
+
+#: includes/class-dashboard.php:178
+msgid "To be completed (hidden on the site until then): %s."
+msgstr ""
+
+#: includes/class-dashboard.php:178 includes/class-settings.php:111 includes/class-settings.php:111
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: includes/class-dashboard.php:189
+msgid "Oasis Couleurs – Requests"
+msgstr ""
+
+#: includes/class-demo.php:95 includes/class-demo.php:325 includes/class-fields.php:38
+msgid "Demonstration content"
+msgstr "محتوى توضيحي"
+
+#: includes/class-demo.php:95
+msgid "Demo content"
+msgstr ""
+
+#: includes/class-demo.php:104
+msgid "Initial and demonstration content"
+msgstr ""
+
+#: includes/class-demo.php:109
+msgid "Done."
+msgstr ""
+
+#: includes/class-demo.php:112
+msgid "The import creates the 8 services and the categories described in the specification (initial content, ready to publish), plus example products, portfolio projects and testimonials flagged as demonstration content. Running it again never creates duplicates."
+msgstr ""
+
+#: includes/class-demo.php:113
+msgid "Demonstration items carry a \"Demonstration content\" label in the lists. Portfolio projects show \"Presentation example – demonstration project\" and testimonials show \"Example testimonial – to be replaced with an authentic client review\" on the public site."
+msgstr ""
+
+#: includes/class-demo.php:116
+msgid "%d demonstration item."
+msgid_plural "%d demonstration items."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-demo.php:117
+msgid "Currently visible on the public site."
+msgstr ""
+
+#: includes/class-demo.php:117
+msgid "Currently hidden from the public site."
+msgstr ""
+
+#: includes/class-demo.php:120
+msgid "Import initial and demonstration content"
+msgstr ""
+
+#: includes/class-demo.php:121
+msgid "Hide demonstration content"
+msgstr ""
+
+#: includes/class-demo.php:121 includes/class-settings.php:132
+msgid "Show demonstration content"
+msgstr ""
+
+#: includes/class-demo.php:122
+msgid "Delete demonstration content permanently"
+msgstr ""
+
+#: includes/class-demo.php:129
+msgid "Delete all demonstration content permanently?"
+msgstr ""
+
+#: includes/class-demo.php:143
+msgid "Not allowed."
+msgstr ""
+
+#: includes/class-demo.php:313 includes/class-demo.php:337
+msgid "Demo"
+msgstr "توضيحي"
+
+#: includes/class-fields.php:40
+msgid "Fictitious example. Hidden from the public site when demonstration content is switched off (Oasis Couleurs > Settings)."
+msgstr ""
+
+#: includes/class-fields.php:42
+msgid "One item per line. Use \"Label: value\" to show a value, e.g. \"Paper: 350 g coated\". Items still in [brackets] are not shown publicly."
+msgstr ""
+
+#: includes/class-fields.php:47 includes/class-fields.php:74 includes/class-frontend.php:146
+msgid "Features"
+msgstr "المواصفات"
+
+#: includes/class-fields.php:52 includes/class-frontend.php:147
+msgid "Available options"
+msgstr "الخيارات المتاحة"
+
+#: includes/class-fields.php:57 includes/class-frontend.php:137
+msgid "Indicative lead time"
+msgstr "المدة التقديرية"
+
+#: includes/class-fields.php:59
+msgid "Leave empty or \"[Lead time to be confirmed]\" to hide it."
+msgstr ""
+
+#: includes/class-fields.php:62 includes/class-fields.php:84 includes/class-frontend.php:133
+msgid "Price"
+msgstr "السعر"
+
+#: includes/class-fields.php:64 includes/class-fields.php:86
+msgid "Official price only. Empty shows \"Price on request\"."
+msgstr ""
+
+#: includes/class-fields.php:67 includes/class-fields.php:94 includes/class-fields.php:110
+msgid "Image gallery"
+msgstr ""
+
+#: includes/class-fields.php:79 includes/class-frontend.php:147
+msgid "Customisable options"
+msgstr "خيارات التخصيص"
+
+#: includes/class-fields.php:89 includes/class-fields.php:106
+msgid "Related service"
+msgstr ""
+
+#: includes/class-fields.php:91
+msgid "Preselected in the quote form."
+msgstr ""
+
+#: includes/class-fields.php:101
+msgid "Client (optional)"
+msgstr ""
+
+#: includes/class-fields.php:103
+msgid "Only with the client's agreement."
+msgstr ""
+
+#: includes/class-fields.php:117 includes/class-forms.php:94
+msgid "Company"
+msgstr "الشركة"
+
+#: includes/class-fields.php:121
+msgid "Date"
+msgstr ""
+
+#: includes/class-fields.php:125
+msgid "Rating (optional)"
+msgstr ""
+
+#: includes/class-fields.php:129
+msgid "The client has authorised publication"
+msgstr ""
+
+#: includes/class-fields.php:131
+msgid "Required: a testimonial without this authorisation is never displayed."
+msgstr ""
+
+#: includes/class-fields.php:195
+msgid "Details"
+msgstr ""
+
+#: includes/class-fields.php:209
+msgid "replace it with real content before the final launch."
+msgstr ""
+
+#: includes/class-fields.php:212
+msgid "Short description: use the \"Excerpt\" panel. Detailed description: the main editor."
+msgstr ""
+
+#: includes/class-fields.php:215
+msgid "Title = client name. Main editor = testimonial text. Featured image = optional photo."
+msgstr ""
+
+#: includes/class-fields.php:228
+msgid "To be completed: not shown on the public site."
+msgstr ""
+
+#: includes/class-fields.php:257
+msgid "No rating"
+msgstr ""
+
+#: includes/class-fields.php:290
+msgid "Choose images"
+msgstr ""
+
+#: includes/class-fields.php:291
+msgid "Remove all"
+msgstr ""
+
+#: includes/class-fields.php:343
+msgid "Use these images"
+msgstr ""
+
+#: includes/class-forms.php:48
+msgid "Name"
+msgstr "الاسم"
+
+#: includes/class-forms.php:55 includes/class-forms.php:101
+msgid "Email address"
+msgstr "البريد الإلكتروني"
+
+#: includes/class-forms.php:62
+msgid "Subject"
+msgstr "الموضوع"
+
+#: includes/class-forms.php:68
+msgid "Message"
+msgstr "الرسالة"
+
+#: includes/class-forms.php:78
+msgid "Last name"
+msgstr "اسم العائلة"
+
+#: includes/class-forms.php:86
+msgid "First name"
+msgstr "الاسم الأول"
+
+#: includes/class-forms.php:109
+msgid "Phone number"
+msgstr "رقم الهاتف"
+
+#: includes/class-forms.php:116
+msgid "Country"
+msgstr "البلد"
+
+#: includes/class-forms.php:123
+msgid "Preferred response language"
+msgstr "لغة الرد المفضلة"
+
+#: includes/class-forms.php:128
+msgid "Service required"
+msgstr "الخدمة المطلوبة"
+
+#: includes/class-forms.php:134
+msgid "Product or printed material"
+msgstr "المنتج أو المادة المطبوعة"
+
+#: includes/class-forms.php:139
+msgid "Format and dimensions"
+msgstr "المقاس والأبعاد"
+
+#: includes/class-forms.php:145
+msgid "Quantity"
+msgstr "الكمية"
+
+#: includes/class-forms.php:151
+msgid "Material"
+msgstr "المادة"
+
+#: includes/class-forms.php:157
+msgid "Finish"
+msgstr "التشطيب"
+
+#: includes/class-forms.php:163
+msgid "Required deadline"
+msgstr "الموعد المطلوب"
+
+#: includes/class-forms.php:169
+msgid "Project description"
+msgstr "وصف المشروع"
+
+#: includes/class-forms.php:212
+msgid "Thank you for your message. We have received your enquiry."
+msgstr "شكراً على رسالتكم. لقد استلمنا طلبكم."
+
+#: includes/class-forms.php:213
+msgid "Thank you for your enquiry! Your project details have been successfully submitted. Our team can review the information provided and contact you using the details supplied."
+msgstr "شكراً على طلبكم! تم إرسال تفاصيل مشروعكم بنجاح. سيطّلع فريقنا على المعلومات المقدمة ويتواصل معكم عبر بيانات الاتصال التي زودتمونا بها."
+
+#: includes/class-forms.php:244
+msgid "Your request could not be submitted. Please check the required fields and try again."
+msgstr "تعذّر إرسال طلبكم. يرجى التحقق من الحقول الإلزامية والمحاولة مرة أخرى."
+
+#: includes/class-forms.php:268
+msgid "Fields marked <span aria-hidden=\"true\">*</span> are required."
+msgstr "الحقول المميزة بـ <span aria-hidden=\"true\">*</span> إلزامية."
+
+#: includes/class-forms.php:272
+msgid "Your details"
+msgstr "معلوماتكم"
+
+#: includes/class-forms.php:273
+msgid "Your project"
+msgstr "معلومات المشروع"
+
+#: includes/class-forms.php:299
+msgid "Send My Message"
+msgstr "أرسلوا رسالتكم"
+
+#: includes/class-forms.php:299
+msgid "Submit My Request"
+msgstr "أرسلوا طلبكم"
+
+#: includes/class-forms.php:336 includes/class-settings.php:215
+msgid "— Select —"
+msgstr "— اختر —"
+
+#: includes/class-forms.php:363 includes/class-privacy.php:108 includes/class-quotes-admin.php:267
+msgid "Attachments"
+msgstr "المرفقات"
+
+#: includes/class-forms.php:365
+msgid "Upload Files"
+msgstr "إضافة ملفات"
+
+#: includes/class-forms.php:378
+msgid "Logo, images, graphic files or reference documents. Up to %1$d files, %2$d MB each. Accepted formats: %3$s."
+msgstr "شعار أو صور أو ملفات تصميم أو مستندات مرجعية. حتى %1$d ملفات، بحد أقصى %2$d ميغابايت لكل ملف. الصيغ المقبولة: %3$s."
+
+#: includes/class-forms.php:401 includes/class-forms.php:692
+msgid "I agree that my information may be used to process my enquiry in accordance with the Privacy Policy."
+msgstr "أوافق على استخدام معلوماتي لمعالجة طلبي وفقاً لـ سياسة الخصوصية."
+
+#: includes/class-forms.php:403
+msgid "Privacy Policy"
+msgstr "سياسة الخصوصية"
+
+#: includes/class-forms.php:444 includes/class-forms.php:707
+msgid "Other / not listed"
+msgstr "أخرى / غير مدرجة"
+
+#: includes/class-forms.php:541
+msgid "Your session has expired. Please submit the form again."
+msgstr "انتهت صلاحية الجلسة. يرجى إرسال النموذج مرة أخرى."
+
+#: includes/class-forms.php:561
+msgid "Please select your files again."
+msgstr "يرجى اختيار ملفاتكم مرة أخرى."
+
+#: includes/class-forms.php:565
+msgid "Too many submissions in a short time. Please try again later."
+msgstr "عدد كبير من الإرسالات خلال وقت قصير. يرجى المحاولة لاحقاً."
+
+#: includes/class-forms.php:575
+msgid "A technical error occurred. Please try again later."
+msgstr "حدث خطأ تقني. يرجى المحاولة لاحقاً."
+
+#: includes/class-forms.php:598
+msgid "%1$s: %2$d characters maximum."
+msgstr "%1$s: %2$d حرفاً كحد أقصى."
+
+#: includes/class-forms.php:605
+msgid "%s: please enter a valid email address."
+msgstr "%s: يرجى إدخال بريد إلكتروني صالح."
+
+#: includes/class-forms.php:611
+msgid "%s: please enter a valid phone number."
+msgstr "%s: يرجى إدخال رقم هاتف صالح."
+
+#: includes/class-forms.php:624
+msgid "%s is required."
+msgstr "%s: هذا الحقل إلزامي."
+
+#: includes/class-forms.php:630
+msgid "Please accept the processing of your data so that we can answer you."
+msgstr "يرجى الموافقة على معالجة بياناتكم حتى نتمكن من الرد عليكم."
+
+#: includes/class-forms.php:651
+msgid "Contact – %1$s – %2$s"
+msgstr ""
+
+#: includes/class-forms.php:656
+msgid "Quote – %1$s – %2$s"
+msgstr ""
+
+#: includes/class-forms.php:745
+msgid "%d attached file (download it from the administration)."
+msgid_plural "%d attached files (download them from the administration)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-forms.php:748
+msgid "Manage this request:"
+msgstr ""
+
+#: includes/class-forms.php:752
+msgid "[%s] New contact message"
+msgstr ""
+
+#: includes/class-forms.php:754
+msgid "[%s] New quote request"
+msgstr ""
+
+#: includes/class-frontend.php:44
+msgid "You can attach at most %d files."
+msgstr "يمكنكم إرفاق %d ملفات كحد أقصى."
+
+#: includes/class-frontend.php:46
+msgid "%s is too large."
+msgstr "حجم %s كبير جداً."
+
+#: includes/class-frontend.php:48
+msgid "%d project(s) shown."
+msgstr "عدد المشاريع المعروضة: %d."
+
+#: includes/class-frontend.php:81
+msgid "Presentation example – demonstration project"
+msgstr "مثال للعرض – مشروع توضيحي"
+
+#: includes/class-frontend.php:88
+msgid "Example testimonial – to be replaced with an authentic client review."
+msgstr "مثال لرأي عميل – يُستبدل برأي حقيقي من أحد العملاء."
+
+#: includes/class-frontend.php:118 includes/class-frontend.php:142
+msgid "Category"
+msgstr "الفئة"
+
+#: includes/class-frontend.php:121
+msgid "Client"
+msgstr "العميل"
+
+#: includes/class-frontend.php:164 includes/class-frontend.php:260
+msgid "Request a Quote"
+msgstr "اطلبوا عرض سعر"
+
+#: includes/class-frontend.php:211
+msgid "Gallery"
+msgstr "معرض الصور"
+
+#: includes/class-frontend.php:260
+msgid "Learn more"
+msgstr "اكتشف المزيد"
+
+#: includes/class-frontend.php:363
+msgid "Filter projects by category"
+msgstr "تصفية المشاريع حسب الفئة"
+
+#: includes/class-frontend.php:364
+msgid "All"
+msgstr "الكل"
+
+#: includes/class-frontend.php:372
+msgid "View All Projects"
+msgstr "عرض جميع الأعمال"
+
+#: includes/class-frontend.php:410
+msgid "Rated %d out of 5"
+msgstr "التقييم: %d من 5"
+
+#: includes/class-frontend.php:464
+msgid "(opens in a new tab)"
+msgstr "(يفتح في علامة تبويب جديدة)"
+
+#: includes/class-post-types.php:55
+msgctxt "quote status"
+msgid "New"
+msgstr "جديد"
+
+#: includes/class-post-types.php:56
+msgctxt "quote status"
+msgid "In progress"
+msgstr "قيد المعالجة"
+
+#: includes/class-post-types.php:57
+msgctxt "quote status"
+msgid "On hold"
+msgstr "قيد الانتظار"
+
+#: includes/class-post-types.php:58
+msgctxt "quote status"
+msgid "Processed"
+msgstr "تمت المعالجة"
+
+#: includes/class-post-types.php:59
+msgctxt "quote status"
+msgid "Archived"
+msgstr "مؤرشف"
+
+#: includes/class-post-types.php:86
+msgid "Service"
+msgstr "خدمة"
+
+#: includes/class-post-types.php:101
+msgid "Product"
+msgstr "منتج"
+
+#: includes/class-post-types.php:118
+msgid "Project"
+msgstr "مشروع"
+
+#: includes/class-post-types.php:133
+msgid "Testimonial"
+msgstr "رأي عميل"
+
+#: includes/class-post-types.php:149 includes/class-post-types.php:151
+msgid "Requests"
+msgstr "الطلبات"
+
+#: includes/class-post-types.php:152 includes/class-privacy.php:57 includes/class-privacy.php:70
+msgid "Quote and contact requests"
+msgstr "طلبات عروض الأسعار والاتصال"
+
+#: includes/class-post-types.php:153 includes/class-quotes-admin.php:234
+msgid "Request details"
+msgstr ""
+
+#: includes/class-post-types.php:154
+msgid "Search requests"
+msgstr ""
+
+#: includes/class-post-types.php:156
+msgid "No request in the trash."
+msgstr ""
+
+#: includes/class-post-types.php:205
+msgid "Product categories"
+msgstr "فئات المنتجات"
+
+#: includes/class-post-types.php:205
+msgid "Product category"
+msgstr "فئة المنتج"
+
+#: includes/class-post-types.php:220
+msgid "Project categories"
+msgstr "فئات الأعمال"
+
+#: includes/class-post-types.php:220
+msgid "Project category"
+msgstr "فئة العمل"
+
+#: includes/class-post-types.php:244 includes/class-post-types.php:272
+msgid "Add: %s"
+msgstr ""
+
+#: includes/class-post-types.php:246 includes/class-post-types.php:274
+msgid "Edit: %s"
+msgstr ""
+
+#: includes/class-post-types.php:248
+msgid "New: %s"
+msgstr ""
+
+#: includes/class-post-types.php:250
+msgid "View: %s"
+msgstr ""
+
+#: includes/class-post-types.php:252 includes/class-post-types.php:275
+msgid "Search"
+msgstr "بحث"
+
+#: includes/class-post-types.php:253
+msgid "Nothing found."
+msgstr "لا توجد نتائج."
+
+#: includes/class-post-types.php:254
+msgid "Nothing found in the trash."
+msgstr ""
+
+#: includes/class-post-types.php:255
+msgid "Main image"
+msgstr ""
+
+#: includes/class-post-types.php:256
+msgid "Set main image"
+msgstr ""
+
+#: includes/class-post-types.php:270
+msgid "Categories"
+msgstr "الفئات"
+
+#: includes/class-privacy.php:153
+msgid "Quote and contact forms: we collect the information you enter (name, email address, phone number, company, country, project details) and the files you attach, only to answer your request. The legal basis is your consent, given by ticking the box in the form."
+msgstr ""
+
+#: includes/class-privacy.php:154
+msgid "Requests are stored in the site database and the files in a private folder that is not publicly accessible. Only authorised staff can read them. A notification email is sent to our team. No data is sold or passed to third parties for marketing purposes."
+msgstr ""
+
+#: includes/class-privacy.php:155
+msgid "Retention period: [to be defined by Oasis Couleurs]. You can ask to access, rectify or delete your data at any time using the contact details on this site."
+msgstr ""
+
+#: includes/class-privacy.php:156
+msgid "Anti-spam: your IP address is only used as an irreversible hash, kept for one hour, to limit the number of submissions. No third-party anti-spam or tracking service is used."
+msgstr ""
+
+#: includes/class-privacy.php:157
+msgid "Oasis Couleurs – forms"
+msgstr ""
+
+#: includes/class-quotes-admin.php:63 includes/class-quotes-admin.php:198
+msgid "Type"
+msgstr ""
+
+#: includes/class-quotes-admin.php:64 includes/helpers.php:110
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#: includes/class-quotes-admin.php:65
+msgid "Files"
+msgstr ""
+
+#: includes/class-quotes-admin.php:82 includes/class-quotes-admin.php:201
+msgid "Contact"
+msgstr "اتصل بنا"
+
+#: includes/class-quotes-admin.php:82 includes/class-quotes-admin.php:200
+msgid "Quote"
+msgstr "عرض سعر"
+
+#: includes/class-quotes-admin.php:117
+msgid "Mark as: %s"
+msgstr ""
+
+#: includes/class-quotes-admin.php:160
+msgid "%d request updated."
+msgid_plural "%d requests updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-quotes-admin.php:199
+msgid "All types"
+msgstr ""
+
+#: includes/class-quotes-admin.php:235
+msgid "Status and notes"
+msgstr ""
+
+#: includes/class-quotes-admin.php:279
+msgid "Files are stored in a private folder and are always downloaded, never opened in the browser. Open them with care."
+msgstr ""
+
+#: includes/class-quotes-admin.php:281
+msgid "No attachment."
+msgstr ""
+
+#: includes/class-quotes-admin.php:285
+msgid "Consent and traceability"
+msgstr ""
+
+#: includes/class-quotes-admin.php:288
+msgid "Consent given on %s (UTC)."
+msgstr ""
+
+#: includes/class-quotes-admin.php:293
+msgid "Sent from the \"%s\" version of the site."
+msgstr ""
+
+#: includes/class-quotes-admin.php:297
+msgid "The notification email could not be sent: check the email settings (SMTP)."
+msgstr ""
+
+#: includes/class-quotes-admin.php:315
+msgid "Internal notes"
+msgstr ""
+
+#: includes/class-quotes-admin.php:317
+msgid "Never shown to the client."
+msgstr ""
+
+#: includes/class-quotes-admin.php:319
+msgid "Save"
+msgstr "حفظ"
+
+#: includes/class-quotes-admin.php:321
+msgid "Move to trash"
+msgstr ""
+
+#: includes/class-settings.php:119
+msgid "Public email address"
+msgstr ""
+
+#: includes/class-settings.php:120 includes/helpers.php:118
+msgid "Phone"
+msgstr "الهاتف"
+
+#: includes/class-settings.php:121 includes/helpers.php:126
+msgid "Address"
+msgstr "العنوان"
+
+#: includes/class-settings.php:121 includes/class-settings.php:122
+msgid "Translatable in Languages > Translations (Polylang)."
+msgstr ""
+
+#: includes/class-settings.php:122 includes/helpers.php:134
+msgid "Opening hours"
+msgstr "ساعات العمل"
+
+#: includes/class-settings.php:123
+msgid "Full address of the official page, starting with https://"
+msgstr ""
+
+#: includes/class-settings.php:126
+msgid "Notification email"
+msgstr ""
+
+#: includes/class-settings.php:126
+msgid "Receives new quote and contact requests. Empty: the site administrator email."
+msgstr ""
+
+#: includes/class-settings.php:127
+msgid "Quote request page"
+msgstr ""
+
+#: includes/class-settings.php:127
+msgid "Page containing [pcc_quote_form], in the main language. \"Request a quote\" buttons point to it (and to its translations)."
+msgstr ""
+
+#: includes/class-settings.php:128
+msgid "Contact page"
+msgstr ""
+
+#: includes/class-settings.php:129
+msgid "Maximum size per file (MB)"
+msgstr ""
+
+#: includes/class-settings.php:129
+msgid "Also limited by the hosting (upload_max_filesize)."
+msgstr ""
+
+#: includes/class-settings.php:130
+msgid "Maximum number of files per request"
+msgstr ""
+
+#: includes/class-settings.php:131
+msgid "Maximum submissions per hour and per visitor"
+msgstr ""
+
+#: includes/class-settings.php:131
+msgid "Anti-spam. The IP address is only kept as an irreversible hash for one hour."
+msgstr ""
+
+#: includes/class-settings.php:132
+msgid "Untick before the final launch: fictitious products, projects and testimonials disappear from the public site (they stay in the administration)."
+msgstr ""
+
+#: includes/class-settings.php:133
+msgid "Delete processed or archived requests after (months)"
+msgstr ""
+
+#: includes/class-settings.php:133
+msgid "0 = never delete automatically. Attachments are deleted with the request."
+msgstr ""
+
+#: includes/class-settings.php:134
+msgid "Delete all plugin data when uninstalling"
+msgstr ""
+
+#: includes/class-settings.php:134
+msgid "Requests, attachments and settings. Content (services, products…) is kept."
+msgstr ""
+
+#: includes/class-settings.php:153
+msgid "Contact details"
+msgstr ""
+
+#: includes/class-settings.php:153
+msgid "Values still written in [brackets] are placeholders: they are never shown on the public site."
+msgstr ""
+
+#: includes/class-settings.php:154
+msgid "Social networks"
+msgstr ""
+
+#: includes/class-settings.php:155
+msgid "Forms and attachments"
+msgstr ""
+
+#: includes/class-settings.php:157
+msgid "Personal data (GDPR)"
+msgstr ""
+
+#: includes/class-settings.php:224
+msgid "To be completed"
+msgstr ""
+
+#: includes/class-settings.php:285
+msgid "Oasis Couleurs settings"
+msgstr ""
+
+#: includes/class-settings.php:291
+msgid "Shortcodes"
+msgstr ""
+
+#: includes/class-settings.php:291
+msgid "Add them with the \"Shortcode\" block:"
+msgstr ""
+
+#: includes/class-settings.php:293
+msgid "Quote request form"
+msgstr ""
+
+#: includes/class-settings.php:294
+msgid "Contact form"
+msgstr ""
+
+#: includes/class-settings.php:295
+msgid "Services grid"
+msgstr ""
+
+#: includes/class-settings.php:296
+msgid "Products grid (optional category slug)"
+msgstr ""
+
+#: includes/class-settings.php:297
+msgid "Portfolio, filterable by category"
+msgstr ""
+
+#: includes/class-settings.php:298
+msgid "Testimonials (only those authorised for publication)"
+msgstr ""
+
+#: includes/class-settings.php:299
+msgid "Contact details (completed fields only)"
+msgstr ""
+
+#: includes/class-settings.php:300
+msgid "Social network links (completed fields only)"
+msgstr ""
+
+#: includes/class-uploads.php:131
+msgid "You can attach at most %d file."
+msgid_plural "You can attach at most %d files."
+msgstr[0] "يمكنكم إرفاق %d ملفات كحد أقصى."
+msgstr[1] "يمكنكم إرفاق %d ملف كحد أقصى."
+msgstr[2] "يمكنكم إرفاق %d ملفات كحد أقصى."
+msgstr[3] "يمكنكم إرفاق %d ملفات كحد أقصى."
+msgstr[4] "يمكنكم إرفاق %d ملفات كحد أقصى."
+msgstr[5] "يمكنكم إرفاق %d ملفات كحد أقصى."
+
+#: includes/class-uploads.php:140 includes/class-uploads.php:154
+msgid "%1$s is too large (maximum %2$d MB)."
+msgstr "حجم %1$s كبير جداً (الحد الأقصى %2$d ميغابايت)."
+
+#: includes/class-uploads.php:143 includes/class-uploads.php:149
+msgid "%s could not be uploaded. Please try again."
+msgstr "تعذّر رفع %s. يرجى المحاولة مرة أخرى."
+
+#: includes/class-uploads.php:161
+msgid "%1$s: file type not allowed. Allowed types: %2$s."
+msgstr "%1$s: نوع الملف غير مسموح به. الأنواع المقبولة: %2$s."
+
+#: includes/class-uploads.php:258
+msgid "You are not allowed to download this file."
+msgstr ""
+
+#: includes/class-uploads.php:263 includes/class-uploads.php:267
+msgid "File not found."
+msgstr ""
+
+#: includes/helpers.php:193
+msgid "Price on request"
+msgstr "السعر عند الطلب"
+

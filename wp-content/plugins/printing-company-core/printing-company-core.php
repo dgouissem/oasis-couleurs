@@ -2,8 +2,8 @@
 /**
  * Plugin Name:       Printing Company Core
  * Plugin URI:        https://oasiscouleurs.com
- * Description:       Fonctionnalités métier d'Oasis Couleurs : services, produits, réalisations, témoignages et demandes de devis.
- * Version:           0.1.0
+ * Description:       Fonctionnalités métier d'Oasis Couleurs : services, produits, réalisations, témoignages, demandes de devis et de contact, pièces jointes sécurisées, tableau de bord et contenus de démonstration.
+ * Version:           0.2.0
  * Requires at least: 6.8
  * Requires PHP:      8.1
  * Author:            Oasis Couleurs
@@ -17,24 +17,58 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PCC_VERSION', '0.1.0' );
+define( 'PCC_VERSION', '0.2.0' );
 define( 'PCC_FILE', __FILE__ );
 define( 'PCC_PATH', plugin_dir_path( __FILE__ ) );
 define( 'PCC_URL', plugin_dir_url( __FILE__ ) );
 
-/*
- * Étape 1 : squelette uniquement. Les modules ci-dessous seront ajoutés à l'étape 2
- * (voir docs/technical-brief.md, section « Architecture ») :
- *   - includes/post-types/  services, products, portfolio, testimonials, quote_requests
- *   - includes/fields/      champs personnalisés (meta boxes natives)
- *   - includes/forms/       formulaires devis + contact, anti-spam, pièces jointes sécurisées
- *   - includes/admin/       tableau de bord, statuts des devis, réglages entreprise
- *   - includes/demo/        contenus de démonstration activables / désactivables
- */
+require_once PCC_PATH . 'includes/helpers.php';
+require_once PCC_PATH . 'includes/class-post-types.php';
+require_once PCC_PATH . 'includes/class-fields.php';
+require_once PCC_PATH . 'includes/class-settings.php';
+require_once PCC_PATH . 'includes/class-uploads.php';
+require_once PCC_PATH . 'includes/class-forms.php';
+require_once PCC_PATH . 'includes/class-quotes-admin.php';
+require_once PCC_PATH . 'includes/class-dashboard.php';
+require_once PCC_PATH . 'includes/class-demo.php';
+require_once PCC_PATH . 'includes/class-frontend.php';
+require_once PCC_PATH . 'includes/class-privacy.php';
 
 add_action(
 	'init',
 	static function () {
 		load_plugin_textdomain( 'printing-company-core', false, dirname( plugin_basename( PCC_FILE ) ) . '/languages' );
-	}
+	},
+	1
 );
+
+PrintingCompanyCore\Post_Types::init();
+PrintingCompanyCore\Fields::init();
+PrintingCompanyCore\Settings::init();
+PrintingCompanyCore\Uploads::init();
+PrintingCompanyCore\Forms::init();
+PrintingCompanyCore\Quotes_Admin::init();
+PrintingCompanyCore\Dashboard::init();
+PrintingCompanyCore\Demo::init();
+PrintingCompanyCore\Frontend::init();
+PrintingCompanyCore\Privacy::init();
+
+if ( defined( 'WP_CLI' ) && WP_CLI ) {
+	require_once PCC_PATH . 'includes/class-cli.php';
+	WP_CLI::add_command( 'pcc', 'PrintingCompanyCore\CLI' );
+}
+
+// Upgrade routine: also runs when the plugin was already active before an update (capabilities, folders, rewrite rules).
+add_action(
+	'init',
+	static function () {
+		if ( get_option( 'pcc_version' ) !== PCC_VERSION ) {
+			PrintingCompanyCore\Post_Types::activate();
+			update_option( 'pcc_version', PCC_VERSION );
+		}
+	},
+	99
+);
+
+register_activation_hook( PCC_FILE, array( 'PrintingCompanyCore\Post_Types', 'activate' ) );
+register_deactivation_hook( PCC_FILE, array( 'PrintingCompanyCore\Post_Types', 'deactivate' ) );

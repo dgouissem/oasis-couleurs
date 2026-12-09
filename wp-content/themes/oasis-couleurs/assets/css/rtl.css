@@ -1,0 +1,73 @@
+/*
+ * Arabic (RTL) adjustments. Loaded only when the page direction is right-to-left
+ * (Polylang sets the Arabic locale, WordPress outputs <html dir="rtl" lang="ar">).
+ * GeneratePress mirrors its own layout (menus, dropdowns, columns); theme.css uses
+ * logical properties, so only what cannot be mirrored automatically is handled here.
+ */
+
+/* Arabic script: no letter-spacing (it breaks letter joining), no uppercase, a bit more line height. */
+body,
+h1,
+h2,
+h3,
+h4,
+.entry-title,
+.main-title,
+.oc-eyebrow,
+.oc-footer__title,
+.oc-provisional-logo__subtitle {
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+body {
+	line-height: 1.8;
+}
+
+h1,
+h2,
+h3,
+.entry-title,
+.oc-hero h1 {
+	line-height: 1.35;
+}
+
+/* Latin-only content inside Arabic pages (brand name, emails, phone numbers) keeps its direction. */
+.main-title,
+.oc-footer__name,
+.oc-provisional-logo__subtitle {
+	direction: ltr;
+	unicode-bidi: isolate;
+}
+
+.oc-provisional-logo__text {
+	align-items: flex-end;
+}
+
+input[type="email"],
+input[type="tel"],
+input[type="url"] {
+	direction: ltr;
+	text-align: right;
+}
+
+/* Directional decorations follow the reading direction. */
+:root {
+	--oc-cmyk-stripe: linear-gradient(270deg, var(--oc-cyan) 0 25%, var(--oc-magenta) 25% 50%, var(--oc-yellow) 50% 75%, var(--oc-black) 75% 100%);
+}
+
+.oc-cards .wp-block-column::before {
+	border-radius: 14px 14px 4px 14px;
+}
+
+/* Arrow icons ("→") point to the left in Arabic. */
+.oc-arrow,
+.wp-block-button__link .oc-arrow {
+	display: inline-block;
+	transform: scaleX(-1);
+}
+
+/* The provisional palm mark is a picture, not text: never mirrored. */
+.oc-mark {
+	transform: none;
+}
