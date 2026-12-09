@@ -1,0 +1,40 @@
+# --- Secrets et configuration locale ---
+.env
+wp-config.php
+wp-config-local.php
+*.sql
+*.sql.gz
+*.log
+
+# --- WordPress : on ne versionne que notre propre code ---
+# Le cœur WordPress, le thème parent et les extensions tierces
+# sont installés par scripts/bootstrap.sh (ou à la main sous XAMPP).
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/index.php
+/license.txt
+/readme.html
+/xmlrpc.php
+wp-content/*
+!wp-content/themes/
+wp-content/themes/*
+!wp-content/themes/oasis-couleurs/
+!wp-content/plugins/
+wp-content/plugins/*
+!wp-content/plugins/printing-company-core/
+
+# --- Médias, caches, sauvegardes ---
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/updraft/
+backups/
+
+# --- Outils ---
+node_modules/
+vendor/
+.DS_Store
+Thumbs.db
+.idea/
+*.swp

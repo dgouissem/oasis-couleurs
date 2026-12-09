@@ -1,0 +1,86 @@
+# Environnement de développement local Oasis Couleurs.
+# Équivalent Docker de XAMPP : WordPress (PHP 8.4 + Apache), MariaDB 11.8 LTS,
+# phpMyAdmin et Mailpit (capture des e-mails envoyés par le site).
+# Usage : voir docs/local-setup.md
+
+x-wp-env: &wp-env
+  WORDPRESS_DB_HOST: db
+  WORDPRESS_DB_NAME: ${DB_NAME}
+  WORDPRESS_DB_USER: ${DB_USER}
+  WORDPRESS_DB_PASSWORD: ${DB_PASSWORD}
+  WORDPRESS_TABLE_PREFIX: ${DB_TABLE_PREFIX:-oc_}
+  WORDPRESS_DEBUG: "1"
+  WORDPRESS_CONFIG_EXTRA: |
+    define( 'WP_ENVIRONMENT_TYPE', 'local' );
+    define( 'WP_DEBUG_LOG', true );
+    define( 'WP_DEBUG_DISPLAY', false );
+    define( 'SCRIPT_DEBUG', true );
+    define( 'DISALLOW_FILE_EDIT', true );
+    define( 'SMTP_HOST', 'mailpit' );
+    define( 'SMTP_PORT', 1025 );
+
+services:
+  db:
+    image: mariadb:11.8
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: ${DB_NAME}
+      MARIADB_USER: ${DB_USER}
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+    volumes:
+      - db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  wordpress:
+    image: wordpress:php8.4-apache
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "${WP_PORT:-8080}:80"
+    environment: *wp-env
+    volumes:
+      - wp_core:/var/www/html
+      - ./wp-content/themes/oasis-couleurs:/var/www/html/wp-content/themes/oasis-couleurs
+      - ./wp-content/plugins/printing-company-core:/var/www/html/wp-content/plugins/printing-company-core
+      - ./config/php-uploads.ini:/usr/local/etc/php/conf.d/oasis-uploads.ini:ro
+      - ./config/mu-plugins:/var/www/html/wp-content/mu-plugins:ro
+
+  wpcli:
+    image: wordpress:cli-php8.4
+    profiles: ["tools"]
+    user: "33:33"
+    depends_on:
+      - wordpress
+    environment: *wp-env
+    volumes:
+      - wp_core:/var/www/html
+      - ./wp-content/themes/oasis-couleurs:/var/www/html/wp-content/themes/oasis-couleurs
+      - ./wp-content/plugins/printing-company-core:/var/www/html/wp-content/plugins/printing-company-core
+      - ./config/mu-plugins:/var/www/html/wp-content/mu-plugins:ro
+
+  phpmyadmin:
+    image: phpmyadmin:5
+    restart: unless-stopped
+    depends_on:
+      - db
+    ports:
+      - "${PMA_PORT:-8081}:80"
+    environment:
+      PMA_HOST: db
+
+  mailpit:
+    image: axllent/mailpit:latest
+    restart: unless-stopped
+    ports:
+      - "${MAILPIT_PORT:-8025}:8025"
+
+volumes:
+  db_data:
+  wp_core:
