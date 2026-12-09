@@ -15,7 +15,7 @@ uniquement avec des outils gratuits et libres, hébergé sur OVHcloud.
 | `wp-content/plugins/printing-company-core/` | Extension métier : services, produits, réalisations, témoignages, devis |
 | `docs/` | Documentation technique et guides |
 | `assets/brand/` | Logo et palette de couleurs |
-| `config/`, `scripts/`, `docker-compose.yml` | Environnement de développement local |
+| `config/`, `scripts/`, `docker-compose.yml` | Environnement local ; `config/production/` et `scripts/prepare-ovh.sh` pour la mise en ligne |
 | `tests/`, `tools/` | Tests sans WordPress, outils de traduction |
 
 Le cœur WordPress, le thème parent et les extensions tierces ne sont pas
@@ -38,15 +38,17 @@ Puis ouvrir http://localhost:8080. Détails et alternative XAMPP :
 - [Installation locale (Docker ou XAMPP)](docs/local-setup.md)
 - [Extension métier et thème enfant : fonctionnement, administration, tests](docs/plugin-and-theme.md)
 - [Contenus FR / EN / AR et SEO : import, traductions, éléments à compléter](docs/content-and-seo.md)
-- À venir : guide de déploiement OVHcloud + FileZilla, sauvegardes et
-  maintenance, guide d'administration.
+- [Mise en ligne sur OVHcloud avec FileZilla (fichiers, base de données, HTTPS, e-mails)](docs/deploiement-ovhcloud.md)
+- [Liste de contrôle avant la mise en ligne](docs/checklist-mise-en-ligne.md)
+- [Sauvegardes, restauration et maintenance](docs/sauvegarde-et-maintenance.md)
+- [Guide d'administration des contenus](docs/guide-administration.md)
 
 ## Avancement
 
 1. ✅ Fondations : dépôt, environnement local, choix des outils
 2. ✅ Extension `printing-company-core` et thème enfant
 3. ✅ Contenus FR / EN / AR et SEO
-4. ⏳ Déploiement OVHcloud et documentation de maintenance
+4. ✅ Déploiement OVHcloud et documentation de maintenance
 
 ## Règles du projet
 

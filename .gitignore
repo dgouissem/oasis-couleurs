@@ -38,3 +38,7 @@ vendor/
 Thumbs.db
 .idea/
 *.swp
+
+# --- Mise en ligne (contient la base et, une fois complété, wp-config.php) ---
+deploy/
+__pycache__/
