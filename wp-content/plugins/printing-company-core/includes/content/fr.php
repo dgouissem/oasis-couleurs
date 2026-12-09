@@ -350,8 +350,10 @@ return array(
 				array(
 					'Hébergement',
 					array(
-						'Hébergeur : OVH SAS (OVHcloud)',
-						'Adresse : 2 rue Kellermann, 59100 Roubaix, France',
+						'Hébergeur : OVH SAS (OVHcloud), société par actions simplifiée au capital de 50 000 000 €',
+						'Immatriculation : RCS Lille Métropole 424 761 419',
+						'Siège social : 2 rue Kellermann, 59100 Roubaix, France',
+						'Téléphone : 1007 (service client OVHcloud, appel depuis la France)',
 						'Site : https://www.ovhcloud.com',
 					),
 				),

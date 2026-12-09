@@ -11,9 +11,15 @@ Sans ces informations, les lignes concernées restent masquées sur le site, mai
 sont **obligatoires légalement** avant d'ouvrir le site au public.
 
 - [ ] **Mentions légales** (FR, EN, AR) : raison sociale et forme juridique, adresse du siège,
-      numéro d'immatriculation, e-mail, téléphone, responsable de la publication. Vérifier
-      l'hébergeur indiqué (OVH SAS, 2 rue Kellermann, 59100 Roubaix) sur le contrat OVHcloud.
+      numéro d'immatriculation, e-mail, téléphone, responsable de la publication.
       *(SEO § 4, point 1)*
+- [x] **Hébergeur** dans les mentions légales (FR, EN, AR) : OVH SAS, SAS au capital de
+      50 000 000 €, RCS Lille Métropole 424 761 419, 2 rue Kellermann, 59100 Roubaix, France,
+      téléphone 1007 (vérifié le 9 décembre 2026 sur https://www.ovhcloud.com/fr/terms-and-conditions/ ;
+      le téléphone n'y figure pas, il vient du forum officiel OVHcloud). Si le contrat est
+      signé avec une autre entité OVHcloud (ex. OVHcloud Canada), adapter ces lignes.
+      Sur un site déjà importé avant cette mise à jour, les recopier dans la page
+      *Mentions légales* de chaque langue (l'import ne remplace pas un texte existant).
 - [ ] **Politique de confidentialité** (FR, EN, AR) : responsable du traitement et **durée de
       conservation des demandes**. Les demandes ne sont jamais supprimées automatiquement :
       la durée écrite ici est appliquée à la main (SAV § 8). *(SEO § 4, point 2)*

@@ -351,8 +351,10 @@ return array(
 				array(
 					'Hosting',
 					array(
-						'Host: OVH SAS (OVHcloud)',
-						'Address: 2 rue Kellermann, 59100 Roubaix, France',
+						'Host: OVH SAS (OVHcloud), simplified joint-stock company (SAS) with a share capital of €50,000,000',
+						'Registration: RCS Lille Métropole 424 761 419',
+						'Registered office: 2 rue Kellermann, 59100 Roubaix, France',
+						'Telephone: 1007 (OVHcloud customer service, from France)',
 						'Website: https://www.ovhcloud.com',
 					),
 				),

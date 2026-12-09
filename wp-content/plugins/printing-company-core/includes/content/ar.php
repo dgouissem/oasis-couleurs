@@ -351,8 +351,10 @@ return array(
 				array(
 					'الاستضافة',
 					array(
-						'المستضيف: OVH SAS (OVHcloud)',
-						'العنوان: 2 rue Kellermann, 59100 Roubaix, France',
+						'المستضيف: OVH SAS (OVHcloud)، شركة مساهمة مبسّطة (SAS) برأس مال قدره 50 000 000 يورو',
+						'رقم التسجيل: RCS Lille Métropole 424 761 419',
+						'المقر الاجتماعي: 2 rue Kellermann, 59100 Roubaix, France',
+						'الهاتف: 1007 (خدمة عملاء OVHcloud، من داخل فرنسا)',
 						'الموقع: https://www.ovhcloud.com',
 					),
 				),
