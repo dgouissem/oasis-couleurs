@@ -1,0 +1,588 @@
+/*
+ * Printing Company Core – base front-end styles.
+ * Uses the theme's colour variables when present (Oasis Couleurs child theme), with neutral fallbacks.
+ * Logical properties (inline-start/end) make every rule work in RTL (Arabic) without overrides.
+ */
+
+.pcc-form-wrap,
+.pcc-portfolio,
+.pcc-cards,
+.pcc-testimonials,
+.pcc-details {
+	--pcc-accent: var(--oc-button, #c8056b);
+	--pcc-accent-text: var(--oc-button-text, #fff);
+	--pcc-link: var(--oc-link, #0477b3);
+	--pcc-ink: var(--oc-black, #111);
+	--pcc-muted: var(--oc-neutral-700, #4a4a4a);
+	--pcc-surface: var(--oc-neutral-100, #f6f6f4);
+	--pcc-border: var(--oc-border, #d9d9d6);
+	--pcc-radius: var(--oc-radius, 12px);
+}
+
+.screen-reader-text {
+	border: 0;
+	clip: rect(1px, 1px, 1px, 1px);
+	clip-path: inset(50%);
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	padding: 0;
+	position: absolute !important;
+	width: 1px;
+	word-wrap: normal !important;
+}
+
+/* Buttons */
+.pcc-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5em;
+	min-height: 44px;
+	padding: 0.7em 1.5em;
+	border: 2px solid var(--pcc-accent);
+	border-radius: 999px;
+	background: var(--pcc-accent);
+	color: var(--pcc-accent-text);
+	font-weight: 600;
+	line-height: 1.2;
+	text-decoration: none;
+	cursor: pointer;
+	transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.pcc-button:hover,
+.pcc-button:focus-visible {
+	color: var(--pcc-accent-text);
+	transform: translateY(-1px);
+	box-shadow: 0 6px 18px rgb(0 0 0 / 0.15);
+}
+
+.pcc-button--outline {
+	background: transparent;
+	color: var(--pcc-ink);
+	border-color: var(--pcc-ink);
+}
+
+.pcc-button--outline:hover,
+.pcc-button--outline:focus-visible {
+	background: var(--pcc-ink);
+	color: #fff;
+}
+
+.pcc-button--small {
+	min-height: 40px;
+	padding: 0.45em 1.1em;
+	font-size: 0.9em;
+}
+
+/* Forms */
+.pcc-form {
+	display: grid;
+	gap: 1.5rem;
+}
+
+.pcc-fieldset {
+	margin: 0;
+	padding: 1.25rem;
+	border: 1px solid var(--pcc-border);
+	border-radius: var(--pcc-radius);
+}
+
+.pcc-fieldset legend {
+	padding: 0 0.5rem;
+	font-weight: 700;
+}
+
+.pcc-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1rem 1.25rem;
+}
+
+.pcc-field {
+	display: flex;
+	flex-direction: column;
+	gap: 0.35rem;
+	margin: 0;
+}
+
+.pcc-field--wide,
+.pcc-field--description,
+.pcc-field--message {
+	grid-column: 1 / -1;
+}
+
+.pcc-field label {
+	font-weight: 600;
+}
+
+.pcc-field input[type="text"],
+.pcc-field input[type="email"],
+.pcc-field input[type="tel"],
+.pcc-field input[type="file"],
+.pcc-field select,
+.pcc-field textarea {
+	width: 100%;
+	min-height: 44px;
+	padding: 0.6em 0.8em;
+	border: 1px solid #8c8f94;
+	border-radius: 8px;
+	background: #fff;
+	color: var(--pcc-ink);
+	font: inherit;
+}
+
+.pcc-field textarea {
+	min-height: 9rem;
+	resize: vertical;
+}
+
+.pcc-field input:focus-visible,
+.pcc-field select:focus-visible,
+.pcc-field textarea:focus-visible {
+	outline: 3px solid var(--pcc-link);
+	outline-offset: 1px;
+	border-color: var(--pcc-link);
+}
+
+.pcc-field--consent {
+	flex-direction: row;
+	align-items: flex-start;
+	flex-wrap: wrap;
+	gap: 0.6rem;
+}
+
+.pcc-field--consent input {
+	width: 1.25rem;
+	height: 1.25rem;
+	margin-top: 0.2rem;
+	flex: none;
+	accent-color: var(--pcc-accent);
+}
+
+.pcc-field--consent label {
+	flex: 1;
+	font-weight: 400;
+}
+
+.pcc-field--consent .pcc-error {
+	flex-basis: 100%;
+}
+
+.pcc-required {
+	color: #b00045;
+}
+
+.pcc-required-note,
+.pcc-help {
+	color: var(--pcc-muted);
+	font-size: 0.9em;
+	margin: 0;
+}
+
+.pcc-error {
+	color: #b00045;
+	font-size: 0.9em;
+	font-weight: 600;
+}
+
+.pcc-field--error input,
+.pcc-field--error select,
+.pcc-field--error textarea {
+	border-color: #b00045;
+	border-width: 2px;
+}
+
+.pcc-file-list {
+	font-size: 0.9em;
+	word-break: break-word;
+}
+
+/* Honeypot: hidden from people and assistive technologies. */
+.pcc-hp {
+	position: absolute !important;
+	inset-inline-start: -9999px;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+
+.pcc-notice {
+	margin-bottom: 1.5rem;
+	padding: 1rem 1.25rem;
+	border-radius: var(--pcc-radius);
+	border-inline-start: 6px solid;
+}
+
+.pcc-notice:focus {
+	outline: 3px solid var(--pcc-link);
+	outline-offset: 2px;
+}
+
+.pcc-notice p,
+.pcc-notice ul {
+	margin: 0;
+}
+
+.pcc-notice ul {
+	margin-top: 0.5rem;
+	padding-inline-start: 1.25rem;
+}
+
+.pcc-notice--success {
+	background: #e6f6ec;
+	border-color: #1b7a3d;
+	color: #0e4723;
+}
+
+.pcc-notice--error {
+	background: #fdecf2;
+	border-color: #b00045;
+	color: #6d002b;
+}
+
+/* Cards */
+.pcc-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+	gap: 1.5rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.pcc-card {
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+	margin: 0;
+	border: 1px solid var(--pcc-border);
+	border-radius: var(--pcc-radius);
+	background: #fff;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pcc-card:hover,
+.pcc-card:focus-within {
+	transform: translateY(-3px);
+	box-shadow: 0 12px 30px rgb(0 0 0 / 0.08);
+}
+
+.pcc-card[hidden] {
+	display: none;
+}
+
+.pcc-card__media {
+	display: block;
+	aspect-ratio: 4 / 3;
+	background: var(--pcc-surface);
+}
+
+.pcc-card__media img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.pcc-card__placeholder {
+	display: block;
+	width: 100%;
+	height: 100%;
+	background:
+		radial-gradient(circle at 25% 30%, rgb(8 162 237 / 0.55) 0 18%, transparent 19%),
+		radial-gradient(circle at 45% 60%, rgb(245 6 131 / 0.5) 0 16%, transparent 17%),
+		radial-gradient(circle at 70% 35%, rgb(250 210 15 / 0.6) 0 14%, transparent 15%),
+		var(--pcc-surface);
+}
+
+.pcc-card__body {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: 0.5rem;
+	padding: 1.25rem;
+}
+
+.pcc-card__title {
+	margin: 0;
+	font-size: 1.15rem;
+}
+
+.pcc-card__title a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.pcc-card__title a:hover,
+.pcc-card__title a:focus-visible {
+	text-decoration: underline;
+}
+
+.pcc-card__excerpt {
+	margin: 0;
+	color: var(--pcc-muted);
+}
+
+.pcc-card__price {
+	margin: 0;
+	font-weight: 600;
+}
+
+.pcc-card__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.75rem;
+	margin: auto 0 0;
+	padding-top: 0.5rem;
+}
+
+.pcc-link {
+	color: var(--pcc-link);
+	font-weight: 600;
+}
+
+/* Demo labels (required: fictitious content is always identified). */
+.pcc-demo-notice {
+	display: inline-block;
+	margin: 0 0 0.75rem;
+	padding: 0.25em 0.75em;
+	border: 1px dashed #8a0349;
+	border-radius: 6px;
+	background: #fde4f0;
+	color: #6d002b;
+	font-size: 0.85rem;
+	font-weight: 600;
+}
+
+/* Portfolio filter */
+.pcc-filter {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin-bottom: 1.5rem;
+}
+
+.pcc-filter__button {
+	display: inline-flex;
+	align-items: center;
+	min-height: 40px;
+	padding: 0.4em 1em;
+	border: 1px solid var(--pcc-border);
+	border-radius: 999px;
+	background: #fff;
+	color: var(--pcc-ink);
+	font: inherit;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.pcc-filter__button[aria-pressed="true"] {
+	background: var(--pcc-ink);
+	border-color: var(--pcc-ink);
+	color: #fff;
+}
+
+.pcc-filter__button:focus-visible {
+	outline: 3px solid var(--pcc-link);
+	outline-offset: 2px;
+}
+
+.pcc-portfolio__more {
+	margin-top: 2rem;
+	text-align: center;
+}
+
+/* Single service / product / project */
+.pcc-lead {
+	font-size: 1.2em;
+	color: var(--pcc-muted);
+}
+
+.pcc-details {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+	gap: 1.5rem;
+	margin: 2rem 0;
+}
+
+.pcc-block__title {
+	margin-bottom: 0.75rem;
+	font-size: 1.2rem;
+}
+
+.pcc-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.pcc-list li {
+	position: relative;
+	padding-block: 0.35rem;
+	padding-inline-start: 1.5rem;
+	border-bottom: 1px solid var(--pcc-border);
+}
+
+.pcc-list li::before {
+	content: "";
+	position: absolute;
+	inset-inline-start: 0;
+	top: 0.85em;
+	width: 0.6rem;
+	height: 0.6rem;
+	border-radius: 50%;
+	background: var(--oc-cyan, #08a2ed);
+}
+
+.pcc-list li:nth-child(3n + 2)::before { background: var(--oc-magenta, #f50683); }
+.pcc-list li:nth-child(3n + 3)::before { background: var(--oc-yellow, #fad20f); }
+
+.pcc-meta {
+	display: grid;
+	gap: 0.75rem;
+	align-self: start;
+	margin: 0;
+	padding: 1.25rem;
+	border-radius: var(--pcc-radius);
+	background: var(--pcc-surface);
+}
+
+.pcc-meta dt {
+	color: var(--pcc-muted);
+	font-size: 0.85em;
+	font-weight: 400;
+}
+
+.pcc-meta dd {
+	margin: 0;
+	font-weight: 700;
+}
+
+.pcc-gallery {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+	gap: 0.75rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.pcc-gallery img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 1;
+	object-fit: cover;
+	border-radius: 8px;
+}
+
+.pcc-cta {
+	margin: 2rem 0;
+}
+
+/* Testimonials */
+.pcc-testimonials {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+	gap: 1.5rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.pcc-testimonial figure {
+	height: 100%;
+	margin: 0;
+	padding: 1.5rem;
+	border-radius: var(--pcc-radius);
+	background: var(--pcc-surface);
+}
+
+.pcc-testimonial__text {
+	margin: 0 0 1rem;
+	padding: 0;
+	border: 0;
+	font-size: 1.05em;
+	font-style: normal;
+}
+
+.pcc-testimonial__author {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.25rem 0.75rem;
+}
+
+.pcc-testimonial__photo {
+	width: 48px;
+	height: 48px;
+	border-radius: 50%;
+	object-fit: cover;
+}
+
+.pcc-testimonial__name {
+	font-weight: 700;
+}
+
+.pcc-testimonial__company,
+.pcc-testimonial__date {
+	color: var(--pcc-muted);
+	font-size: 0.9em;
+}
+
+.pcc-rating {
+	margin: 0 0 0.5rem;
+	color: #8a6d00;
+	letter-spacing: 0.1em;
+}
+
+/* Contact details */
+.pcc-contact {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+	gap: 1rem;
+	margin: 0 0 2rem;
+}
+
+.pcc-contact dt {
+	font-weight: 700;
+}
+
+.pcc-contact dd {
+	margin: 0;
+}
+
+.pcc-social {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+@media (max-width: 640px) {
+	.pcc-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.pcc-fieldset {
+		padding: 1rem 0.75rem;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.pcc-button,
+	.pcc-card {
+		transition: none;
+	}
+
+	.pcc-button:hover,
+	.pcc-card:hover,
+	.pcc-card:focus-within {
+		transform: none;
+	}
+}

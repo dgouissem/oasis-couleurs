@@ -1,0 +1,140 @@
+/* Printing Company Core – administration */
+
+.pcc-placeholder-warning {
+	display: inline-block;
+	margin-top: 4px;
+	padding: 1px 8px;
+	border-radius: 3px;
+	background: #fcf0c3;
+	color: #6b4f00;
+	font-size: 12px;
+}
+
+.pcc-demo-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 3px;
+	background: #fde4f0;
+	color: #8a0349;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.pcc-gallery-preview {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin: 0 0 8px;
+}
+
+.pcc-gallery-preview img {
+	display: block;
+	width: 72px;
+	height: 72px;
+	object-fit: cover;
+	border-radius: 3px;
+}
+
+/* Request statuses */
+.pcc-status {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 10px;
+	font-size: 12px;
+	font-weight: 600;
+	white-space: nowrap;
+	background: #f0f0f1;
+	color: #1d2327;
+}
+.pcc-status--pcc_new { background: #d7efff; color: #034a73; }
+.pcc-status--pcc_progress { background: #fde4f0; color: #8a0349; }
+.pcc-status--pcc_waiting { background: #fcf0c3; color: #6b4f00; }
+.pcc-status--pcc_done { background: #d8f3dc; color: #1b5e20; }
+.pcc-status--pcc_archived { background: #e8e8e8; color: #50575e; }
+
+.pcc-request-table th {
+	width: 30%;
+	font-weight: 600;
+}
+
+.pcc-status-actions {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+}
+
+.pcc-status-actions .submitdelete {
+	color: #b32d2e;
+}
+
+/* Dashboard */
+.pcc-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	gap: 12px;
+	margin: 16px 0 24px;
+}
+
+.pcc-card {
+	display: flex;
+	flex-direction: column;
+	padding: 16px;
+	border: 1px solid #dcdcde;
+	border-inline-start: 4px solid #111;
+	border-radius: 4px;
+	background: #fff;
+	color: #1d2327;
+	text-decoration: none;
+}
+.pcc-card:hover,
+.pcc-card:focus { border-color: #0477b3; }
+.pcc-card--pcc_new { border-inline-start-color: #08a2ed; }
+.pcc-card--pcc_progress { border-inline-start-color: #f50683; }
+.pcc-card--pcc_waiting { border-inline-start-color: #fad20f; }
+
+.pcc-card__number {
+	font-size: 32px;
+	font-weight: 700;
+	line-height: 1.1;
+}
+
+.pcc-card__label {
+	color: #50575e;
+}
+
+#pcc_requests .pcc-cards {
+	grid-template-columns: repeat(2, 1fr);
+	margin-top: 0;
+}
+#pcc_requests h2 {
+	padding: 0;
+	margin: 8px 0;
+	font-size: 14px;
+}
+
+.pcc-quick {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+	gap: 8px 24px;
+}
+
+.pcc-quick__item {
+	padding: 10px 0;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.pcc-demo-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.pcc-demo-actions .button.delete {
+	color: #b32d2e;
+	border-color: #b32d2e;
+}
+
+.pcc-shortcodes code {
+	user-select: all;
+}

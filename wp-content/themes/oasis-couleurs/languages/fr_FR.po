@@ -1,0 +1,122 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: oasis-couleurs\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: oasis-couleurs\n"
+
+#: inc/customizer.php:92 inc/setup.php:90
+msgid "Oasis Couleurs"
+msgstr "Oasis Couleurs"
+
+#: inc/customizer.php:93
+msgid "Brand colours and header button. Logo and favicon: \"Site Identity\" section. Without a logo, a provisional logo (CMYK palm + site title) is displayed."
+msgstr "Couleurs de marque et bouton de l'en-tête. Logo et favicon : section « Identité du site ». Sans logo, un logo provisoire (palmier CMJN + titre du site) est affiché."
+
+#: inc/customizer.php:99
+msgid "Cyan (decorations)"
+msgstr "Cyan (décors)"
+
+#: inc/customizer.php:100
+msgid "Magenta (decorations)"
+msgstr "Magenta (décors)"
+
+#: inc/customizer.php:101
+msgid "Yellow (decorations)"
+msgstr "Jaune (décors)"
+
+#: inc/customizer.php:102
+msgid "Black (text, footer)"
+msgstr "Noir (textes, pied de page)"
+
+#: inc/customizer.php:103 inc/setup.php:160
+msgid "Buttons"
+msgstr "Boutons"
+
+#: inc/customizer.php:104 inc/footer.php:40 inc/setup.php:165
+msgid "Links"
+msgstr "Liens"
+
+#: inc/customizer.php:122
+msgid "Keep a dark enough colour so that text stays readable (contrast 4.5:1)."
+msgstr "Gardez une couleur assez foncée pour que le texte reste lisible (contraste 4,5:1)."
+
+#: inc/customizer.php:139
+msgid "Show the \"Get a Quote\" button in the header"
+msgstr "Afficher le bouton « Obtenir un devis » dans l'en-tête"
+
+#: inc/customizer.php:155
+msgid "Show the language switcher in the header (requires Polylang)"
+msgstr "Afficher le sélecteur de langue dans l'en-tête (nécessite Polylang)"
+
+#: inc/footer.php:32
+msgid "(opens in a new tab)"
+msgstr "(s'ouvre dans un nouvel onglet)"
+
+#: inc/footer.php:39
+msgid "Footer links"
+msgstr "Liens du pied de page"
+
+#: inc/footer.php:55
+msgid "Contact"
+msgstr "Contact"
+
+#: inc/footer.php:72
+msgid "Legal information"
+msgstr "Informations légales"
+
+#: inc/footer.php:99
+msgid "© %1$s %2$s. All rights reserved."
+msgstr "© %1$s %2$s. Tous droits réservés."
+
+#: inc/header.php:56
+msgid "Provisional logo: line under the name"
+msgstr "Logo provisoire : ligne sous le nom"
+
+#: inc/header.php:57
+msgid "Only used while no logo image is set."
+msgstr "Utilisée uniquement tant qu'aucune image de logo n'est définie."
+
+#: inc/header.php:98
+msgid "Language"
+msgstr "Langue"
+
+#: inc/header.php:125
+msgid "Get a Quote"
+msgstr "Obtenir un devis"
+
+#: inc/setup.php:17
+msgid "Footer – links"
+msgstr "Pied de page – liens"
+
+#: inc/setup.php:18
+msgid "Footer – legal information"
+msgstr "Pied de page – informations légales"
+
+#: inc/setup.php:140
+msgid "Cyan"
+msgstr "Cyan"
+
+#: inc/setup.php:145
+msgid "Magenta"
+msgstr "Magenta"
+
+#: inc/setup.php:150
+msgid "Yellow"
+msgstr "Jaune"
+
+#: inc/setup.php:155
+msgid "Black"
+msgstr "Noir"
+
+#: inc/setup.php:170
+msgid "Light grey"
+msgstr "Gris clair"
+
+#: inc/setup.php:175
+msgid "White"
+msgstr "Blanc"
+
