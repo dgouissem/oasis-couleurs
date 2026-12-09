@@ -50,6 +50,11 @@ final class Settings {
 			'linkedin'            => '[Liens des réseaux sociaux]',
 			'quote_page'          => 0,
 			'contact_page'        => 0,
+			'about_page'          => 0,
+			'services_page'       => 0,
+			'products_page'       => 0,
+			'portfolio_page'      => 0,
+			'legal_page'          => 0,
 			'max_file_size'       => 10,
 			'max_files'           => 5,
 			'rate_limit'          => 5,
@@ -126,6 +131,11 @@ final class Settings {
 			'notification_email'  => array( 'forms', __( 'Notification email', 'printing-company-core' ), 'email', __( 'Receives new quote and contact requests. Empty: the site administrator email.', 'printing-company-core' ) ),
 			'quote_page'          => array( 'forms', __( 'Quote request page', 'printing-company-core' ), 'page', __( 'Page containing [pcc_quote_form], in the main language. "Request a quote" buttons point to it (and to its translations).', 'printing-company-core' ) ),
 			'contact_page'        => array( 'forms', __( 'Contact page', 'printing-company-core' ), 'page', '' ),
+			'about_page'          => array( 'pages', __( 'About page', 'printing-company-core' ), 'page', __( 'Pages in the main language: links and buttons point to them and to their translations.', 'printing-company-core' ) ),
+			'services_page'       => array( 'pages', __( 'Services page', 'printing-company-core' ), 'page', '' ),
+			'products_page'       => array( 'pages', __( 'Products page', 'printing-company-core' ), 'page', '' ),
+			'portfolio_page'      => array( 'pages', __( 'Portfolio page', 'printing-company-core' ), 'page', '' ),
+			'legal_page'          => array( 'pages', __( 'Legal notice page', 'printing-company-core' ), 'page', '' ),
 			'max_file_size'       => array( 'forms', __( 'Maximum size per file (MB)', 'printing-company-core' ), 'number', __( 'Also limited by the hosting (upload_max_filesize).', 'printing-company-core' ) ),
 			'max_files'           => array( 'forms', __( 'Maximum number of files per request', 'printing-company-core' ), 'number', '' ),
 			'rate_limit'          => array( 'forms', __( 'Maximum submissions per hour and per visitor', 'printing-company-core' ), 'number', __( 'Anti-spam. The IP address is only kept as an irreversible hash for one hour.', 'printing-company-core' ) ),
@@ -153,6 +163,7 @@ final class Settings {
 			'contact' => array( __( 'Contact details', 'printing-company-core' ), __( 'Values still written in [brackets] are placeholders: they are never shown on the public site.', 'printing-company-core' ) ),
 			'social'  => array( __( 'Social networks', 'printing-company-core' ), '' ),
 			'forms'   => array( __( 'Forms and attachments', 'printing-company-core' ), '' ),
+			'pages'   => array( __( 'Site pages', 'printing-company-core' ), '' ),
 			'demo'    => array( __( 'Demonstration content', 'printing-company-core' ), '' ),
 			'privacy' => array( __( 'Personal data (GDPR)', 'printing-company-core' ), '' ),
 		);
@@ -290,14 +301,14 @@ final class Settings {
 		echo '</form>';
 		echo '<h2>' . esc_html__( 'Shortcodes', 'printing-company-core' ) . '</h2><p>' . esc_html__( 'Add them with the "Shortcode" block:', 'printing-company-core' ) . '</p><ul class="pcc-shortcodes">';
 		$shortcodes = array(
-			'[pcc_quote_form]'                        => __( 'Quote request form', 'printing-company-core' ),
-			'[pcc_contact_form]'                      => __( 'Contact form', 'printing-company-core' ),
-			'[pcc_services number="8"]'               => __( 'Services grid', 'printing-company-core' ),
-			'[pcc_products category=""]'              => __( 'Products grid (optional category slug)', 'printing-company-core' ),
-			'[pcc_portfolio number="6" filter="yes"]' => __( 'Portfolio, filterable by category', 'printing-company-core' ),
-			'[pcc_testimonials number="3"]'           => __( 'Testimonials (only those authorised for publication)', 'printing-company-core' ),
-			'[pcc_contact_info]'                      => __( 'Contact details (completed fields only)', 'printing-company-core' ),
-			'[pcc_social_links]'                      => __( 'Social network links (completed fields only)', 'printing-company-core' ),
+			'[pcc_quote_form]'              => __( 'Quote request form', 'printing-company-core' ),
+			'[pcc_contact_form]'            => __( 'Contact form', 'printing-company-core' ),
+			'[pcc_services number="8"]'     => __( 'Services grid', 'printing-company-core' ),
+			'[pcc_products category=""]'    => __( 'Products grid (optional category slug)', 'printing-company-core' ),
+			'[pcc_portfolio number="6" filter="yes" more="yes"]' => __( 'Portfolio, filterable by category ("more" adds a link to the Portfolio page)', 'printing-company-core' ),
+			'[pcc_testimonials number="3"]' => __( 'Testimonials (only those authorised for publication)', 'printing-company-core' ),
+			'[pcc_contact_info]'            => __( 'Contact details (completed fields only)', 'printing-company-core' ),
+			'[pcc_social_links]'            => __( 'Social network links (completed fields only)', 'printing-company-core' ),
 		);
 		foreach ( $shortcodes as $code => $label ) {
 			echo '<li><code>' . esc_html( $code ) . '</code> — ' . esc_html( $label ) . '</li>';

@@ -22,6 +22,29 @@ function pcc_is_placeholder( $value ): bool {
 }
 
 /**
+ * Whether a text still contains a placeholder such as "[Adresse à renseigner]" somewhere inside it.
+ * A placeholder is a bracketed text containing at least one space; registered shortcodes such as
+ * [pcc_products category="x"] are not placeholders.
+ *
+ * @param string $text Text (HTML allowed).
+ */
+function pcc_has_placeholder( string $text ): bool {
+	if ( false === strpos( $text, '[' ) || ! preg_match_all( '/\[([^\[\]\/][^\[\]]*)\]/u', $text, $matches ) ) {
+		return false;
+	}
+	foreach ( $matches[1] as $inner ) {
+		if ( ! preg_match( '/\s/u', $inner ) ) {
+			continue;
+		}
+		if ( preg_match( '/^([\w-]+)[\s\]]/', $inner . ']', $tag ) && function_exists( 'shortcode_exists' ) && shortcode_exists( $tag[1] ) ) {
+			continue;
+		}
+		return true;
+	}
+	return false;
+}
+
+/**
  * Read one plugin setting.
  *
  * @param string $key     Setting key.
@@ -78,12 +101,23 @@ function pcc_translated_post_id( int $page_id ): int {
  * @param array $args Optional query args, e.g. array( 'pcc_product' => 12 ).
  */
 function pcc_quote_url( array $args = array() ): string {
-	$page_id = pcc_translated_post_id( (int) pcc_get_setting( 'quote_page', 0 ) );
-	$url     = $page_id ? get_permalink( $page_id ) : '';
-	if ( ! $url ) {
-		$url = home_url( '/' );
-	}
+	$url = pcc_page_url( 'quote' );
 	return $args ? add_query_arg( array_map( 'rawurlencode', $args ), $url ) : $url;
+}
+
+/**
+ * URL of one of the site pages (about, services, products, portfolio, quote, contact, legal) in the
+ * current language. Falls back to the home page when the page is not set in Oasis Couleurs > Settings.
+ *
+ * @param string $key Page key.
+ */
+function pcc_page_url( string $key ): string {
+	$page_id = pcc_translated_post_id( (int) pcc_get_setting( $key . '_page', 0 ) );
+	$url     = $page_id && 'publish' === get_post_status( $page_id ) ? (string) get_permalink( $page_id ) : '';
+	if ( ! $url ) {
+		$url = function_exists( 'pll_home_url' ) ? (string) pll_home_url() : home_url( '/' );
+	}
+	return $url;
 }
 
 /**

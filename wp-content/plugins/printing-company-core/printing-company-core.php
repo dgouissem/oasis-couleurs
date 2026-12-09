@@ -3,7 +3,7 @@
  * Plugin Name:       Printing Company Core
  * Plugin URI:        https://oasiscouleurs.com
  * Description:       Fonctionnalités métier d'Oasis Couleurs : services, produits, réalisations, témoignages, demandes de devis et de contact, pièces jointes sécurisées, tableau de bord et contenus de démonstration.
- * Version:           0.2.0
+ * Version:           0.3.0
  * Requires at least: 6.8
  * Requires PHP:      8.1
  * Author:            Oasis Couleurs
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PCC_VERSION', '0.2.0' );
+define( 'PCC_VERSION', '0.3.0' );
 define( 'PCC_FILE', __FILE__ );
 define( 'PCC_PATH', plugin_dir_path( __FILE__ ) );
 define( 'PCC_URL', plugin_dir_url( __FILE__ ) );
@@ -30,6 +30,11 @@ require_once PCC_PATH . 'includes/class-uploads.php';
 require_once PCC_PATH . 'includes/class-forms.php';
 require_once PCC_PATH . 'includes/class-quotes-admin.php';
 require_once PCC_PATH . 'includes/class-dashboard.php';
+require_once PCC_PATH . 'includes/class-blocks.php';
+require_once PCC_PATH . 'includes/class-multilingual.php';
+require_once PCC_PATH . 'includes/class-content.php';
+require_once PCC_PATH . 'includes/class-seo.php';
+require_once PCC_PATH . 'includes/class-placeholders.php';
 require_once PCC_PATH . 'includes/class-demo.php';
 require_once PCC_PATH . 'includes/class-frontend.php';
 require_once PCC_PATH . 'includes/class-privacy.php';
@@ -52,6 +57,9 @@ PrintingCompanyCore\Dashboard::init();
 PrintingCompanyCore\Demo::init();
 PrintingCompanyCore\Frontend::init();
 PrintingCompanyCore\Privacy::init();
+PrintingCompanyCore\Multilingual::init();
+PrintingCompanyCore\SEO::init();
+PrintingCompanyCore\Placeholders::init();
 
 if ( defined( 'WP_CLI' ) && WP_CLI ) {
 	require_once PCC_PATH . 'includes/class-cli.php';

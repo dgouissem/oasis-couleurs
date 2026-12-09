@@ -1,8 +1,9 @@
 <?php
 /**
- * Initial and demonstration content: import, visibility switch, removal, admin badges.
+ * Initial and demonstration content: admin page (languages, import), visibility switch, removal, badges.
  *
- * - Services and categories from the specification are initial content (ready to publish).
+ * - Pages, services and categories from the specification are initial content (ready to publish),
+ *   imported in French, English and Arabic by Content::import().
  * - Products, portfolio projects and testimonials are demonstration content, flagged with
  *   _pcc_is_demo = 1, labelled in the administration and hidden from the public site when the
  *   "Show demonstration content" setting is off.
@@ -109,7 +110,19 @@ final class Demo {
 			echo '<div class="notice notice-success is-dismissible"><p>' . esc_html__( 'Done.', 'printing-company-core' ) . '</p></div>';
 		}
 
-		echo '<p>' . esc_html__( 'The import creates the 8 services and the categories described in the specification (initial content, ready to publish), plus example products, portfolio projects and testimonials flagged as demonstration content. Running it again never creates duplicates.', 'printing-company-core' ) . '</p>';
+		if ( Multilingual::available() ) {
+			$missing = array_diff( array_keys( Content::structure()['languages'] ), Multilingual::languages() );
+			echo '<h2>' . esc_html__( '1. Languages', 'printing-company-core' ) . '</h2><p>' . esc_html__( 'Creates French (main language, at the root of the site), English (/en/) and Arabic (/ar/, right to left) in Polylang and applies the recommended settings.', 'printing-company-core' ) . '</p>';
+			echo '<p><strong>' . esc_html( $missing ? __( 'Missing languages:', 'printing-company-core' ) . ' ' . implode( ', ', $missing ) : __( 'The three languages are configured.', 'printing-company-core' ) ) . '</strong></p>';
+			echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">';
+			wp_nonce_field( 'pcc_demo_languages' );
+			echo '<input type="hidden" name="action" value="pcc_demo" /><input type="hidden" name="pcc_action" value="languages" />';
+			submit_button( __( 'Set up the languages', 'printing-company-core' ), $missing ? 'primary' : 'secondary', 'submit', false );
+			echo '</form><h2>' . esc_html__( '2. Content', 'printing-company-core' ) . '</h2>';
+		} else {
+			echo '<div class="notice notice-warning inline"><p>' . esc_html__( 'Polylang is not active: the content will only be imported in French.', 'printing-company-core' ) . '</p></div>';
+		}
+		echo '<p>' . esc_html__( 'The import creates, in each language, the pages (home, about, services, products, portfolio, quote, contact, legal notice, privacy policy), the 8 services, the categories, the menus and the SEO titles and descriptions from the specification, plus example products, portfolio projects and testimonials flagged as demonstration content. Running it again never creates duplicates and never overwrites what you edited.', 'printing-company-core' ) . '</p>';
 		echo '<p>' . esc_html__( 'Demonstration items carry a "Demonstration content" label in the lists. Portfolio projects show "Presentation example – demonstration project" and testimonials show "Example testimonial – to be replaced with an authentic client review" on the public site.', 'printing-company-core' ) . '</p>';
 
 		/* translators: %d: number of items. */
@@ -143,6 +156,9 @@ final class Demo {
 			wp_die( esc_html__( 'Not allowed.', 'printing-company-core' ), '', array( 'response' => 403 ) );
 		}
 		switch ( $action ) {
+			case 'languages':
+				Multilingual::setup( Content::structure()['languages'] );
+				break;
 			case 'import':
 				self::import();
 				break;
@@ -158,126 +174,12 @@ final class Demo {
 	}
 
 	/**
-	 * Import content. Idempotent thanks to the _pcc_seed_key meta.
+	 * Import the initial content in every configured language (see Content::import()).
 	 *
 	 * @return int Number of items created.
 	 */
 	public static function import(): int {
-		$data    = require PCC_PATH . 'includes/demo-data.php';
-		$created = 0;
-		$lang    = function_exists( 'pll_default_language' ) ? (string) pll_default_language() : '';
-
-		foreach ( $data['terms'] as $taxonomy => $terms ) {
-			foreach ( $terms as $slug => $name ) {
-				if ( ! term_exists( $slug, $taxonomy ) ) {
-					$term = wp_insert_term( $name, $taxonomy, array( 'slug' => $slug ) );
-					if ( ! is_wp_error( $term ) && $lang && function_exists( 'pll_set_term_language' ) ) {
-						pll_set_term_language( (int) $term['term_id'], $lang );
-					}
-				}
-			}
-		}
-
-		$ids = array();
-		foreach ( $data['posts'] as $key => $item ) {
-			$existing = get_posts(
-				array(
-					'post_type'        => $item['type'],
-					'post_status'      => 'any',
-					'posts_per_page'   => 1,
-					'fields'           => 'ids',
-					'meta_key'         => '_pcc_seed_key', // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_key
-					'meta_value'       => $key, // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_value
-					'lang'             => '',
-					'pcc_include_demo' => true,
-				)
-			);
-			if ( $existing ) {
-				$ids[ $key ] = (int) $existing[0];
-				continue;
-			}
-			$post_id = wp_insert_post(
-				array(
-					'post_type'    => $item['type'],
-					'post_status'  => 'publish',
-					'post_title'   => $item['title'],
-					'post_excerpt' => $item['excerpt'] ?? '',
-					'post_content' => $item['content'] ?? '',
-					'menu_order'   => $item['order'] ?? 0,
-				),
-				true
-			);
-			if ( is_wp_error( $post_id ) ) {
-				continue;
-			}
-			$ids[ $key ] = (int) $post_id;
-			++$created;
-			update_post_meta( $post_id, '_pcc_seed_key', $key );
-			foreach ( $item['meta'] ?? array() as $meta_key => $meta_value ) {
-				update_post_meta( $post_id, $meta_key, $meta_value );
-			}
-			if ( ! empty( $item['demo'] ) ) {
-				update_post_meta( $post_id, '_pcc_is_demo', '1' );
-			}
-			foreach ( $item['terms'] ?? array() as $taxonomy => $slugs ) {
-				wp_set_object_terms( $post_id, (array) $slugs, $taxonomy );
-			}
-			if ( $lang && function_exists( 'pll_set_post_language' ) ) {
-				pll_set_post_language( $post_id, $lang );
-			}
-		}
-
-		// Links between items (product -> service) once all IDs are known.
-		foreach ( $data['posts'] as $key => $item ) {
-			if ( ! empty( $item['service'] ) && isset( $ids[ $key ], $ids[ $item['service'] ] ) && ! get_post_meta( $ids[ $key ], '_pcc_related_service', true ) ) {
-				update_post_meta( $ids[ $key ], '_pcc_related_service', (string) $ids[ $item['service'] ] );
-			}
-		}
-
-		self::ensure_form_pages( $lang );
-		return $created;
-	}
-
-	/**
-	 * Create the quote and contact pages when they are not configured yet.
-	 *
-	 * @param string $lang Default language slug (Polylang) or empty.
-	 */
-	private static function ensure_form_pages( string $lang ): void {
-		$pages = array(
-			'quote_page'   => array(
-				'title'   => 'Demander un devis',
-				'slug'    => 'demander-un-devis',
-				'content' => "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Parlons de votre projet</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Décrivez votre besoin en quelques étapes. Plus votre demande sera précise, mieux nous pourrons comprendre votre projet et préparer une proposition adaptée.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[pcc_quote_form]\n<!-- /wp:shortcode -->",
-			),
-			'contact_page' => array(
-				'title'   => 'Contact',
-				'slug'    => 'contact',
-				'content' => "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Contactez Oasis Couleurs</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Une question, une idée ou un projet d'impression ? Nous sommes à votre écoute. Présentez-nous votre besoin et utilisez le formulaire ci-dessous pour nous contacter.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[pcc_contact_info]\n<!-- /wp:shortcode -->\n\n<!-- wp:shortcode -->\n[pcc_contact_form]\n<!-- /wp:shortcode -->",
-			),
-		);
-		foreach ( $pages as $setting => $page ) {
-			$current = (int) pcc_get_setting( $setting, 0 );
-			if ( $current && get_post( $current ) ) {
-				continue;
-			}
-			$existing = get_page_by_path( $page['slug'] );
-			$page_id  = $existing ? $existing->ID : wp_insert_post(
-				array(
-					'post_type'    => 'page',
-					'post_status'  => 'publish',
-					'post_title'   => $page['title'],
-					'post_name'    => $page['slug'],
-					'post_content' => $page['content'],
-				)
-			);
-			if ( $page_id && ! is_wp_error( $page_id ) ) {
-				Settings::set( $setting, (int) $page_id );
-				if ( ! $existing && $lang && function_exists( 'pll_set_post_language' ) ) {
-					pll_set_post_language( (int) $page_id, $lang );
-				}
-			}
-		}
+		return Content::import();
 	}
 
 	/**

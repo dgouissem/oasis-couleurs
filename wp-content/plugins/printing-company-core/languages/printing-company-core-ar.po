@@ -160,10 +160,6 @@ msgstr ""
 msgid "Done."
 msgstr ""
 
-#: includes/class-demo.php:112
-msgid "The import creates the 8 services and the categories described in the specification (initial content, ready to publish), plus example products, portfolio projects and testimonials flagged as demonstration content. Running it again never creates duplicates."
-msgstr ""
-
 #: includes/class-demo.php:113
 msgid "Demonstration items carry a \"Demonstration content\" label in the lists. Portfolio projects show \"Presentation example – demonstration project\" and testimonials show \"Example testimonial – to be replaced with an authentic client review\" on the public site."
 msgstr ""
@@ -923,10 +919,6 @@ msgstr ""
 msgid "Products grid (optional category slug)"
 msgstr ""
 
-#: includes/class-settings.php:297
-msgid "Portfolio, filterable by category"
-msgstr ""
-
 #: includes/class-settings.php:298
 msgid "Testimonials (only those authorised for publication)"
 msgstr ""
@@ -973,3 +965,50 @@ msgstr ""
 msgid "Price on request"
 msgstr "السعر عند الطلب"
 
+msgid "1. Languages"
+msgstr ""
+
+msgid "2. Content"
+msgstr ""
+
+msgid "About page"
+msgstr ""
+
+msgid "Creates French (main language, at the root of the site), English (/en/) and Arabic (/ar/, right to left) in Polylang and applies the recommended settings."
+msgstr ""
+
+msgid "Legal notice page"
+msgstr ""
+
+msgid "Missing languages:"
+msgstr ""
+
+msgid "Pages in the main language: links and buttons point to them and to their translations."
+msgstr ""
+
+msgid "Polylang is not active: the content will only be imported in French."
+msgstr ""
+
+msgid "Portfolio page"
+msgstr ""
+
+msgid "Portfolio, filterable by category (\"more\" adds a link to the Portfolio page)"
+msgstr ""
+
+msgid "Products page"
+msgstr ""
+
+msgid "Services page"
+msgstr ""
+
+msgid "Set up the languages"
+msgstr ""
+
+msgid "Site pages"
+msgstr ""
+
+msgid "The import creates, in each language, the pages (home, about, services, products, portfolio, quote, contact, legal notice, privacy policy), the 8 services, the categories, the menus and the SEO titles and descriptions from the specification, plus example products, portfolio projects and testimonials flagged as demonstration content. Running it again never creates duplicates and never overwrites what you edited."
+msgstr ""
+
+msgid "The three languages are configured."
+msgstr ""

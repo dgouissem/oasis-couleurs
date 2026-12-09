@@ -397,6 +397,16 @@ input[type="submit"]:hover,
 	background: var(--oc-cmyk-stripe);
 }
 
+/* Short notice (e.g. "Price on request" on the Products page) */
+.oc-notice {
+	display: inline-block;
+	padding: 0.35rem 0.9rem;
+	border-inline-start: 4px solid var(--oc-yellow);
+	border-radius: 4px;
+	background: var(--oc-neutral-100);
+	font-weight: 600;
+}
+
 /* Hero */
 .oc-hero,
 .oc-cta {

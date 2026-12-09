@@ -37,6 +37,7 @@ Puis ouvrir http://localhost:8080. Détails et alternative XAMPP :
 - [Note technique : choix des outils et licences](docs/technical-brief.md)
 - [Installation locale (Docker ou XAMPP)](docs/local-setup.md)
 - [Extension métier et thème enfant : fonctionnement, administration, tests](docs/plugin-and-theme.md)
+- [Contenus FR / EN / AR et SEO : import, traductions, éléments à compléter](docs/content-and-seo.md)
 - À venir : guide de déploiement OVHcloud + FileZilla, sauvegardes et
   maintenance, guide d'administration.
 
@@ -44,7 +45,7 @@ Puis ouvrir http://localhost:8080. Détails et alternative XAMPP :
 
 1. ✅ Fondations : dépôt, environnement local, choix des outils
 2. ✅ Extension `printing-company-core` et thème enfant
-3. ⏳ Contenus FR / EN / AR et SEO
+3. ✅ Contenus FR / EN / AR et SEO
 4. ⏳ Déploiement OVHcloud et documentation de maintenance
 
 ## Règles du projet

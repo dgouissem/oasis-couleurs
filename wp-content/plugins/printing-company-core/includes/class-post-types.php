@@ -77,7 +77,8 @@ final class Post_Types {
 			'public'        => true,
 			'show_in_rest'  => true,
 			'menu_position' => 25,
-			'has_archive'   => true,
+			// Lists are pages (Services, Products, Portfolio) with an editable, translated introduction.
+			'has_archive'   => false,
 		);
 
 		register_post_type(

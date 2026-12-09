@@ -160,10 +160,6 @@ msgstr "Contenus initiaux et de démonstration"
 msgid "Done."
 msgstr "Terminé."
 
-#: includes/class-demo.php:112
-msgid "The import creates the 8 services and the categories described in the specification (initial content, ready to publish), plus example products, portfolio projects and testimonials flagged as demonstration content. Running it again never creates duplicates."
-msgstr "L'import crée les 8 services et les catégories décrits dans le cahier des charges (contenu initial, prêt à publier), ainsi que des produits, réalisations et témoignages d'exemple signalés comme contenus de démonstration. Le relancer ne crée jamais de doublons."
-
 #: includes/class-demo.php:113
 msgid "Demonstration items carry a \"Demonstration content\" label in the lists. Portfolio projects show \"Presentation example – demonstration project\" and testimonials show \"Example testimonial – to be replaced with an authentic client review\" on the public site."
 msgstr "Les éléments de démonstration portent l'étiquette « Contenu de démonstration » dans les listes. Sur le site public, les réalisations affichent « Exemple de présentation – projet de démonstration » et les témoignages « Exemple de témoignage – à remplacer par un avis client authentique »."
@@ -923,10 +919,6 @@ msgstr "Grille des services"
 msgid "Products grid (optional category slug)"
 msgstr "Grille des produits (slug de catégorie facultatif)"
 
-#: includes/class-settings.php:297
-msgid "Portfolio, filterable by category"
-msgstr "Réalisations, filtrables par catégorie"
-
 #: includes/class-settings.php:298
 msgid "Testimonials (only those authorised for publication)"
 msgstr "Témoignages (uniquement ceux autorisés à la publication)"
@@ -969,3 +961,50 @@ msgstr "Fichier introuvable."
 msgid "Price on request"
 msgstr "Tarif sur devis"
 
+msgid "1. Languages"
+msgstr "1. Langues"
+
+msgid "2. Content"
+msgstr "2. Contenus"
+
+msgid "About page"
+msgstr "Page À propos"
+
+msgid "Creates French (main language, at the root of the site), English (/en/) and Arabic (/ar/, right to left) in Polylang and applies the recommended settings."
+msgstr "Crée le français (langue principale, à la racine du site), l'anglais (/en/) et l'arabe (/ar/, de droite à gauche) dans Polylang et applique les réglages recommandés."
+
+msgid "Legal notice page"
+msgstr "Page Mentions légales"
+
+msgid "Missing languages:"
+msgstr "Langues manquantes :"
+
+msgid "Pages in the main language: links and buttons point to them and to their translations."
+msgstr "Pages dans la langue principale : les liens et boutons pointent vers elles et vers leurs traductions."
+
+msgid "Polylang is not active: the content will only be imported in French."
+msgstr "Polylang n'est pas activé : les contenus seront importés en français uniquement."
+
+msgid "Portfolio page"
+msgstr "Page Réalisations"
+
+msgid "Portfolio, filterable by category (\"more\" adds a link to the Portfolio page)"
+msgstr "Réalisations filtrables par catégorie (« more » ajoute un lien vers la page Réalisations)"
+
+msgid "Products page"
+msgstr "Page Produits"
+
+msgid "Services page"
+msgstr "Page Services"
+
+msgid "Set up the languages"
+msgstr "Configurer les langues"
+
+msgid "Site pages"
+msgstr "Pages du site"
+
+msgid "The import creates, in each language, the pages (home, about, services, products, portfolio, quote, contact, legal notice, privacy policy), the 8 services, the categories, the menus and the SEO titles and descriptions from the specification, plus example products, portfolio projects and testimonials flagged as demonstration content. Running it again never creates duplicates and never overwrites what you edited."
+msgstr "L'import crée, dans chaque langue, les pages (accueil, à propos, services, produits, réalisations, devis, contact, mentions légales, politique de confidentialité), les 8 services, les catégories, les menus ainsi que les titres et descriptions SEO du cahier des charges, et des produits, réalisations et témoignages d'exemple signalés comme contenus de démonstration. Le relancer ne crée jamais de doublon et ne remplace jamais ce que vous avez modifié."
+
+msgid "The three languages are configured."
+msgstr "Les trois langues sont configurées."

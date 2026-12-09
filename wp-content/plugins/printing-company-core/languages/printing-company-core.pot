@@ -34,11 +34,11 @@ msgstr ""
 msgid "Latest requests"
 msgstr ""
 
-#: includes/class-dashboard.php:102 includes/class-post-types.php:155
+#: includes/class-dashboard.php:102 includes/class-post-types.php:156
 msgid "No request yet."
 msgstr ""
 
-#: includes/class-dashboard.php:105 includes/class-post-types.php:150 includes/class-quotes-admin.php:61
+#: includes/class-dashboard.php:105 includes/class-post-types.php:151 includes/class-quotes-admin.php:61
 msgid "Request"
 msgstr ""
 
@@ -70,19 +70,19 @@ msgstr ""
 msgid "Quick access"
 msgstr ""
 
-#: includes/class-dashboard.php:134 includes/class-post-types.php:86
+#: includes/class-dashboard.php:134 includes/class-post-types.php:87
 msgid "Services"
 msgstr ""
 
-#: includes/class-dashboard.php:135 includes/class-post-types.php:101
+#: includes/class-dashboard.php:135 includes/class-post-types.php:102
 msgid "Products"
 msgstr ""
 
-#: includes/class-dashboard.php:136 includes/class-post-types.php:118
+#: includes/class-dashboard.php:136 includes/class-post-types.php:119
 msgid "Portfolio"
 msgstr ""
 
-#: includes/class-dashboard.php:137 includes/class-post-types.php:133
+#: includes/class-dashboard.php:137 includes/class-post-types.php:134
 msgid "Testimonials"
 msgstr ""
 
@@ -134,7 +134,7 @@ msgstr ""
 msgid "To be completed (hidden on the site until then): %s."
 msgstr ""
 
-#: includes/class-dashboard.php:178 includes/class-settings.php:111 includes/class-settings.php:111
+#: includes/class-dashboard.php:178 includes/class-settings.php:116 includes/class-settings.php:116
 msgid "Settings"
 msgstr ""
 
@@ -142,69 +142,97 @@ msgstr ""
 msgid "Oasis Couleurs – Requests"
 msgstr ""
 
-#: includes/class-demo.php:95 includes/class-demo.php:325 includes/class-fields.php:38 includes/class-fields.php:209
+#: includes/class-demo.php:96 includes/class-demo.php:227 includes/class-fields.php:38 includes/class-fields.php:209
 msgid "Demonstration content"
 msgstr ""
 
-#: includes/class-demo.php:95
+#: includes/class-demo.php:96
 msgid "Demo content"
 msgstr ""
 
-#: includes/class-demo.php:104
+#: includes/class-demo.php:105
 msgid "Initial and demonstration content"
 msgstr ""
 
-#: includes/class-demo.php:109
+#: includes/class-demo.php:110
 msgid "Done."
 msgstr ""
 
-#: includes/class-demo.php:112
-msgid "The import creates the 8 services and the categories described in the specification (initial content, ready to publish), plus example products, portfolio projects and testimonials flagged as demonstration content. Running it again never creates duplicates."
+#: includes/class-demo.php:115
+msgid "1. Languages"
 msgstr ""
 
-#: includes/class-demo.php:113
-msgid "Demonstration items carry a \"Demonstration content\" label in the lists. Portfolio projects show \"Presentation example – demonstration project\" and testimonials show \"Example testimonial – to be replaced with an authentic client review\" on the public site."
+#: includes/class-demo.php:115
+msgid "Creates French (main language, at the root of the site), English (/en/) and Arabic (/ar/, right to left) in Polylang and applies the recommended settings."
 msgstr ""
 
 #: includes/class-demo.php:116
+msgid "Missing languages:"
+msgstr ""
+
+#: includes/class-demo.php:116
+msgid "The three languages are configured."
+msgstr ""
+
+#: includes/class-demo.php:120
+msgid "Set up the languages"
+msgstr ""
+
+#: includes/class-demo.php:121
+msgid "2. Content"
+msgstr ""
+
+#: includes/class-demo.php:123
+msgid "Polylang is not active: the content will only be imported in French."
+msgstr ""
+
+#: includes/class-demo.php:125
+msgid "The import creates, in each language, the pages (home, about, services, products, portfolio, quote, contact, legal notice, privacy policy), the 8 services, the categories, the menus and the SEO titles and descriptions from the specification, plus example products, portfolio projects and testimonials flagged as demonstration content. Running it again never creates duplicates and never overwrites what you edited."
+msgstr ""
+
+#: includes/class-demo.php:126
+msgid "Demonstration items carry a \"Demonstration content\" label in the lists. Portfolio projects show \"Presentation example – demonstration project\" and testimonials show \"Example testimonial – to be replaced with an authentic client review\" on the public site."
+msgstr ""
+
+#: includes/class-demo.php:129
 msgid "%d demonstration item."
 msgid_plural "%d demonstration items."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-demo.php:117
+#: includes/class-demo.php:130
 msgid "Currently visible on the public site."
 msgstr ""
 
-#: includes/class-demo.php:117
+#: includes/class-demo.php:130
 msgid "Currently hidden from the public site."
 msgstr ""
 
-#: includes/class-demo.php:120
+#: includes/class-demo.php:133
 msgid "Import initial and demonstration content"
 msgstr ""
 
-#: includes/class-demo.php:121
+#: includes/class-demo.php:134
 msgid "Hide demonstration content"
 msgstr ""
 
-#: includes/class-demo.php:121 includes/class-settings.php:132
+#: includes/class-demo.php:134 includes/class-settings.php:142
 msgid "Show demonstration content"
 msgstr ""
 
-#: includes/class-demo.php:122
+#: includes/class-demo.php:135
 msgid "Delete demonstration content permanently"
 msgstr ""
 
-#: includes/class-demo.php:129
+#: includes/class-demo.php:142
 msgid "Delete all demonstration content permanently?"
 msgstr ""
 
-#: includes/class-demo.php:143
+#: includes/class-demo.php:156
 msgid "Not allowed."
 msgstr ""
 
-#: includes/class-demo.php:313 includes/class-demo.php:337
+#: includes/class-demo.php:215 includes/class-demo.php:239
 msgid "Demo"
 msgstr ""
 
@@ -420,7 +448,7 @@ msgstr ""
 msgid "Submit My Request"
 msgstr ""
 
-#: includes/class-forms.php:336 includes/class-settings.php:215
+#: includes/class-forms.php:336 includes/class-settings.php:226
 msgid "— Select —"
 msgstr ""
 
@@ -550,24 +578,28 @@ msgstr ""
 msgid "Learn more"
 msgstr ""
 
-#: includes/class-frontend.php:363
+#: includes/class-frontend.php:364
 msgid "Filter projects by category"
 msgstr ""
 
-#: includes/class-frontend.php:364
+#: includes/class-frontend.php:365
 msgid "All"
 msgstr ""
 
-#: includes/class-frontend.php:372
+#: includes/class-frontend.php:374
 msgid "View All Projects"
 msgstr ""
 
-#: includes/class-frontend.php:410
+#: includes/class-frontend.php:413
 msgid "Rated %d out of 5"
 msgstr ""
 
-#: includes/class-frontend.php:464
+#: includes/class-frontend.php:467
 msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/class-placeholders.php:100 includes/class-settings.php:235
+msgid "To be completed"
 msgstr ""
 
 #: includes/class-post-types.php:55
@@ -595,95 +627,95 @@ msgctxt "quote status"
 msgid "Archived"
 msgstr ""
 
-#: includes/class-post-types.php:86
+#: includes/class-post-types.php:87
 msgid "Service"
 msgstr ""
 
-#: includes/class-post-types.php:101
+#: includes/class-post-types.php:102
 msgid "Product"
 msgstr ""
 
-#: includes/class-post-types.php:118
+#: includes/class-post-types.php:119
 msgid "Project"
 msgstr ""
 
-#: includes/class-post-types.php:133
+#: includes/class-post-types.php:134
 msgid "Testimonial"
 msgstr ""
 
-#: includes/class-post-types.php:149 includes/class-post-types.php:151
+#: includes/class-post-types.php:150 includes/class-post-types.php:152
 msgid "Requests"
 msgstr ""
 
-#: includes/class-post-types.php:152 includes/class-privacy.php:57 includes/class-privacy.php:70 includes/class-privacy.php:114
+#: includes/class-post-types.php:153 includes/class-privacy.php:57 includes/class-privacy.php:70 includes/class-privacy.php:114
 msgid "Quote and contact requests"
 msgstr ""
 
-#: includes/class-post-types.php:153 includes/class-quotes-admin.php:234
+#: includes/class-post-types.php:154 includes/class-quotes-admin.php:234
 msgid "Request details"
 msgstr ""
 
-#: includes/class-post-types.php:154
+#: includes/class-post-types.php:155
 msgid "Search requests"
 msgstr ""
 
-#: includes/class-post-types.php:156
+#: includes/class-post-types.php:157
 msgid "No request in the trash."
 msgstr ""
 
-#: includes/class-post-types.php:205
+#: includes/class-post-types.php:206
 msgid "Product categories"
 msgstr ""
 
-#: includes/class-post-types.php:205
+#: includes/class-post-types.php:206
 msgid "Product category"
 msgstr ""
 
-#: includes/class-post-types.php:220
+#: includes/class-post-types.php:221
 msgid "Project categories"
 msgstr ""
 
-#: includes/class-post-types.php:220
+#: includes/class-post-types.php:221
 msgid "Project category"
 msgstr ""
 
-#: includes/class-post-types.php:244 includes/class-post-types.php:272
+#: includes/class-post-types.php:245 includes/class-post-types.php:273
 msgid "Add: %s"
 msgstr ""
 
-#: includes/class-post-types.php:246 includes/class-post-types.php:274
+#: includes/class-post-types.php:247 includes/class-post-types.php:275
 msgid "Edit: %s"
 msgstr ""
 
-#: includes/class-post-types.php:248
+#: includes/class-post-types.php:249
 msgid "New: %s"
 msgstr ""
 
-#: includes/class-post-types.php:250
+#: includes/class-post-types.php:251
 msgid "View: %s"
 msgstr ""
 
-#: includes/class-post-types.php:252 includes/class-post-types.php:275
+#: includes/class-post-types.php:253 includes/class-post-types.php:276
 msgid "Search"
 msgstr ""
 
-#: includes/class-post-types.php:253
+#: includes/class-post-types.php:254
 msgid "Nothing found."
 msgstr ""
 
-#: includes/class-post-types.php:254
+#: includes/class-post-types.php:255
 msgid "Nothing found in the trash."
 msgstr ""
 
-#: includes/class-post-types.php:255
+#: includes/class-post-types.php:256
 msgid "Main image"
 msgstr ""
 
-#: includes/class-post-types.php:256
+#: includes/class-post-types.php:257
 msgid "Set main image"
 msgstr ""
 
-#: includes/class-post-types.php:270
+#: includes/class-post-types.php:271
 msgid "Categories"
 msgstr ""
 
@@ -711,7 +743,7 @@ msgstr ""
 msgid "Type"
 msgstr ""
 
-#: includes/class-quotes-admin.php:64 includes/helpers.php:110
+#: includes/class-quotes-admin.php:64 includes/helpers.php:144
 msgid "Email"
 msgstr ""
 
@@ -785,155 +817,179 @@ msgstr ""
 msgid "Move to trash"
 msgstr ""
 
-#: includes/class-settings.php:119
+#: includes/class-settings.php:124
 msgid "Public email address"
 msgstr ""
 
-#: includes/class-settings.php:120 includes/helpers.php:118
+#: includes/class-settings.php:125 includes/helpers.php:152
 msgid "Phone"
 msgstr ""
 
-#: includes/class-settings.php:121 includes/helpers.php:126
+#: includes/class-settings.php:126 includes/helpers.php:160
 msgid "Address"
 msgstr ""
 
-#: includes/class-settings.php:121 includes/class-settings.php:122
+#: includes/class-settings.php:126 includes/class-settings.php:127
 msgid "Translatable in Languages > Translations (Polylang)."
 msgstr ""
 
-#: includes/class-settings.php:122 includes/helpers.php:134
+#: includes/class-settings.php:127 includes/helpers.php:168
 msgid "Opening hours"
 msgstr ""
 
-#: includes/class-settings.php:123
+#: includes/class-settings.php:128
 msgid "Full address of the official page, starting with https://"
 msgstr ""
 
-#: includes/class-settings.php:126
+#: includes/class-settings.php:131
 msgid "Notification email"
 msgstr ""
 
-#: includes/class-settings.php:126
+#: includes/class-settings.php:131
 msgid "Receives new quote and contact requests. Empty: the site administrator email."
 msgstr ""
 
-#: includes/class-settings.php:127
+#: includes/class-settings.php:132
 msgid "Quote request page"
 msgstr ""
 
-#: includes/class-settings.php:127
+#: includes/class-settings.php:132
 msgid "Page containing [pcc_quote_form], in the main language. \"Request a quote\" buttons point to it (and to its translations)."
 msgstr ""
 
-#: includes/class-settings.php:128
+#: includes/class-settings.php:133
 msgid "Contact page"
 msgstr ""
 
-#: includes/class-settings.php:129
+#: includes/class-settings.php:134
+msgid "About page"
+msgstr ""
+
+#: includes/class-settings.php:134
+msgid "Pages in the main language: links and buttons point to them and to their translations."
+msgstr ""
+
+#: includes/class-settings.php:135
+msgid "Services page"
+msgstr ""
+
+#: includes/class-settings.php:136
+msgid "Products page"
+msgstr ""
+
+#: includes/class-settings.php:137
+msgid "Portfolio page"
+msgstr ""
+
+#: includes/class-settings.php:138
+msgid "Legal notice page"
+msgstr ""
+
+#: includes/class-settings.php:139
 msgid "Maximum size per file (MB)"
 msgstr ""
 
-#: includes/class-settings.php:129
+#: includes/class-settings.php:139
 msgid "Also limited by the hosting (upload_max_filesize)."
 msgstr ""
 
-#: includes/class-settings.php:130
+#: includes/class-settings.php:140
 msgid "Maximum number of files per request"
 msgstr ""
 
-#: includes/class-settings.php:131
+#: includes/class-settings.php:141
 msgid "Maximum submissions per hour and per visitor"
 msgstr ""
 
-#: includes/class-settings.php:131
+#: includes/class-settings.php:141
 msgid "Anti-spam. The IP address is only kept as an irreversible hash for one hour."
 msgstr ""
 
-#: includes/class-settings.php:132
+#: includes/class-settings.php:142
 msgid "Untick before the final launch: fictitious products, projects and testimonials disappear from the public site (they stay in the administration)."
 msgstr ""
 
-#: includes/class-settings.php:133
+#: includes/class-settings.php:143
 msgid "Delete processed or archived requests after (months)"
 msgstr ""
 
-#: includes/class-settings.php:133
+#: includes/class-settings.php:143
 msgid "0 = never delete automatically. Attachments are deleted with the request."
 msgstr ""
 
-#: includes/class-settings.php:134
+#: includes/class-settings.php:144
 msgid "Delete all plugin data when uninstalling"
 msgstr ""
 
-#: includes/class-settings.php:134
+#: includes/class-settings.php:144
 msgid "Requests, attachments and settings. Content (services, products…) is kept."
 msgstr ""
 
-#: includes/class-settings.php:153
+#: includes/class-settings.php:163
 msgid "Contact details"
 msgstr ""
 
-#: includes/class-settings.php:153
+#: includes/class-settings.php:163
 msgid "Values still written in [brackets] are placeholders: they are never shown on the public site."
 msgstr ""
 
-#: includes/class-settings.php:154
+#: includes/class-settings.php:164
 msgid "Social networks"
 msgstr ""
 
-#: includes/class-settings.php:155
+#: includes/class-settings.php:165
 msgid "Forms and attachments"
 msgstr ""
 
-#: includes/class-settings.php:157
+#: includes/class-settings.php:166
+msgid "Site pages"
+msgstr ""
+
+#: includes/class-settings.php:168
 msgid "Personal data (GDPR)"
 msgstr ""
 
-#: includes/class-settings.php:224
-msgid "To be completed"
-msgstr ""
-
-#: includes/class-settings.php:285
+#: includes/class-settings.php:296
 msgid "Oasis Couleurs settings"
 msgstr ""
 
-#: includes/class-settings.php:291
+#: includes/class-settings.php:302
 msgid "Shortcodes"
 msgstr ""
 
-#: includes/class-settings.php:291
+#: includes/class-settings.php:302
 msgid "Add them with the \"Shortcode\" block:"
 msgstr ""
 
-#: includes/class-settings.php:293
+#: includes/class-settings.php:304
 msgid "Quote request form"
 msgstr ""
 
-#: includes/class-settings.php:294
+#: includes/class-settings.php:305
 msgid "Contact form"
 msgstr ""
 
-#: includes/class-settings.php:295
+#: includes/class-settings.php:306
 msgid "Services grid"
 msgstr ""
 
-#: includes/class-settings.php:296
+#: includes/class-settings.php:307
 msgid "Products grid (optional category slug)"
 msgstr ""
 
-#: includes/class-settings.php:297
-msgid "Portfolio, filterable by category"
+#: includes/class-settings.php:308
+msgid "Portfolio, filterable by category (\"more\" adds a link to the Portfolio page)"
 msgstr ""
 
-#: includes/class-settings.php:298
+#: includes/class-settings.php:309
 msgid "Testimonials (only those authorised for publication)"
 msgstr ""
 
-#: includes/class-settings.php:299
+#: includes/class-settings.php:310
 msgid "Contact details (completed fields only)"
 msgstr ""
 
-#: includes/class-settings.php:300
+#: includes/class-settings.php:311
 msgid "Social network links (completed fields only)"
 msgstr ""
 
@@ -963,7 +1019,7 @@ msgstr ""
 msgid "File not found."
 msgstr ""
 
-#: includes/helpers.php:193
+#: includes/helpers.php:227
 msgid "Price on request"
 msgstr ""
 

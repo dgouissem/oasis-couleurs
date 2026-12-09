@@ -15,7 +15,23 @@ defined( 'ABSPATH' ) || exit;
 final class CLI {
 
 	/**
-	 * Import the initial content (services, categories, quote and contact pages) and the demonstration content.
+	 * Create the French, English and Arabic languages in Polylang and apply the recommended settings.
+	 * Run it before "wp pcc seed", in a separate command.
+	 *
+	 * ## EXAMPLES
+	 *
+	 *     wp pcc languages
+	 */
+	public function languages(): void {
+		foreach ( Multilingual::setup( Content::structure()['languages'] ) as $line ) {
+			\WP_CLI::log( $line );
+		}
+		\WP_CLI::success( sprintf( 'Languages: %s.', implode( ', ', Multilingual::languages() ) ) );
+	}
+
+	/**
+	 * Import the initial content in every configured language (pages, services, categories, menus,
+	 * tagline, SEO titles and descriptions) and the demonstration content.
 	 *
 	 * ## EXAMPLES
 	 *
@@ -23,7 +39,7 @@ final class CLI {
 	 */
 	public function seed(): void {
 		$created = Demo::import();
-		\WP_CLI::success( sprintf( '%d item(s) created.', $created ) );
+		\WP_CLI::success( sprintf( '%d item(s) created in: %s.', $created, implode( ', ', Content::target_languages() ) ) );
 	}
 
 	/**
