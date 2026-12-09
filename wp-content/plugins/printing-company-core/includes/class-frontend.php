@@ -329,7 +329,7 @@ final class Frontend {
 	}
 
 	/**
-	 * [pcc_portfolio number="6" filter="yes"]: grid with accessible category filter buttons.
+	 * [pcc_portfolio number="6" filter="yes" more="yes"]: grid with accessible category filter buttons.
 	 *
 	 * @param array|string $atts Attributes.
 	 */
@@ -338,6 +338,7 @@ final class Frontend {
 			array(
 				'number' => 12,
 				'filter' => 'yes',
+				'more'   => 'yes',
 			),
 			$atts,
 			'pcc_portfolio'
@@ -369,7 +370,9 @@ final class Frontend {
 			}
 		}
 		$html .= self::cards( $posts, 'portfolio' );
-		$html .= '<p class="pcc-portfolio__more"><a class="pcc-button pcc-button--outline" href="' . esc_url( (string) get_post_type_archive_link( Post_Types::PORTFOLIO ) ) . '">' . esc_html__( 'View All Projects', 'printing-company-core' ) . '</a></p>';
+		if ( 'no' !== $atts['more'] ) {
+			$html .= '<p class="pcc-portfolio__more"><a class="pcc-button pcc-button--outline" href="' . esc_url( pcc_page_url( 'portfolio' ) ) . '">' . esc_html__( 'View All Projects', 'printing-company-core' ) . '</a></p>';
+		}
 		return $html . '</div>';
 	}
 

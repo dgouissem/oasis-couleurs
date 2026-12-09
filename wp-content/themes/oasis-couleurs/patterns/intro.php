@@ -9,7 +9,7 @@
  * @package OasisCouleurs
  */
 
-$oc_about_url = home_url( '/a-propos/' );
+$oc_about_url = function_exists( 'pcc_page_url' ) ? pcc_page_url( 'about' ) : home_url( '/a-propos/' );
 ?>
 <!-- wp:group {"className":"oc-section","layout":{"type":"constrained","contentSize":"1100px"}} -->
 <div class="wp-block-group oc-section"><!-- wp:columns {"verticalAlignment":"center"} -->

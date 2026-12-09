@@ -26,7 +26,7 @@ if ! wp core is-installed 2>/dev/null; then
 fi
 
 echo "→ Langues (français principal, anglais, arabe)"
-wp language core install fr_FR ar --activate=fr_FR || true
+wp language core install fr_FR en_GB ar --activate=fr_FR || true
 wp site switch-language fr_FR || true
 
 echo "→ Thème parent (GPL) + thème enfant"
@@ -37,12 +37,15 @@ echo "→ Extensions libres retenues (voir docs/technical-brief.md)"
 wp plugin install polylang autodescription updraftplus --activate
 wp plugin activate printing-company-core || true
 
-echo "→ Contenus initiaux (8 services, catégories, pages Devis et Contact) + démonstration signalée"
-wp pcc seed || true
-wp option update blogdescription "Donnez vie à vos idées, imprimez vos couleurs."
-
 echo "→ Réglages de base"
 wp rewrite structure '/%postname%/' --hard
+
+echo "→ Langues Polylang : français (racine), anglais (/en/), arabe (/ar/, RTL)"
+wp pcc languages || true
+
+echo "→ Contenus FR / EN / AR : pages, 8 services, catégories, menus, slogan, SEO + démonstration signalée"
+wp pcc seed || true
+
 wp option update blog_public 0   # pas d'indexation en local
 
 echo "✔ Prêt : $WP_URL (admin : $WP_URL/wp-admin) — e-mails : http://localhost:${MAILPIT_PORT:-8025}"

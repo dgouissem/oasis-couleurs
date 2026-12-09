@@ -7,15 +7,11 @@ les utiliser dans l'administration, et comment les tester en local.
 
 ```bash
 docker compose up -d
-./scripts/bootstrap.sh     # installe WordPress, GeneratePress, Polylang… puis lance « wp pcc seed »
+./scripts/bootstrap.sh     # installe WordPress, GeneratePress, Polylang… puis « wp pcc languages » et « wp pcc seed »
 ```
 
-`wp pcc seed` crée (sans doublon si on le relance) :
-
-- les **8 services** du cahier des charges (contenu initial, prêt à publier) ;
-- les catégories de réalisations et de produits ;
-- les pages **Demander un devis** et **Contact** avec leurs formulaires ;
-- des **produits, réalisations et témoignages de démonstration**, signalés comme tels.
+`wp pcc seed` importe les contenus en français, anglais et arabe (sans doublon si on le
+relance). Le détail est dans [contenus et SEO](content-and-seo.md) (étape 3).
 
 Le même import existe dans l'administration : *Oasis Couleurs > Contenus de démo*.
 
@@ -53,7 +49,7 @@ l'administration) ou **Supprimer définitivement**. En ligne de commande :
 ## 3. Formulaires
 
 Codes courts (bloc « Code court ») : `[pcc_quote_form]`, `[pcc_contact_form]`,
-`[pcc_services]`, `[pcc_products category="slug"]`, `[pcc_portfolio number="6" filter="yes"]`,
+`[pcc_services]`, `[pcc_products category="slug"]`, `[pcc_portfolio number="6" filter="yes" more="yes"]`,
 `[pcc_testimonials]`, `[pcc_contact_info]`, `[pcc_social_links]`.
 
 - Champs, libellés, message de confirmation et message d'erreur : ceux du cahier des
@@ -120,7 +116,9 @@ Codes courts (bloc « Code court ») : `[pcc_quote_form]`, `[pcc_contact_form]`,
 - **Arabe (RTL)** : WordPress passe en `dir="rtl"` / `lang="ar"` ; GeneratePress inverse sa
   mise en page, le thème utilise des propriétés CSS logiques et `rtl.css` gère la police
   arabe, l'absence d'espacement entre lettres, les champs e-mail/téléphone en LTR, etc.
-- **Archives** des services, produits et réalisations affichées en grille de cartes.
+- **Listes** : les services, produits et réalisations sont présentés sur des pages (Services,
+  Produits, Réalisations) avec une introduction modifiable et traduite (depuis l'étape 3) ;
+  les pages de catégories sont affichées en grille de cartes.
 - Accessibilité : focus clavier visible, cibles tactiles ≥ 40 px, contrastes AA,
   animations désactivées si le visiteur le demande (`prefers-reduced-motion`).
 
@@ -132,12 +130,13 @@ Codes courts (bloc « Code court ») : `[pcc_quote_form]`, `[pcc_contact_form]`,
 - Après modification d'un `.po` : `python3 tools/i18n/compile_mo.py chemin/fichier.po`.
   Après ajout de textes dans le code : `python3 tools/i18n/extract.py <dossier> <domaine> <fichier.pot>`.
 - Coordonnées (adresse, horaires) : traduisibles dans *Langues > Traductions* (Polylang).
-- Contenus (services, produits, pages) en anglais et arabe : **étape 3**.
+- Contenus (services, produits, pages) en anglais et arabe : voir [contenus et SEO](content-and-seo.md).
 
 ## 6. Tests
 
 ```bash
 php tests/unit.php          # 38 vérifications sans WordPress (fichiers, formulaires, réglages, couleurs)
+php tests/content.php       # 600+ vérifications des contenus FR / EN / AR (étape 3)
 ```
 
 Recette manuelle en local (à faire après `bootstrap.sh`) :
@@ -150,7 +149,7 @@ Recette manuelle en local (à faire après `bootstrap.sh`) :
 4. Changer le statut, ajouter une note, filtrer la liste par statut et par type.
 5. Masquer la démo → produits, réalisations et témoignages fictifs disparaissent du site.
 6. Renseigner le téléphone dans *Réglages* → il apparaît dans le pied de page.
-7. Passer le site en arabe (Polylang, étape 3) → affichage de droite à gauche.
+7. Passer le site en arabe (/ar/) → affichage de droite à gauche.
 
 Aperçus (approximatifs : générés sans GeneratePress, seulement avec les styles du thème
 et de l'extension) : [français, ordinateur](apercu-fr-ordinateur.png) ·

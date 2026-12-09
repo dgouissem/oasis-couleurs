@@ -9,7 +9,7 @@
  * @package OasisCouleurs
  */
 
-$oc_services_url = get_post_type_archive_link( 'services' ) ? get_post_type_archive_link( 'services' ) : home_url( '/services/' );
+$oc_services_url = function_exists( 'pcc_page_url' ) ? pcc_page_url( 'services' ) : home_url( '/services/' );
 $oc_quote_url    = function_exists( 'pcc_quote_url' ) ? pcc_quote_url() : home_url( '/demander-un-devis/' );
 ?>
 <!-- wp:group {"className":"oc-section oc-hero","layout":{"type":"constrained","contentSize":"1100px"}} -->
