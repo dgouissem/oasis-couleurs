@@ -87,7 +87,8 @@ traductions sont trouvées automatiquement).
 
 1. **Mentions légales** (3 langues) : raison sociale et forme juridique, adresse du siège,
    numéro d'immatriculation, e-mail, téléphone, responsable de la publication. L'hébergeur
-   indiqué est OVH SAS, 2 rue Kellermann, 59100 Roubaix (à vérifier sur le contrat OVHcloud).
+   est déjà complet (OVH SAS : forme, capital, RCS, siège, téléphone 1007), vérifié sur
+   https://www.ovhcloud.com/fr/terms-and-conditions/ le 9 décembre 2026.
 2. **Politique de confidentialité** (3 langues) : responsable du traitement et **durée de
    conservation des demandes** (les demandes ne sont jamais supprimées automatiquement ;
    la durée choisie doit être écrite ici).

@@ -98,6 +98,8 @@ foreach ( $langs as $lang ) {
 	$all = strings_of( $texts[ $lang ] );
 	check( "$lang: no empty text", ! in_array( '', array_map( 'trim', $all ), true ) );
 	$prices = preg_grep( '/\d\s*(€|\$|£|DT|TND|EUR|MAD|DZD|د\.ت|دينار|dinars?)/u', $all );
+	// Share capital of the host (OVH SAS, legal notice) is a legal fact, not a price.
+	$prices = preg_grep( '/au capital de|share capital|رأس مال/u', $prices, PREG_GREP_INVERT );
 	check( "$lang: no price", ! $prices );
 	$phones = preg_grep( '/(\+\d{2,3}[\s.]?\d|\b0\d[\s.]?\d\d[\s.]?\d\d[\s.]?\d\d)/u', $all );
 	check( "$lang: no phone number", ! $phones );
