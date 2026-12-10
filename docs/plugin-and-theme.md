@@ -1,5 +1,7 @@
 # Extension `printing-company-core` et thème enfant `oasis-couleurs` (étape 2)
 
+*English version: [en/plugin-and-theme.md](en/plugin-and-theme.md)*
+
 Ce document décrit ce que font l'extension métier et le thème enfant, comment
 les utiliser dans l'administration, et comment les tester en local.
 
@@ -26,6 +28,7 @@ Le même import existe dans l'administration : *Oasis Couleurs > Contenus de dé
 | Demandes (`quote_requests`) | *Oasis Couleurs > Demandes* | demandes de devis **et** messages de contact, avec statuts |
 | Tableau de bord | *Oasis Couleurs > Tableau de bord* + widget du tableau de bord WordPress | nombre de demandes, nouvelles, en cours, en attente, dernières demandes, accès rapides |
 | Réglages | *Oasis Couleurs > Réglages* | coordonnées, réseaux sociaux, e-mail de notification, page de devis, limites des fichiers, anti-spam, démo, RGPD |
+| Apparence du site | *Oasis Couleurs > Apparence du site* | styles commutables : couleurs, polices, formes, en-tête, pied de page, barre d'annonce (voir § 4) |
 
 ### Règles « ne jamais inventer »
 
@@ -138,7 +141,6 @@ Codes courts (bloc « Code court ») : `[pcc_quote_form]`, `[pcc_contact_form]`,
   Playfair Display, Cairo et Noto Kufi Arabic au choix dans les styles ; licence SIL OFL,
   hébergées sur le site (aucun appel à Google Fonts).
 
-![Apparence du site : liste des styles](apercu-apparence-styles.png)
 - **Arabe (RTL)** : WordPress passe en `dir="rtl"` / `lang="ar"` ; GeneratePress inverse sa
   mise en page, le thème utilise des propriétés CSS logiques et `rtl.css` gère la police
   arabe, l'absence d'espacement entre lettres, les champs e-mail/téléphone en LTR, etc.
@@ -147,6 +149,8 @@ Codes courts (bloc « Code court ») : `[pcc_quote_form]`, `[pcc_contact_form]`,
   les pages de catégories sont affichées en grille de cartes.
 - Accessibilité : focus clavier visible, cibles tactiles ≥ 40 px, contrastes AA,
   animations désactivées si le visiteur le demande (`prefers-reduced-motion`).
+
+![Apparence du site : liste des styles](apercu-apparence-styles.png)
 
 ## 5. Traductions
 

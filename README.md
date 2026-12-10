@@ -13,7 +13,7 @@ uniquement avec des outils gratuits et libres, hébergé sur OVHcloud.
 |---|---|
 | `wp-content/themes/oasis-couleurs/` | Thème enfant (basé sur GeneratePress) |
 | `wp-content/plugins/printing-company-core/` | Extension métier : services, produits, réalisations, témoignages, devis |
-| `docs/` | Documentation technique et guides |
+| `docs/` | Documentation technique et guides (versions anglaises dans `docs/en/`) |
 | `assets/brand/` | Logo et palette de couleurs |
 | `config/`, `scripts/`, `docker-compose.yml` | Environnement local ; `config/production/` et `scripts/prepare-ovh.sh` pour la mise en ligne |
 | `tests/`, `tools/` | Tests sans WordPress, outils de traduction |
@@ -42,6 +42,22 @@ Puis ouvrir http://localhost:8080. Détails et alternative XAMPP :
 - [Liste de contrôle avant la mise en ligne](docs/checklist-mise-en-ligne.md)
 - [Sauvegardes, restauration et maintenance](docs/sauvegarde-et-maintenance.md)
 - [Guide d'administration des contenus](docs/guide-administration.md)
+- [Chartes graphiques des styles du site (CMJN, Prestige, Nature)](docs/chartes-graphiques.md)
+
+### Documentation in English
+
+Each French document in `docs/` has an English version with the same name in `docs/en/`.
+The French version is the reference; update both when one changes.
+
+- [Technical brief: choice of tools and licences](docs/en/technical-brief.md)
+- [Local setup (Docker or XAMPP)](docs/en/local-setup.md)
+- [Business plugin and child theme: features, administration, tests](docs/en/plugin-and-theme.md)
+- [FR / EN / AR content and SEO: import, translations, items to complete](docs/en/content-and-seo.md)
+- [Going live on OVHcloud with FileZilla (files, database, HTTPS, emails)](docs/en/deploiement-ovhcloud.md)
+- [Go-live checklist](docs/en/checklist-mise-en-ligne.md)
+- [Backups, restoring and maintenance](docs/en/sauvegarde-et-maintenance.md)
+- [Content administration guide](docs/en/guide-administration.md)
+- [Brand guidelines of the site styles (CMYK, Prestige, Nature)](docs/en/chartes-graphiques.md)
 
 ## Avancement
 
@@ -49,6 +65,8 @@ Puis ouvrir http://localhost:8080. Détails et alternative XAMPP :
 2. ✅ Extension `printing-company-core` et thème enfant
 3. ✅ Contenus FR / EN / AR et SEO
 4. ✅ Déploiement OVHcloud et documentation de maintenance
+5. ✅ Apparence du site modifiable depuis l'administration (styles commutables, chartes Prestige et Nature)
+6. ✅ Documentation en anglais (`docs/en/`)
 
 ## Règles du projet
 

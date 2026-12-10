@@ -1,5 +1,7 @@
 # Guide d'administration des contenus
 
+*English version: [en/guide-administration.md](en/guide-administration.md)*
+
 Pour l'équipe d'Oasis Couleurs : comment modifier le site https://oasiscouleurs.com sans
 connaissances en programmation. Tout se fait dans l'administration WordPress.
 

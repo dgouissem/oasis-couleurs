@@ -1,8 +1,18 @@
 # Note technique – choix des outils (étape 1)
 
+*English version: [en/technical-brief.md](en/technical-brief.md)*
+
 Projet : site WordPress d'Oasis Couleurs (oasiscouleurs.com)
 Date : 8 décembre 2026
-Statut : proposition à valider avant l'étape 2
+Statut : validée ; étapes 1 à 4 réalisées (mise à jour du 10 décembre 2026, voir ci-dessous)
+
+> **Mise à jour du 10 décembre 2026.** Cette note est le dossier de décision de l'étape 1 ;
+> les choix ci-dessous ont tous été appliqués. Depuis : versions actuelles du thème enfant
+> 0.4.0 et de l'extension 0.4.1 ; polices retenues Inter et Noto Sans Arabic (plus cinq
+> polices libres au choix dans les styles, voir [chartes graphiques](chartes-graphiques.md)) ;
+> couleurs, polices et options d'en-tête et de pied de page modifiables dans
+> *Oasis Couleurs > Apparence du site* ([extension et thème](plugin-and-theme.md)) ;
+> FluentSMTP retenu pour les e-mails (§ 8). Points encore ouverts : voir § 13.
 
 Cette note confirme les outils retenus et explique pourquoi. Chaque outil est
 gratuit et sous licence libre (GPL). Les versions et licences ont été relevées
@@ -17,8 +27,8 @@ des thèmes et extensions) ; elles seront re-vérifiées au moment de l'installa
 | Base de données | MariaDB 11.8 LTS en local, MySQL/MariaDB chez OVHcloud | GPLv2 | 11.8 LTS | Non |
 | PHP | 8.4 recommandé (8.1 minimum pour notre code) | PHP License | — | Non |
 | Thème parent | GeneratePress (version gratuite) | GPLv2+ | 3.6.1 | Non (GP Premium non utilisé) |
-| Thème enfant | `oasis-couleurs` (ce dépôt) | GPLv2+ | 0.1.0 | — |
-| Extension métier | `printing-company-core` (ce dépôt) | GPLv2+ | 0.1.0 | — |
+| Thème enfant | `oasis-couleurs` (ce dépôt) | GPLv2+ | 0.1.0 (0.4.0 au 10 déc.) | — |
+| Extension métier | `printing-company-core` (ce dépôt) | GPLv2+ | 0.1.0 (0.4.1 au 10 déc.) | — |
 | Multilingue FR/EN/AR | Polylang (gratuit) | GPLv3+ | 3.9.3 | Non |
 | SEO | The SEO Framework (gratuit) | GPL | 5.2.3 | Non |
 | Formulaires + anti-spam | Développés dans `printing-company-core` | GPLv2+ | — | Non |
@@ -171,7 +181,7 @@ en local, `wp-config.php` sur le serveur.
 ```
 assets/brand/                     logo et palette
 config/                           réglages PHP et mu-plugins du local
-docs/                             documentation (cette note, installation locale…)
+docs/                             documentation (cette note, installation locale…) ; docs/en/ : versions anglaises
 scripts/bootstrap.sh              installation automatique en local (WP-CLI)
 wp-content/themes/oasis-couleurs/ thème enfant
 wp-content/plugins/printing-company-core/ extension métier
@@ -191,10 +201,11 @@ s'appuyer sur les types de contenus et le module de devis de
 
 ## 13. Points à confirmer
 
-1. GeneratePress comme thème parent (ou préférez-vous Kadence / Astra ?).
-2. Zone géographique desservie (pour le SEO local et le fuseau horaire du site).
-3. Disponibilité d'un logo vectoriel (SVG/AI/PDF) ou PNG transparent.
-4. Offre d'hébergement OVHcloud retenue (pour la version de PHP et les limites d'envoi).
+1. GeneratePress comme thème parent (ou préférez-vous Kadence / Astra ?). *Appliqué :
+   GeneratePress est utilisé depuis l'étape 2.*
+2. Zone géographique desservie (pour le SEO local et le fuseau horaire du site). *Toujours ouvert.*
+3. Disponibilité d'un logo vectoriel (SVG/AI/PDF) ou PNG transparent. *Toujours ouvert.*
+4. Offre d'hébergement OVHcloud retenue (pour la version de PHP et les limites d'envoi). *Toujours ouvert.*
 
 ## Sources
 

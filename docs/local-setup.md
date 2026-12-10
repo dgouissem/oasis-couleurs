@@ -1,5 +1,7 @@
 # Installation de l'environnement local
 
+*English version: [en/local-setup.md](en/local-setup.md)*
+
 Deux options équivalentes. Docker est recommandé (même configuration pour tout
 le monde, installation en une commande). XAMPP correspond au cahier des charges.
 
@@ -66,5 +68,7 @@ modification (`mklink /D` dans une invite de commandes administrateur).
 
 ## Langues (Polylang)
 
-La configuration des trois langues (Français par défaut, English, العربية)
-sera faite à l'étape 3. Pour l'instant, Polylang est seulement installé.
+Avec Docker, `scripts/bootstrap.sh` configure les trois langues (Français par défaut,
+English, العربية) avec `wp pcc languages`, puis importe les contenus avec `wp pcc seed`.
+Sous XAMPP, lancer ces deux commandes WP-CLI, ou suivre
+[contenus et SEO](content-and-seo.md).

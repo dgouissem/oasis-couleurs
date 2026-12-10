@@ -1,5 +1,7 @@
 # Sauvegardes, restauration et maintenance
 
+*English version: [en/sauvegarde-et-maintenance.md](en/sauvegarde-et-maintenance.md)*
+
 Ce guide s'adresse à la personne qui entretient le site https://oasiscouleurs.com après sa
 mise en ligne ([guide de mise en ligne](deploiement-ovhcloud.md)). Tout se fait avec des
 outils gratuits : UpdraftPlus (gratuit), les sauvegardes incluses dans l'hébergement
@@ -139,7 +141,7 @@ l'environnement local de test après (`docker compose down -v`).
 | Rythme | Quoi | Comment |
 |---|---|---|
 | Chaque semaine (10 min) | *Tableau de bord > Mises à jour* : WordPress, extensions, thèmes, traductions | sauvegarde (§ 3), puis mettre à jour **une chose à la fois** ; vérifier l'accueil FR / AR et le formulaire de devis après chaque extension importante |
-| Mises à jour de sécurité | WordPress applique seul les mises à jour mineures (6.x.**y**) | laisser activé |
+| Mises à jour de sécurité | WordPress applique seul les mises à jour mineures (7.x.**y**) | laisser activé |
 | Chaque mois | *Outils > Santé du site* : traiter les recommandations ; vérifier la version de PHP | |
 | Chaque année | version de PHP (`.ovhconfig`, § 4.6 du guide de mise en ligne) | passer à la version supérieure proposée par OVHcloud **d'abord en local** (changer l'image dans `docker-compose.yml`), puis en ligne |
 
