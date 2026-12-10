@@ -1,6 +1,6 @@
 # Liste de contrôle avant la mise en ligne
 
-*English version: [en/checklist-mise-en-ligne.md](en/checklist-mise-en-ligne.md)*
+*English version: [en/go-live-checklist.md](en/go-live-checklist.md)*
 
 À imprimer ou copier, et cocher dans l'ordre. Les références renvoient au
 [guide de mise en ligne](deploiement-ovhcloud.md) (MEL), au [guide d'administration](guide-administration.md)

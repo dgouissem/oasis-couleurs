@@ -79,7 +79,7 @@ Shortcodes ("Shortcode" block): `[pcc_quote_form]`, `[pcc_contact_form]`,
   a download (never displayed).
 - Recommended in production: store these files **outside the `www` folder** by adding to
   `wp-config.php`: `define( 'PCC_PRIVATE_DIR', '/homez.xxx/youraccount/pcc-private' );`
-  (exact path: [going live, § 7.3](deploiement-ovhcloud.md#73-quote-attachments-outside-www-recommended)).
+  (exact path: [going live, § 7.3](ovhcloud-deployment.md#73-quote-attachments-outside-www-recommended)).
 - Only administrators and editors see the requests (dedicated capabilities).
 
 ### GDPR
@@ -112,7 +112,7 @@ Shortcodes ("Shortcode" block): `[pcc_quote_form]`, `[pcc_contact_form]`,
   preview); the theme's "Oasis Couleurs" section no longer appears there when the plugin
   is active. On first load, the "Oasis Couleurs (CMYK)" style takes over the colours and
   options already set in the Customizer. Ready-made styles: 6, including the Prestige and
-  Nature brand guidelines ([chartes-graphiques.md](chartes-graphiques.md)); the `seen`
+  Nature brand guidelines ([brand-guidelines.md](brand-guidelines.md)); the `seen`
   key of the store adds those shipped by an update to existing sites only once.
   The theme reads the values with `oasis_couleurs_setting()` (→ `pcc_style_value()`) and
   `oasis_couleurs_text()` (→ `pcc_style_text()`, translated by Polylang), then applies

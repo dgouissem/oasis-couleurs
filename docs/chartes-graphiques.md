@@ -1,6 +1,6 @@
 # Chartes graphiques des styles du site
 
-*English version: [en/chartes-graphiques.md](en/chartes-graphiques.md)*
+*English version: [en/brand-guidelines.md](en/brand-guidelines.md)*
 
 Le site propose plusieurs **styles** dans *Oasis Couleurs > Apparence du site* (voir le
 [guide d'administration](guide-administration.md), §12). Ce document décrit les trois

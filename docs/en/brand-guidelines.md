@@ -3,7 +3,7 @@
 *Version française : [../chartes-graphiques.md](../chartes-graphiques.md)*
 
 The site offers several **styles** in *Oasis Couleurs > Site appearance* (*Apparence du
-site*; see the [administration guide](guide-administration.md), §12). This document
+site*; see the [administration guide](administration-guide.md), §12). This document
 describes the three complete brand guidelines: the main one, **Oasis Couleurs (CMYK)**,
 taken from the logo, and two alternative ones, **Prestige** and **Nature**. They are
 activated in one click, with a private preview before activation.

@@ -3,7 +3,7 @@
 *Version française : [../sauvegarde-et-maintenance.md](../sauvegarde-et-maintenance.md)*
 
 This guide is for the person who maintains the site https://oasiscouleurs.com after it goes
-live ([go-live guide](deploiement-ovhcloud.md)). Everything is done with free tools:
+live ([go-live guide](ovhcloud-deployment.md)). Everything is done with free tools:
 UpdraftPlus (free), the backups included in the OVHcloud hosting, phpMyAdmin and FileZilla.
 
 The WordPress administration is usually displayed in French: menu names are given in
@@ -106,7 +106,7 @@ fetched from Google Drive / Dropbox if it is no longer on the server.
 
 ### 4.5 Starting from scratch (hosting lost, hacking)
 
-1. New empty hosting / database, § 4 of the [go-live guide](deploiement-ovhcloud.md).
+1. New empty hosting / database, § 4 of the [go-live guide](ovhcloud-deployment.md).
 2. Install WordPress in French, then UpdraftPlus, connect it to the same Google Drive /
    Dropbox, **Rescan remote storage**, and restore everything.
 3. Or: reinstall from Git + latest database export + latest copy of the media
@@ -185,7 +185,7 @@ overwritten by the update. Any customisation goes into the child theme or into
 |---|---|
 | Quote notifications no longer arrive | *Settings > FluentSMTP > Email Test*; *Email Logs* for the error; has the password of the email address changed? (update it in `wp-config.php`). The request is always saved in *Oasis Couleurs > Quote and contact requests* |
 | A customer says their submission failed | file size or type: limits in *Oasis Couleurs > Settings*; too many submissions from the same connection (anti-spam hourly limit) |
-| A page shows text in another language | the translation does not exist: *Pages*, flag column, **+** to create it ([administration guide](guide-administration.md), § 9) |
+| A page shows text in another language | the translation does not exist: *Pages*, flag column, **+** to create it ([administration guide](administration-guide.md), § 9) |
 | A translated page returns a 404 error | *Settings > Permalinks > Save Changes* |
 | Arabic is displayed left-to-right | *Languages*: the Arabic language must have the "Right to left" option; clear the browser cache |
 | "There has been a critical error on this website" message | WordPress sends the administrator an email with a recovery mode link: open it, disable the plugin at fault, then § 4.2 |
