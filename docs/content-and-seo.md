@@ -1,5 +1,7 @@
 # Contenus français, anglais et arabe, et SEO (étape 3)
 
+*English version: [en/content-and-seo.md](en/content-and-seo.md)*
+
 Ce document explique ce que contient le site dans les trois langues, comment l'importer,
 ce qui reste à compléter avant la mise en ligne, et comment le référencement est réglé.
 

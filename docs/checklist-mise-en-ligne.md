@@ -1,5 +1,7 @@
 # Liste de contrôle avant la mise en ligne
 
+*English version: [en/checklist-mise-en-ligne.md](en/checklist-mise-en-ligne.md)*
+
 À imprimer ou copier, et cocher dans l'ordre. Les références renvoient au
 [guide de mise en ligne](deploiement-ovhcloud.md) (MEL), au [guide d'administration](guide-administration.md)
 (ADM), au guide [sauvegarde et maintenance](sauvegarde-et-maintenance.md) (SAV) et au document
@@ -44,6 +46,7 @@ sont **obligatoires légalement** avant d'ouvrir le site au public.
 - [ ] Extensions et thèmes inutiles supprimés en local avant l'export (Hello Dolly, Akismet s'il
       n'est pas utilisé, anciens thèmes par défaut ; garder GeneratePress, Oasis Couleurs et un
       thème Twenty… récent en secours).
+- [ ] Style actif choisi dans *Oasis Couleurs > Apparence du site* (ADM § 12).
 
 ## C. OVHcloud
 

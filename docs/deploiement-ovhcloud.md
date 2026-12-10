@@ -1,5 +1,7 @@
 # Mise en ligne sur OVHcloud avec FileZilla
 
+*English version: [en/deploiement-ovhcloud.md](en/deploiement-ovhcloud.md)*
+
 Ce guide explique comment passer du site local (Docker ou XAMPP) au site public
 **https://oasiscouleurs.com** sur un hébergement web OVHcloud, avec FileZilla Client
 pour les fichiers et phpMyAdmin (ou la console OVHcloud) pour la base de données.

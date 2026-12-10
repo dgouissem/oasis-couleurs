@@ -1,5 +1,7 @@
 # Chartes graphiques des styles du site
 
+*English version: [en/chartes-graphiques.md](en/chartes-graphiques.md)*
+
 Le site propose plusieurs **styles** dans *Oasis Couleurs > Apparence du site* (voir le
 [guide d'administration](guide-administration.md), §12). Ce document décrit les trois
 chartes complètes : la charte principale **Oasis Couleurs (CMJN)**, issue du logo, et deux
