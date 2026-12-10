@@ -9,7 +9,7 @@ Status: approved; steps 1 to 4 completed (update of 10 December 2026, see below)
 > **Update of 10 December 2026.** This brief is the decision record of step 1; all the
 > choices below have been applied. Since then: current versions are 0.4.0 for the child
 > theme and 0.4.1 for the plugin; fonts chosen are Inter and Noto Sans Arabic (plus five
-> free fonts to choose from in the styles, see [brand guidelines](chartes-graphiques.md));
+> free fonts to choose from in the styles, see [brand guidelines](brand-guidelines.md));
 > colours, fonts and header and footer options can be changed in
 > *Oasis Couleurs > Site appearance* ([plugin and theme](plugin-and-theme.md));
 > FluentSMTP chosen for the emails (§ 8). Points still open: see § 13.
@@ -128,11 +128,11 @@ the business plugin.
   restore, migration with URL replacement compatible with serialised data.
 - **Paid (not needed)**: backup before updates, SFTP, incremental backups, etc.
 - Complemented by the OVHcloud hosting backups and by manual exports of the database
-  (phpMyAdmin): see [backup and maintenance](sauvegarde-et-maintenance.md).
+  (phpMyAdmin): see [backup and maintenance](backup-and-maintenance.md).
 - The initial go-live does not use UpdraftPlus: `scripts/prepare-ovh.sh` replaces the
   addresses with WP-CLI (`wp search-replace`, compatible with serialised data); Better
   Search Replace (free, open source) is the solution without the command line. See
-  [going live](deploiement-ovhcloud.md).
+  [going live](ovhcloud-deployment.md).
 
 ## 8. Emails
 
@@ -143,7 +143,7 @@ paid version, tested up to WordPress 7.2, version 2.5.0 in December 2026). The S
 credentials are read from `wp-config.php` (constants `FLUENTMAIL_SMTP_USERNAME` /
 `FLUENTMAIL_SMTP_PASSWORD`), never stored in the database. WP Mail SMTP (free version of a
 paid product) remains a plan B. See
-[going live, § 9.4](deploiement-ovhcloud.md#94-email-notifications-fluentsmtp).
+[going live, § 9.4](ovhcloud-deployment.md#94-email-notifications-fluentsmtp).
 
 ## 9. Fonts and visual identity
 

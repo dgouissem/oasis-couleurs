@@ -46,18 +46,18 @@ Puis ouvrir http://localhost:8080. Détails et alternative XAMPP :
 
 ### Documentation in English
 
-Each French document in `docs/` has an English version with the same name in `docs/en/`.
+Each French document in `docs/` has an English version in `docs/en/` (same name when the French name is already English, otherwise an English name: see the list below).
 The French version is the reference; update both when one changes.
 
 - [Technical brief: choice of tools and licences](docs/en/technical-brief.md)
 - [Local setup (Docker or XAMPP)](docs/en/local-setup.md)
 - [Business plugin and child theme: features, administration, tests](docs/en/plugin-and-theme.md)
 - [FR / EN / AR content and SEO: import, translations, items to complete](docs/en/content-and-seo.md)
-- [Going live on OVHcloud with FileZilla (files, database, HTTPS, emails)](docs/en/deploiement-ovhcloud.md)
-- [Go-live checklist](docs/en/checklist-mise-en-ligne.md)
-- [Backups, restoring and maintenance](docs/en/sauvegarde-et-maintenance.md)
-- [Content administration guide](docs/en/guide-administration.md)
-- [Brand guidelines of the site styles (CMYK, Prestige, Nature)](docs/en/chartes-graphiques.md)
+- [Going live on OVHcloud with FileZilla (files, database, HTTPS, emails)](docs/en/ovhcloud-deployment.md)
+- [Go-live checklist](docs/en/go-live-checklist.md)
+- [Backups, restoring and maintenance](docs/en/backup-and-maintenance.md)
+- [Content administration guide](docs/en/administration-guide.md)
+- [Brand guidelines of the site styles (CMYK, Prestige, Nature)](docs/en/brand-guidelines.md)
 
 ## Avancement
 

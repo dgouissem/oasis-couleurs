@@ -3,8 +3,8 @@
 *Version française : [../checklist-mise-en-ligne.md](../checklist-mise-en-ligne.md)*
 
 Print or copy it, and tick in order. References point to the
-[go-live guide](deploiement-ovhcloud.md) (GL), the [administration guide](guide-administration.md)
-(ADM), the [backup and maintenance](sauvegarde-et-maintenance.md) guide (BAK) and the
+[go-live guide](ovhcloud-deployment.md) (GL), the [administration guide](administration-guide.md)
+(ADM), the [backup and maintenance](backup-and-maintenance.md) guide (BAK) and the
 [content and SEO](content-and-seo.md) document (SEO).
 
 ## A. Information to be provided by Oasis Couleurs (blocking)

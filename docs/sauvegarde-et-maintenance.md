@@ -1,6 +1,6 @@
 # Sauvegardes, restauration et maintenance
 
-*English version: [en/sauvegarde-et-maintenance.md](en/sauvegarde-et-maintenance.md)*
+*English version: [en/backup-and-maintenance.md](en/backup-and-maintenance.md)*
 
 Ce guide s'adresse à la personne qui entretient le site https://oasiscouleurs.com après sa
 mise en ligne ([guide de mise en ligne](deploiement-ovhcloud.md)). Tout se fait avec des

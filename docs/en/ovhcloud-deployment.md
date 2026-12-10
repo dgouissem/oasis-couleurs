@@ -7,7 +7,7 @@ This guide explains how to move from the local site (Docker or XAMPP) to the pub
 the files and phpMyAdmin (or the OVHcloud console) for the database.
 
 It follows the 7 steps of the specification (§ 15). Before starting, also read the
-[go-live checklist](checklist-mise-en-ligne.md).
+[go-live checklist](go-live-checklist.md).
 
 The OVHcloud Control Panel menu names are those of its documentation in December 2026;
 they may change slightly. The OVHcloud Control Panel is often used in French: French
@@ -60,7 +60,7 @@ useful but not essential: this whole guide works without SSH.
    - *Oasis Couleurs > Quote and contact requests*: move the test requests to the trash,
      then delete them permanently (they contain fictitious data and test files);
    - *Oasis Couleurs > Demo content*: hide or delete the demo if the real content is ready
-     (see the [checklist](checklist-mise-en-ligne.md));
+     (see the [checklist](go-live-checklist.md));
    - *Users*: delete the test accounts.
 4. **Full backup of the local site**: the script of § 3 makes one automatically
    (`base-locale-sauvegarde.sql`). With XAMPP: export the database in phpMyAdmin and copy
@@ -381,7 +381,7 @@ https://oasiscouleurs.com/ar/ and a service page: no 404 error.
 
 - *Settings > Reading*: **untick** "Discourage search engines from indexing this site" (the
   local site had it ticked). **To be done last**, once the
-  [checklist](checklist-mise-en-ligne.md) is complete.
+  [checklist](go-live-checklist.md) is complete.
 - *Settings > General*: administration email = a real address that is read.
 - *Oasis Couleurs > Settings*: notification email for the requests, contact details.
 
@@ -431,7 +431,7 @@ Then delete the test requests created during these tests.
 ### 9.6 Backups
 
 Before opening to the public: set up UpdraftPlus and make a **first full backup**
-([backup and maintenance](sauvegarde-et-maintenance.md), § 2).
+([backup and maintenance](backup-and-maintenance.md), § 2).
 
 ---
 
@@ -454,7 +454,7 @@ Keep it at hand on the go-live day.
 | Situation | What to do |
 |---|---|
 | The site does not work after the **first** go-live | nothing is lost: the local site and `base-locale-sauvegarde.sql` are intact. Fix (§ 11) then redo § 6 to 8. To put the placeholder page back: empty `www/` |
-| An **update** or a **new file upload** breaks a site already live | restore the previous day's UpdraftPlus backup, or the OVHcloud storage space (D-1, D-2, D-3, 1 or 2 weeks): [backup and maintenance, § 4](sauvegarde-et-maintenance.md#4-restoring) |
+| An **update** or a **new file upload** breaks a site already live | restore the previous day's UpdraftPlus backup, or the OVHcloud storage space (D-1, D-2, D-3, 1 or 2 weeks): [backup and maintenance, § 4](backup-and-maintenance.md#4-restoring) |
 | A **database error** (failed import, wrong replacement) | *Databases > ⋮ > Restore a backup* (OVHcloud automatic backups) or re-import of the latest export |
 
 Golden rule: **always a full backup right before** a go-live, a significant update or a new

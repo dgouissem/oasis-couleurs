@@ -9,7 +9,7 @@ The administration is usually displayed in French. This guide gives the English 
 with the French label in brackets the first time when it helps to find it.
 
 Technical details (fields, shortcodes, security): [plugin and theme](plugin-and-theme.md).
-Backups and updates: [backup and maintenance](sauvegarde-et-maintenance.md).
+Backups and updates: [backup and maintenance](backup-and-maintenance.md).
 
 ## 1. Logging in
 
@@ -49,7 +49,7 @@ notification email was not sent.
 
 Attachments are customer files: only open them when you expect them, and never forward
 them outside the company. Retention period and GDPR requests:
-[backup and maintenance, § 8](sauvegarde-et-maintenance.md#8-gdpr-requests-and-personal-data).
+[backup and maintenance, § 8](backup-and-maintenance.md#8-gdpr-requests-and-personal-data).
 
 Email address that receives the notifications: *Oasis Couleurs > Settings* (*Réglages*).
 
@@ -193,7 +193,7 @@ contact details, social networks, copyright line) and additional CSS. Visitors s
 Six ready-made styles are provided: *Oasis Couleurs (CMYK)* (the original one),
 *Elegant (black and white)*, *Friendly (rounded, cyan)*, *High readability*, and two
 complete brand guidelines, *Prestige (navy and gold)* and *Nature (green and kraft)*,
-described in [chartes-graphiques.md](chartes-graphiques.md). A ready-made style added by an
+described in [brand-guidelines.md](brand-guidelines.md). A ready-made style added by an
 update appears automatically in the list (without being activated); a deleted style does
 not come back, except with "Add the ready-made styles again".
 
@@ -236,4 +236,4 @@ it, or add a redirect from the old address.
 - Have the English and Arabic texts proofread by a fluent speaker.
 - Back up before any significant change (*Settings > UpdraftPlus Backups > Backup Now*).
 - WordPress and plugin updates are done by the administrator
-  ([backup and maintenance, § 6](sauvegarde-et-maintenance.md#6-updates)).
+  ([backup and maintenance, § 6](backup-and-maintenance.md#6-updates)).
