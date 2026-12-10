@@ -176,8 +176,35 @@ achetées ou libres de droits, réalisations clients avec accord).
   vide n'est pas affiché sur le site.
 - *Apparence > Personnaliser > Identité du site* : logo, icône du site (favicon), titre,
   slogan (français ; anglais et arabe dans *Langues > Traductions*).
-- *Apparence > Personnaliser > Oasis Couleurs* : couleurs, bouton « Obtenir un devis » et
-  sélecteur de langue de l'en-tête.
+- *Oasis Couleurs > Apparence du site* : les **styles** du site (voir ci-dessous).
+
+### Changer l'apparence du site (styles)
+
+Un **style** regroupe tous les réglages visuels : couleurs, polices, taille du texte,
+arrondis et forme des boutons, en-tête (fixe ou non, bouton « Obtenir un devis » et son
+texte, sélecteur de langue, barre supérieure téléphone / e-mail), barre d'annonce
+(promotion, fermeture exceptionnelle…), pied de page (slogan, coordonnées, réseaux, ligne
+de copyright) et CSS additionnel. Les visiteurs voient le **style actif**.
+
+Quatre styles prêts à l'emploi sont fournis : *Oasis Couleurs (CMJN)* (celui d'origine),
+*Élégant (noir et blanc)*, *Convivial (arrondi, cyan)* et *Lisibilité renforcée*.
+
+1. *Oasis Couleurs > Apparence du site* : liste des styles avec leurs couleurs.
+2. **Modifier** un style, ou **Dupliquer** puis modifier la copie (conseillé : on garde
+   l'original intact).
+3. **Aperçu** (ou « Enregistrer et prévisualiser ») : le site s'ouvre avec ce style, **vous
+   seul** le voyez (une heure au maximum). Un bandeau en bas de l'écran propose « Activer
+   ce style » ou « Quitter l'aperçu ».
+4. **Activer** : tout le monde voit le nouveau style immédiatement. Pour revenir en
+   arrière, il suffit de réactiver l'ancien style.
+5. **Exporter / Importer** : un style se sauvegarde dans un fichier `.json` et se recharge
+   sur un autre site (par exemple de la copie locale vers le site en ligne).
+
+Le style actif se règle aussi avec aperçu en direct dans *Apparence > Personnaliser >
+Apparence du site*. Un avertissement s'affiche si une couleur de lien ou de bouton rend le
+texte difficile à lire. Les textes libres (texte du bouton, annonce, copyright, ligne sous
+le logo provisoire) se traduisent en anglais et en arabe dans *Langues > Traductions*
+(groupe « Oasis Couleurs – Apparence du site »).
 
 ## 13. Référencement (SEO)
 

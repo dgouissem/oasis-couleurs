@@ -120,3 +120,5 @@ msgstr "Gris clair"
 msgid "White"
 msgstr "Blanc"
 
+msgid "Announcement"
+msgstr "Annonce"

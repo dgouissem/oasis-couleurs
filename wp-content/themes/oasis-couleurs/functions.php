@@ -10,7 +10,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'OASIS_COULEURS_THEME_VERSION', '0.3.0' );
+define( 'OASIS_COULEURS_THEME_VERSION', '0.4.0' );
 define( 'OASIS_COULEURS_DIR', get_stylesheet_directory() );
 define( 'OASIS_COULEURS_URI', get_stylesheet_directory_uri() );
 

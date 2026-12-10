@@ -1,7 +1,9 @@
 <?php
 /**
- * Customizer: brand colours and header button, editable without code
- * (Appearance > Customize > Oasis Couleurs).
+ * Theme settings: reads the style chosen in Oasis Couleurs > Site appearance
+ * (printing-company-core plugin) and turns it into CSS. Without the plugin, a small
+ * Customizer section (Appearance > Customize > Oasis Couleurs) edits the colours
+ * and header options.
  *
  * @package OasisCouleurs
  */
@@ -24,15 +26,95 @@ function oasis_couleurs_default_colors(): array {
 }
 
 /**
- * Current colours (theme mods, sanitised, with defaults).
+ * One theme setting. With the printing-company-core plugin, settings come from the style
+ * shown to the visitor (Oasis Couleurs > Site appearance: styles that can be created,
+ * previewed and switched). Without it, the few settings of the Customizer section
+ * below are used and everything else keeps its default.
+ *
+ * @param string $key     Setting key (cyan, font_body, header_cta…).
+ * @param mixed  $default Default value.
+ * @return mixed
+ */
+function oasis_couleurs_setting( string $key, $default = null ) {
+	if ( function_exists( 'pcc_style_value' ) ) {
+		return pcc_style_value( $key, $default );
+	}
+	$theme_mods = array(
+		'header_cta'       => 'oc_header_cta',
+		'header_languages' => 'oc_header_languages',
+		'logo_subtitle'    => 'oc_logo_subtitle',
+	);
+	if ( array_key_exists( $key, oasis_couleurs_default_colors() ) ) {
+		return get_theme_mod( 'oc_color_' . $key, $default );
+	}
+	return isset( $theme_mods[ $key ] ) ? get_theme_mod( $theme_mods[ $key ], $default ) : $default;
+}
+
+/**
+ * Free text of the current style (translated by Polylang), or the fallback when empty.
+ *
+ * @param string $key      Setting key.
+ * @param string $fallback Translated default text.
+ */
+function oasis_couleurs_text( string $key, string $fallback ): string {
+	$value = function_exists( 'pcc_style_text' ) ? pcc_style_text( $key ) : '';
+	return '' !== trim( $value ) ? $value : $fallback;
+}
+
+/**
+ * Current colours (sanitised, with defaults).
  */
 function oasis_couleurs_colors(): array {
 	$colors = array();
 	foreach ( oasis_couleurs_default_colors() as $key => $default ) {
-		$value          = sanitize_hex_color( (string) get_theme_mod( 'oc_color_' . $key, $default ) );
+		$value          = sanitize_hex_color( (string) oasis_couleurs_setting( $key, $default ) );
 		$colors[ $key ] = $value ? $value : $default;
 	}
 	return $colors;
+}
+
+/**
+ * Self-hosted fonts that a style can pick (declared in assets/css/fonts.css; a browser
+ * only downloads the files of the fonts actually used).
+ */
+function oasis_couleurs_font_stacks(): array {
+	$sans = 'system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
+	$arab = '"Segoe UI", Tahoma, "Geeza Pro", sans-serif';
+	return array(
+		'inter'            => '"Inter Variable", "Inter", ' . $sans,
+		'montserrat'       => '"Montserrat Variable", "Montserrat", ' . $sans,
+		'nunito'           => '"Nunito Variable", "Nunito", ' . $sans,
+		'playfair'         => '"Playfair Display Variable", "Playfair Display", Georgia, "Times New Roman", serif',
+		'system'           => $sans,
+		'noto-sans-arabic' => '"Noto Sans Arabic Variable", "Noto Sans Arabic", ' . $arab,
+		'cairo'            => '"Cairo Variable", "Cairo", ' . $arab,
+		'noto-kufi-arabic' => '"Noto Kufi Arabic Variable", "Noto Kufi Arabic", ' . $arab,
+		'system-arabic'    => $arab,
+	);
+}
+
+/**
+ * Font stack for a setting value.
+ *
+ * @param string $font     Font key.
+ * @param string $fallback Key used when unknown.
+ */
+function oasis_couleurs_font_stack( string $font, string $fallback ): string {
+	$stacks = oasis_couleurs_font_stacks();
+	return $stacks[ $font ] ?? $stacks[ $fallback ];
+}
+
+/**
+ * Integer setting clamped to a range.
+ *
+ * @param string $key     Key.
+ * @param int    $default Default.
+ * @param int    $min     Minimum.
+ * @param int    $max     Maximum.
+ */
+function oasis_couleurs_int( string $key, int $default, int $min, int $max ): int {
+	$value = oasis_couleurs_setting( $key, $default );
+	return is_numeric( $value ) ? max( $min, min( $max, (int) $value ) ) : $default;
 }
 
 /**
@@ -66,12 +148,24 @@ function oasis_couleurs_text_on( string $background ): string {
 }
 
 /**
- * CSS custom properties from the Customizer colours.
+ * CSS custom properties and rules of the current style (colours, fonts, sizes, shapes,
+ * sticky header…), printed right after theme.css.
  */
 function oasis_couleurs_color_css(): string {
-	$c = oasis_couleurs_colors();
-	return sprintf(
-		':root{--oc-cyan:%1$s;--oc-magenta:%2$s;--oc-yellow:%3$s;--oc-black:%4$s;--oc-button:%5$s;--oc-button-text:%6$s;--oc-link:%7$s;--oc-black-text:%8$s;}',
+	$c       = oasis_couleurs_colors();
+	$body    = (string) oasis_couleurs_setting( 'font_body', 'inter' );
+	$heading = (string) oasis_couleurs_setting( 'font_headings', 'same' );
+	$arabic  = (string) oasis_couleurs_setting( 'font_arabic', 'noto-sans-arabic' );
+	$radius  = oasis_couleurs_int( 'radius', 14, 0, 32 );
+	$shapes  = array(
+		'pill'    => '999px',
+		'rounded' => '10px',
+		'square'  => '2px',
+	);
+	$shape   = (string) oasis_couleurs_setting( 'button_shape', 'pill' );
+
+	$css  = sprintf(
+		':root{--oc-cyan:%1$s;--oc-magenta:%2$s;--oc-yellow:%3$s;--oc-black:%4$s;--oc-button:%5$s;--oc-button-text:%6$s;--oc-link:%7$s;--oc-black-text:%8$s;',
 		$c['cyan'],
 		$c['magenta'],
 		$c['yellow'],
@@ -81,6 +175,30 @@ function oasis_couleurs_color_css(): string {
 		$c['link'],
 		oasis_couleurs_text_on( $c['black'] )
 	);
+	$css .= '--oc-font:' . oasis_couleurs_font_stack( $body, 'inter' ) . ';';
+	$css .= '--oc-font-headings:' . ( 'same' === $heading ? 'var(--oc-font)' : oasis_couleurs_font_stack( $heading, 'inter' ) ) . ';';
+	$css .= '--oc-font-ar:' . oasis_couleurs_font_stack( 'system' === $arabic ? 'system-arabic' : $arabic, 'noto-sans-arabic' ) . ';';
+	$css .= '--oc-font-size:' . oasis_couleurs_int( 'font_size', 17, 15, 21 ) . 'px;';
+	$css .= '--oc-heading-weight:' . oasis_couleurs_int( 'heading_weight', 750, 400, 900 ) . ';';
+	$css .= '--oc-radius:' . $radius . 'px;--oc-radius-lg:' . ( $radius * 2 ) . 'px;';
+	$css .= '--oc-button-radius:' . ( $shapes[ $shape ] ?? '999px' ) . ';';
+	$css .= '}';
+
+	$width = oasis_couleurs_int( 'container_width', 0, 0, 1600 );
+	if ( $width >= 960 ) {
+		$css .= 'body .grid-container,.site.grid-container{max-width:' . $width . 'px;}';
+	}
+	if ( ! oasis_couleurs_setting( 'cmyk_stripe', true ) ) {
+		$css .= '.site-header::after,.site-footer::before{display:none;}';
+	}
+	if ( oasis_couleurs_setting( 'header_sticky', false ) ) {
+		$css .= '.site-header{position:sticky;top:var(--wp-admin--admin-bar--height,0px);z-index:100;}';
+	}
+	$bar = sanitize_hex_color( (string) oasis_couleurs_setting( 'announcement_color', '#fad20f' ) );
+	if ( $bar ) {
+		$css .= '.oc-announcement{background:' . $bar . ';color:' . oasis_couleurs_text_on( $bar ) . ';}';
+	}
+	return $css;
 }
 
 add_action(

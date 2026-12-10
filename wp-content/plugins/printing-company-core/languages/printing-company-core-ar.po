@@ -1012,3 +1012,303 @@ msgstr ""
 
 msgid "The three languages are configured."
 msgstr ""
+
+msgid "%s (copy)"
+msgstr "%s (نسخة)"
+
+msgid "0 = keep the GeneratePress setting (Customize > Layout). Otherwise between 960 and 1600."
+msgstr "0 = الإبقاء على إعداد GeneratePress (تخصيص > التخطيط). وإلا فبين 960 و1600."
+
+msgid "A style groups colours, fonts, shapes and header, footer and announcement options. Visitors see the active style. Preview another style to check it on the real site (only you see it), then activate it in one click."
+msgstr "يجمع النمط الألوان والخطوط والأشكال وخيارات الترويسة والتذييل وشريط الإعلان. يرى الزوار النمط النشط. عاين نمطًا آخر للتحقق منه على الموقع الفعلي (أنت وحدك تراه)، ثم فعّله بنقرة واحدة."
+
+msgid "Activate"
+msgstr "تفعيل"
+
+msgid "Activate this style"
+msgstr "تفعيل هذا النمط"
+
+msgid "Active"
+msgstr "نشط"
+
+msgid "Add the ready-made styles again"
+msgstr "إعادة إضافة الأنماط الجاهزة"
+
+msgid "Additional CSS for this style"
+msgstr "CSS إضافي لهذا النمط"
+
+msgid "Advanced"
+msgstr "متقدم"
+
+msgid "All styles"
+msgstr "كل الأنماط"
+
+msgid "Announcement bar"
+msgstr "شريط الإعلان"
+
+msgid "Announcement text"
+msgstr "نص الإعلان"
+
+msgid "Arabic font"
+msgstr "الخط العربي"
+
+msgid "Bar colour"
+msgstr "لون الشريط"
+
+msgid "Black (text, footer)"
+msgstr "الأسود (النص، التذييل)"
+
+msgid "Button shape"
+msgstr "شكل الأزرار"
+
+msgid "Button text"
+msgstr "نص الزر"
+
+msgid "Button text is hard to read on this button colour (contrast below 4.5:1)."
+msgstr "نص الأزرار صعب القراءة على هذا اللون (تباين أقل من 4.5:1)."
+
+msgid "Button text turns black or white automatically to stay readable."
+msgstr "يتحول نص الأزرار تلقائيًا إلى الأسود أو الأبيض ليبقى مقروءًا."
+
+msgid "Buttons"
+msgstr "الأزرار"
+
+msgid "Colours"
+msgstr "الألوان"
+
+msgid "Content width (pixels)"
+msgstr "عرض المحتوى (بكسل)"
+
+msgid "Copyright line"
+msgstr "سطر حقوق النشر"
+
+msgid "Corner rounding of cards and images (pixels)"
+msgstr "استدارة زوايا البطاقات والصور (بكسل)"
+
+msgid "Cyan (decorations)"
+msgstr "السماوي (الزخارف)"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Delete this style? This cannot be undone (export it first to keep a copy)."
+msgstr "حذف هذا النمط؟ لا يمكن التراجع (صدّره أولًا للاحتفاظ بنسخة)."
+
+msgid "Duplicate"
+msgstr "تكرار"
+
+msgid "Edit"
+msgstr "تعديل"
+
+msgid "Edit style: %s"
+msgstr "تعديل النمط: %s"
+
+msgid "Edit the active style with live preview (Customizer)"
+msgstr "تعديل النمط النشط مع معاينة مباشرة (أداة التخصيص)"
+
+msgid "Elegant (black and white)"
+msgstr "أنيق (أبيض وأسود)"
+
+msgid "Empty: \"Get a Quote\", already translated in every language. A custom text is translated in Languages > Translations."
+msgstr "فارغ: «اطلب عرض سعر» مترجم مسبقًا في كل لغة. يُترجم النص المخصص في اللغات > الترجمات."
+
+msgid "Empty: \"© {year} {site}. All rights reserved.\" in each language. {year} and {site} are replaced automatically."
+msgstr "فارغ: «© {year} {site}. جميع الحقوق محفوظة.» بكل لغة. يُستبدل {year} و{site} تلقائيًا."
+
+msgid "Exit preview"
+msgstr "إنهاء المعاينة"
+
+msgid "Export"
+msgstr "تصدير"
+
+msgid "File exported from this page (here or on another site, e.g. the local copy). The imported style is added without being activated."
+msgstr "ملف مُصدَّر من هذه الصفحة (هنا أو من موقع آخر، مثل النسخة المحلية). يُضاف النمط المستورد دون تفعيله."
+
+msgid "Footer"
+msgstr "التذييل"
+
+msgid "Friendly (rounded, cyan)"
+msgstr "ودود (مستدير، سماوي)"
+
+msgid "Header"
+msgstr "الترويسة"
+
+msgid "Headings font (French, English)"
+msgstr "خط العناوين (الفرنسية، الإنجليزية)"
+
+msgid "Headings weight (400 = normal, 900 = very bold)"
+msgstr "سماكة العناوين (400 = عادي، 900 = عريض جدًا)"
+
+msgid "High readability"
+msgstr "وضوح عالٍ"
+
+msgid "Import"
+msgstr "استيراد"
+
+msgid "Import a style"
+msgstr "استيراد نمط"
+
+msgid "Import failed: the file is not a valid style export (JSON)."
+msgstr "فشل الاستيراد: الملف ليس تصديرًا صالحًا لنمط (JSON)."
+
+msgid "Imported style"
+msgstr "نمط مستورد"
+
+msgid "In preview"
+msgstr "قيد المعاينة"
+
+msgid "Keep a dark enough colour so that text stays readable (contrast 4.5:1)."
+msgstr "احتفظ بلون داكن بما يكفي ليبقى النص مقروءًا (تباين 4.5:1)."
+
+msgid "Keep the header visible when scrolling (sticky)"
+msgstr "إبقاء الترويسة ظاهرة عند التمرير (ثابتة)"
+
+msgid "Layout and shapes"
+msgstr "التخطيط والأشكال"
+
+msgid "Link (optional)"
+msgstr "رابط (اختياري)"
+
+msgid "Links"
+msgstr "الروابط"
+
+msgid "Links are hard to read on a white background (contrast below 4.5:1). Choose a darker colour."
+msgstr "الروابط صعبة القراءة على خلفية بيضاء (تباين أقل من 4.5:1). اختر لونًا أدكن."
+
+msgid "Magenta (decorations)"
+msgstr "الأرجواني (الزخارف)"
+
+msgid "Maximum number of styles reached. Delete a style first."
+msgstr "تم بلوغ الحد الأقصى للأنماط. احذف نمطًا أولًا."
+
+msgid "Missing ready-made styles have been added again."
+msgstr "أُعيدت إضافة الأنماط الجاهزة المفقودة."
+
+msgid "Oasis Couleurs (CMYK)"
+msgstr "Oasis Couleurs (CMYK)"
+
+msgid "Only applied while this style is active. Reserved for administrators allowed to publish unfiltered HTML."
+msgstr "يُطبَّق فقط عندما يكون هذا النمط نشطًا. مخصص للمديرين المسموح لهم بنشر HTML غير مُرشَّح."
+
+msgid "Only used while no logo image is set (Customize > Site Identity)."
+msgstr "يُستخدم فقط ما دامت صورة الشعار غير محددة (تخصيص > هوية الموقع)."
+
+msgid "Pill (fully rounded)"
+msgstr "كبسولة (مستدير بالكامل)"
+
+msgid "Preview"
+msgstr "معاينة"
+
+msgid "Preview ended."
+msgstr "انتهت المعاينة."
+
+msgid "Preview of the style \"%s\" — only you can see it."
+msgstr "معاينة النمط «%s» — أنت وحدك تراه."
+
+msgid "Provisional logo: line under the name"
+msgstr "الشعار المؤقت: السطر تحت الاسم"
+
+msgid "Rounded corners"
+msgstr "زوايا مستديرة"
+
+msgid "Same as text"
+msgstr "مثل النص"
+
+msgid "Save and activate"
+msgstr "حفظ وتفعيل"
+
+msgid "Save and preview"
+msgstr "حفظ ومعاينة"
+
+msgid "Show a top bar with the phone number and email"
+msgstr "إظهار شريط علوي برقم الهاتف والبريد الإلكتروني"
+
+msgid "Show an announcement bar at the top of every page"
+msgstr "إظهار شريط إعلان أعلى كل صفحة"
+
+msgid "Show the CMYK stripe under the header and above the footer"
+msgstr "إظهار شريط CMYK تحت الترويسة وفوق التذييل"
+
+msgid "Show the \"Get a Quote\" button"
+msgstr "إظهار زر «اطلب عرض سعر»"
+
+msgid "Show the contact details"
+msgstr "إظهار بيانات الاتصال"
+
+msgid "Show the language switcher (requires Polylang)"
+msgstr "إظهار مبدّل اللغة (يتطلب Polylang)"
+
+msgid "Show the slogan"
+msgstr "إظهار الشعار النصي"
+
+msgid "Show the social network links"
+msgstr "إظهار روابط الشبكات الاجتماعية"
+
+msgid "Site appearance"
+msgstr "مظهر الموقع"
+
+msgid "Site appearance: %s"
+msgstr "مظهر الموقع: %s"
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "عذرًا، لا يُسمح لك بالقيام بذلك."
+
+msgid "Square"
+msgstr "مربع"
+
+msgid "Style activated: visitors now see it."
+msgstr "تم تفعيل النمط: يراه الزوار الآن."
+
+msgid "Style deleted."
+msgstr "تم حذف النمط."
+
+msgid "Style duplicated."
+msgstr "تم تكرار النمط."
+
+msgid "Style file (.json)"
+msgstr "ملف النمط (.json)"
+
+msgid "Style imported. It is not active yet: preview it, then activate it."
+msgstr "تم استيراد النمط. ليس نشطًا بعد: عاينه ثم فعّله."
+
+msgid "Style name"
+msgstr "اسم النمط"
+
+msgid "Style preview"
+msgstr "معاينة النمط"
+
+msgid "Style saved."
+msgstr "تم حفظ النمط."
+
+msgid "System font (fastest)"
+msgstr "خط النظام (الأسرع)"
+
+msgid "Text font (French, English)"
+msgstr "خط النص (الفرنسية، الإنجليزية)"
+
+msgid "Text size (pixels)"
+msgstr "حجم النص (بكسل)"
+
+msgid "The active style cannot be deleted. Activate another style first."
+msgstr "لا يمكن حذف النمط النشط. فعّل نمطًا آخر أولًا."
+
+msgid "The text colour is chosen automatically."
+msgstr "يُختار لون النص تلقائيًا."
+
+msgid "This style does not exist."
+msgstr "هذا النمط غير موجود."
+
+msgid "Translated in Languages > Translations. Not shown while empty."
+msgstr "يُترجم في اللغات > الترجمات. لا يظهر ما دام فارغًا."
+
+msgid "Typography"
+msgstr "الطباعة والخطوط"
+
+msgid "Uses the contact details of Oasis Couleurs > Settings; values still in [brackets] are never shown."
+msgstr "يستخدم بيانات الاتصال من Oasis Couleurs > الإعدادات؛ القيم التي لا تزال بين [أقواس] لا تُعرض أبدًا."
+
+msgid "Yellow (decorations)"
+msgstr "الأصفر (الزخارف)"
+
+msgid "You are editing the active style. To create, switch, preview or export styles: Oasis Couleurs > Site appearance."
+msgstr "أنت تعدّل النمط النشط. لإنشاء الأنماط أو تبديلها أو معاينتها أو تصديرها: Oasis Couleurs > مظهر الموقع."

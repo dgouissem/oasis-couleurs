@@ -95,7 +95,27 @@ Codes courts (bloc « Code court ») : `[pcc_quote_form]`, `[pcc_contact_form]`,
 - **Logo** : *Apparence > Personnaliser > Identité du site*. Sans image, un **logo
   provisoire** s'affiche (palmier CMJN + nom du site + « Design & Print », modifiable).
   Favicon provisoire identique tant qu'aucune icône de site n'est définie.
-- **Couleurs** : *Personnaliser > Oasis Couleurs* : cyan, magenta, jaune, noir (décors),
+- **Styles du site** (depuis la version 0.4.0) : *Oasis Couleurs > Apparence du site*. Le
+  module `includes/class-theme-styles.php` de l'extension enregistre des **styles**
+  (option `pcc_theme_styles`, 30 au maximum) que l'administrateur crée, duplique,
+  prévisualise (lui seul, transitoire d'une heure), active, exporte et importe en JSON.
+  Réglages d'un style : 6 couleurs, polices (Inter, Montserrat, Nunito, Playfair Display
+  ou police système ; arabe : Noto Sans Arabic, Cairo, Noto Kufi Arabic ou système),
+  taille du texte, graisse des titres, largeur du contenu, arrondis, forme des boutons,
+  bande CMJN, en-tête fixe, bouton devis et son texte, sélecteur de langue, barre
+  supérieure (téléphone / e-mail renseignés seulement), barre d'annonce, éléments du pied de
+  page, ligne de copyright et CSS additionnel (réservé au droit `unfiltered_html`).
+  Le style actif est aussi modifiable dans le Personnalisateur (panneau « Apparence du
+  site », aperçu en direct) ; la section « Oasis Couleurs » du thème n'y apparaît plus
+  quand l'extension est active. Au premier chargement, le style « Oasis Couleurs (CMJN) »
+  reprend les couleurs et options déjà réglées dans le Personnalisateur.
+  Le thème lit les valeurs avec `oasis_couleurs_setting()` (→ `pcc_style_value()`) et
+  `oasis_couleurs_text()` (→ `pcc_style_text()`, traduit par Polylang) puis les applique en
+  variables CSS (`--oc-font`, `--oc-font-headings`, `--oc-font-size`, `--oc-heading-weight`,
+  `--oc-radius`, `--oc-button-radius`…). Toutes les polices sont auto-hébergées (licence
+  SIL OFL, fichiers Fontsource) ; le navigateur ne télécharge que celles du style actif.
+  Sans l'extension, le thème garde ses réglages d'origine ci-dessous.
+- **Couleurs** (thème seul, sans l'extension) : *Personnaliser > Oasis Couleurs* : cyan, magenta, jaune, noir (décors),
   couleur des boutons et des liens. Par défaut les boutons utilisent un magenta foncé
   `#C8056B` et les liens un cyan foncé `#0477B3` : le magenta et le cyan purs du logo
   n'atteignent pas le contraste minimal (4,5:1) sur fond blanc pour du texte. La couleur
@@ -111,8 +131,11 @@ Codes courts (bloc « Code court ») : `[pcc_quote_form]`, `[pcc_contact_form]`,
   textes du cahier des charges : bannière d'accueil, présentation, expertises,
   méthode en 5 étapes, réalisations, témoignages, appel à l'action, engagements, et une
   « Page d'accueil complète ». Tout reste modifiable dans l'éditeur.
-- **Polices** : Inter (latin) et Noto Sans Arabic, licence SIL OFL, hébergées sur le site
-  (aucun appel à Google Fonts).
+- **Polices** : Inter (latin) et Noto Sans Arabic par défaut, plus Montserrat, Nunito,
+  Playfair Display, Cairo et Noto Kufi Arabic au choix dans les styles ; licence SIL OFL,
+  hébergées sur le site (aucun appel à Google Fonts).
+
+![Apparence du site : liste des styles](apercu-apparence-styles.png)
 - **Arabe (RTL)** : WordPress passe en `dir="rtl"` / `lang="ar"` ; GeneratePress inverse sa
   mise en page, le thème utilise des propriétés CSS logiques et `rtl.css` gère la police
   arabe, l'absence d'espacement entre lettres, les champs e-mail/téléphone en LTR, etc.
@@ -135,7 +158,7 @@ Codes courts (bloc « Code court ») : `[pcc_quote_form]`, `[pcc_contact_form]`,
 ## 6. Tests
 
 ```bash
-php tests/unit.php          # 38 vérifications sans WordPress (fichiers, formulaires, réglages, couleurs)
+php tests/unit.php          # 71 vérifications sans WordPress (fichiers, formulaires, réglages, couleurs, styles)
 php tests/content.php       # 600+ vérifications des contenus FR / EN / AR (étape 3)
 ```
 
@@ -150,6 +173,8 @@ Recette manuelle en local (à faire après `bootstrap.sh`) :
 5. Masquer la démo → produits, réalisations et témoignages fictifs disparaissent du site.
 6. Renseigner le téléphone dans *Réglages* → il apparaît dans le pied de page.
 7. Passer le site en arabe (/ar/) → affichage de droite à gauche.
+8. *Apparence du site* : prévisualiser « Convivial », vérifier qu'une fenêtre de navigation
+   privée montre toujours l'ancien style, activer, puis réactiver « Oasis Couleurs (CMJN) ».
 
 Aperçus (approximatifs : générés sans GeneratePress, seulement avec les styles du thème
 et de l'extension) : [français, ordinateur](apercu-fr-ordinateur.png) ·

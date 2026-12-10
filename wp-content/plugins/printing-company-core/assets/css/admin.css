@@ -138,3 +138,70 @@
 .pcc-shortcodes code {
 	user-select: all;
 }
+
+/* Site appearance (theme styles) */
+.pcc-style-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+	gap: 16px;
+	margin: 20px 0;
+}
+
+.pcc-style-card {
+	padding: 16px 18px;
+	border: 1px solid #c3c4c7;
+	border-radius: 6px;
+	background: #fff;
+}
+
+.pcc-style-card.is-active {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+}
+
+.pcc-style-card h2 {
+	margin: 12px 0 4px;
+	font-size: 15px;
+}
+
+.pcc-style-meta {
+	margin: 0 0 12px;
+	color: #50575e;
+}
+
+.pcc-style-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	align-items: center;
+	margin: 0;
+}
+
+.pcc-swatches {
+	display: flex;
+	gap: 4px;
+}
+
+.pcc-swatches span {
+	width: 28px;
+	height: 28px;
+	border: 1px solid rgb(0 0 0 / 0.15);
+	border-radius: 50%;
+}
+
+.pcc-style-badge {
+	display: inline-block;
+	margin-inline-start: 6px;
+	padding: 1px 8px;
+	border-radius: 3px;
+	background: #2271b1;
+	color: #fff;
+	font-size: 12px;
+	font-weight: 600;
+	vertical-align: middle;
+}
+
+.pcc-style-badge.is-preview {
+	background: #fcf0c3;
+	color: #6b4f00;
+}
