@@ -1308,3 +1308,9 @@ msgstr "Jaune (décors)"
 
 msgid "You are editing the active style. To create, switch, preview or export styles: Oasis Couleurs > Site appearance."
 msgstr "Vous modifiez le style actif. Pour créer, changer, prévisualiser ou exporter des styles : Oasis Couleurs > Apparence du site."
+
+msgid "Prestige (navy and gold)"
+msgstr "Prestige (marine et or)"
+
+msgid "Nature (green and kraft)"
+msgstr "Nature (vert et kraft)"

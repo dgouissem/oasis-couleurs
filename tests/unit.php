@@ -175,7 +175,7 @@ check( 'style: missing keys get defaults', 1 === $v['cmyk_stripe'] && 'pill' ===
 check( 'style: width 0 = GeneratePress setting', 0 === Theme_Styles::sanitize_values( array( 'container_width' => '0' ) )['container_width'] );
 
 $builtins = Theme_Styles::builtin_styles();
-check( 'style: 4 ready-made styles', 4 === count( $builtins ) );
+check( 'style: 6 ready-made styles', 6 === count( $builtins ) );
 foreach ( $builtins as $bid => $b ) {
 	check( "style $bid: values valid", $b['values'] === Theme_Styles::sanitize_values( $b['values'] ) );
 	check( "style $bid: readable links and buttons (AA)", array() === Theme_Styles::warnings( $b['values'] ) );
@@ -187,6 +187,15 @@ check( 'store: ids sanitised, invalid styles dropped', array( 'mystyle' ) === ar
 check( 'store: unknown active falls back to first style', 'mystyle' === $store['active'] );
 check( 'store: empty name replaced by id', 'mystyle' === $store['styles']['mystyle']['name'] );
 check( 'store: empty store gets ready-made styles', 'oasis' === Theme_Styles::sanitize_store( array() )['active'] );
+
+$old_store = array( 'active' => 'oasis', 'styles' => array( 'oasis' => $builtins['oasis'], 'friendly' => $builtins['friendly'] ) );
+$upgraded  = Theme_Styles::add_new_builtins( $old_store );
+check( 'upgrade: new brand styles added to an existing site', isset( $upgraded['styles']['prestige'], $upgraded['styles']['nature'] ) && ! empty( $upgraded['changed'] ) );
+check( 'upgrade: deleted older ready-made styles do not come back', ! isset( $upgraded['styles']['elegant'] ) );
+unset( $upgraded['changed'], $upgraded['styles']['nature'] );
+$again = Theme_Styles::add_new_builtins( $upgraded );
+check( 'upgrade: a deleted new style does not come back', ! isset( $again['styles']['nature'] ) && empty( $again['changed'] ) );
+check( 'store: seen list kept by sanitising', in_array( 'nature', Theme_Styles::sanitize_store( $upgraded )['seen'], true ) );
 
 $GLOBALS['pcc_test_mods'] = array( 'oc_color_button' => '#123456', 'oc_header_cta' => false, 'oc_logo_subtitle' => 'Print' );
 $migrated = Theme_Styles::values_from_theme_mods( Theme_Styles::defaults() );

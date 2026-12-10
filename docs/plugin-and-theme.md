@@ -108,7 +108,10 @@ Codes courts (bloc « Code court ») : `[pcc_quote_form]`, `[pcc_contact_form]`,
   Le style actif est aussi modifiable dans le Personnalisateur (panneau « Apparence du
   site », aperçu en direct) ; la section « Oasis Couleurs » du thème n'y apparaît plus
   quand l'extension est active. Au premier chargement, le style « Oasis Couleurs (CMJN) »
-  reprend les couleurs et options déjà réglées dans le Personnalisateur.
+  reprend les couleurs et options déjà réglées dans le Personnalisateur. Styles prêts à
+  l'emploi : 6, dont les chartes Prestige et Nature ([chartes-graphiques.md](chartes-graphiques.md)) ;
+  la clé `seen` du stockage ajoute une seule fois aux sites existants ceux qui arrivent
+  avec une mise à jour.
   Le thème lit les valeurs avec `oasis_couleurs_setting()` (→ `pcc_style_value()`) et
   `oasis_couleurs_text()` (→ `pcc_style_text()`, traduit par Polylang) puis les applique en
   variables CSS (`--oc-font`, `--oc-font-headings`, `--oc-font-size`, `--oc-heading-weight`,
@@ -158,7 +161,7 @@ Codes courts (bloc « Code court ») : `[pcc_quote_form]`, `[pcc_contact_form]`,
 ## 6. Tests
 
 ```bash
-php tests/unit.php          # 71 vérifications sans WordPress (fichiers, formulaires, réglages, couleurs, styles)
+php tests/unit.php          # 79 vérifications sans WordPress (fichiers, formulaires, réglages, couleurs, styles)
 php tests/content.php       # 600+ vérifications des contenus FR / EN / AR (étape 3)
 ```
 

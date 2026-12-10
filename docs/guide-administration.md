@@ -186,8 +186,12 @@ texte, sélecteur de langue, barre supérieure téléphone / e-mail), barre d'an
 (promotion, fermeture exceptionnelle…), pied de page (slogan, coordonnées, réseaux, ligne
 de copyright) et CSS additionnel. Les visiteurs voient le **style actif**.
 
-Quatre styles prêts à l'emploi sont fournis : *Oasis Couleurs (CMJN)* (celui d'origine),
-*Élégant (noir et blanc)*, *Convivial (arrondi, cyan)* et *Lisibilité renforcée*.
+Six styles prêts à l'emploi sont fournis : *Oasis Couleurs (CMJN)* (celui d'origine),
+*Élégant (noir et blanc)*, *Convivial (arrondi, cyan)*, *Lisibilité renforcée*, et deux
+chartes graphiques complètes, *Prestige (marine et or)* et *Nature (vert et kraft)*,
+décrites dans [chartes-graphiques.md](chartes-graphiques.md). Un style prêt à l'emploi
+ajouté par une mise à jour apparaît automatiquement dans la liste (sans être activé) ;
+un style supprimé ne revient pas, sauf avec « Rajouter les styles prêts à l'emploi ».
 
 1. *Oasis Couleurs > Apparence du site* : liste des styles avec leurs couleurs.
 2. **Modifier** un style, ou **Dupliquer** puis modifier la copie (conseillé : on garde
