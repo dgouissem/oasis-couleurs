@@ -5,7 +5,7 @@
  * form validation, settings sanitising, colour contrast helper.
  *
  * Usage: php tests/unit.php
- * Full tests (forms, emails, RTL) are done in the local WordPress: see docs/plugin-and-theme.md.
+ * Full tests (forms, emails, RTL) are done in the local WordPress: see docs/fr/plugin-and-theme.md (English: docs/en/plugin-and-theme.md).
  *
  * @package PrintingCompanyCore
  */

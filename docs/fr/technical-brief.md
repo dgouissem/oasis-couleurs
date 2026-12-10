@@ -1,6 +1,6 @@
 # Note technique – choix des outils (étape 1)
 
-*English version: [en/technical-brief.md](en/technical-brief.md)*
+*English version: [../en/technical-brief.md](../en/technical-brief.md)*
 
 Projet : site WordPress d'Oasis Couleurs (oasiscouleurs.com)
 Date : 8 décembre 2026
@@ -9,7 +9,7 @@ Statut : validée ; étapes 1 à 4 réalisées (mise à jour du 10 décembre 202
 > **Mise à jour du 10 décembre 2026.** Cette note est le dossier de décision de l'étape 1 ;
 > les choix ci-dessous ont tous été appliqués. Depuis : versions actuelles du thème enfant
 > 0.4.0 et de l'extension 0.4.1 ; polices retenues Inter et Noto Sans Arabic (plus cinq
-> polices libres au choix dans les styles, voir [chartes graphiques](chartes-graphiques.md)) ;
+> polices libres au choix dans les styles, voir [chartes graphiques](brand-guidelines.md)) ;
 > couleurs, polices et options d'en-tête et de pied de page modifiables dans
 > *Oasis Couleurs > Apparence du site* ([extension et thème](plugin-and-theme.md)) ;
 > FluentSMTP retenu pour les e-mails (§ 8). Points encore ouverts : voir § 13.
@@ -136,11 +136,11 @@ reste dans l'extension métier.
 - **Payant (non nécessaire)** : sauvegarde avant mise à jour, SFTP, sauvegardes
   incrémentales, etc.
 - Complété par les sauvegardes de l'hébergement OVHcloud et par des exports
-  manuels de la base (phpMyAdmin) : voir [sauvegarde et maintenance](sauvegarde-et-maintenance.md).
+  manuels de la base (phpMyAdmin) : voir [sauvegarde et maintenance](backup-and-maintenance.md).
 - La mise en ligne initiale n'utilise pas UpdraftPlus : `scripts/prepare-ovh.sh`
   remplace les adresses avec WP-CLI (`wp search-replace`, compatible données
   sérialisées) ; Better Search Replace (gratuit, open source) sert de solution
-  sans ligne de commande. Voir [mise en ligne](fr/ovhcloud-deployment.md).
+  sans ligne de commande. Voir [mise en ligne](ovhcloud-deployment.md).
 
 ## 8. E-mails
 
@@ -152,7 +152,7 @@ jusqu'à WordPress 7.2, version 2.5.0 en décembre 2026). Les identifiants SMTP
 sont lus dans `wp-config.php` (constantes `FLUENTMAIL_SMTP_USERNAME` /
 `FLUENTMAIL_SMTP_PASSWORD`), jamais stockés en base. WP Mail SMTP (version
 gratuite d'un produit payant) reste un plan B. Voir
-[mise en ligne, § 5.9.4](fr/ovhcloud-deployment.md#594-notifications-e-mail-fluentsmtp).
+[mise en ligne, § 5.9.4](ovhcloud-deployment.md#594-notifications-e-mail-fluentsmtp).
 
 ## 9. Polices et identité visuelle
 
@@ -181,7 +181,9 @@ en local, `wp-config.php` sur le serveur.
 ```
 assets/brand/                     logo et palette
 config/                           réglages PHP et mu-plugins du local
-docs/                             documentation (cette note, installation locale…) ; docs/en/ : versions anglaises
+docs/fr/                          documentation en français (référence) : cette note, installation, déploiement…
+docs/en/                          versions anglaises, mêmes noms de fichiers
+docs/assets/                      captures d'écran utilisées par la documentation
 scripts/bootstrap.sh              installation automatique en local (WP-CLI)
 wp-content/themes/oasis-couleurs/ thème enfant
 wp-content/plugins/printing-company-core/ extension métier

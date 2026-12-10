@@ -33,7 +33,7 @@ echo "→ Thème parent (GPL) + thème enfant"
 wp theme install generatepress
 wp theme activate oasis-couleurs
 
-echo "→ Extensions libres retenues (voir docs/technical-brief.md)"
+echo "→ Extensions libres retenues (voir docs/fr/technical-brief.md)"
 wp plugin install polylang autodescription updraftplus --activate
 wp plugin activate printing-company-core || true
 

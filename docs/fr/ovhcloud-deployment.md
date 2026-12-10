@@ -14,11 +14,11 @@ variantes :
 - **Variante C** : VPS ou instance Public Cloud OVHcloud, avec Docker
   (`docker-compose.prod.yml`) (§ 7).
 
-Avant de commencer, lire la [liste de contrôle avant la mise en ligne](../checklist-mise-en-ligne.md).
+Avant de commencer, lire la [liste de contrôle avant la mise en ligne](go-live-checklist.md).
 Guides liés : [installation locale](local-development-setup.md) ·
 [déploiement Docker](docker-deployment.md) ·
-[sauvegarde et maintenance](../sauvegarde-et-maintenance.md) ·
-[guide d'administration](../guide-administration.md).
+[sauvegarde et maintenance](backup-and-maintenance.md) ·
+[guide d'administration](administration-guide.md).
 
 Les noms de menus de l'espace client OVHcloud sont ceux de sa documentation en
 décembre 2026 ; ils peuvent changer légèrement. Les liens vers la documentation officielle
@@ -210,7 +210,7 @@ Règle **3-2-1** : au moins 3 copies, sur 2 supports, dont 1 hors du serveur.
 | Applicatif, hors serveur | UpdraftPlus vers un stockage distant | UpdraftPlus et/ou export SQL + archive de fichiers (§ 6.13) | `scripts/backup-docker-prod.sh` + copie hors serveur (§ 7.10), UpdraftPlus en complément |
 | Manuel | copie mensuelle (FileZilla + export) | idem | idem |
 
-Détails : § 8.1 et [sauvegarde et maintenance](../sauvegarde-et-maintenance.md).
+Détails : § 8.1 et [sauvegarde et maintenance](backup-and-maintenance.md).
 
 ---
 
@@ -279,13 +279,13 @@ en plus un accès **SSH**, utile mais pas indispensable : tout ce guide se fait 
    ```bash
    php tests/unit.php && php tests/content.php
    ```
-2. Faire la recette locale décrite dans [extension et thème, § 6](../plugin-and-theme.md#6-tests)
-   et [contenus et SEO, § 6](../content-and-seo.md#6-vérifier).
+2. Faire la recette locale décrite dans [extension et thème, § 6](plugin-and-theme.md#6-tests)
+   et [contenus et SEO, § 6](content-and-seo.md#6-vérifier).
 3. **Nettoyer ce qui ne doit pas partir en ligne** :
    - *Oasis Couleurs > Demandes* : mettre à la corbeille puis supprimer définitivement les
      demandes de test (elles contiennent des données fictives et des fichiers de test) ;
    - *Oasis Couleurs > Contenus de démo* : masquer ou supprimer la démonstration si les
-     vrais contenus sont prêts (voir la [liste de contrôle](../checklist-mise-en-ligne.md)) ;
+     vrais contenus sont prêts (voir la [liste de contrôle](go-live-checklist.md)) ;
    - *Utilisateurs* : supprimer les comptes de test.
 4. **Sauvegarde complète du local** : le script du § 5.3 en fait une automatiquement
    (`base-locale-sauvegarde.sql`). Sous XAMPP : exporter la base dans phpMyAdmin et copier
@@ -612,7 +612,7 @@ https://oasiscouleurs.com/ar/ et une page de service : pas d'erreur 404.
 
 - *Réglages > Lecture* : **décocher** « Demander aux moteurs de recherche de ne pas indexer
   ce site » (le local l'avait coché). **À faire en dernier**, quand la
-  [liste de contrôle](../checklist-mise-en-ligne.md) est complète.
+  [liste de contrôle](go-live-checklist.md) est complète.
 - *Réglages > Général* : e-mail d'administration = une adresse réelle et consultée.
 - *Oasis Couleurs > Réglages* : e-mail de notification des demandes, coordonnées.
 
@@ -664,7 +664,7 @@ Ensuite, supprimer les demandes de test créées pendant ces essais.
 #### 5.9.6 Sauvegardes
 
 Avant l'ouverture au public : configurer UpdraftPlus et faire une **première sauvegarde
-complète** ([sauvegarde et maintenance](../sauvegarde-et-maintenance.md), § 2).
+complète** ([sauvegarde et maintenance](backup-and-maintenance.md), § 2).
 
 ---
 
@@ -687,7 +687,7 @@ complète** ([sauvegarde et maintenance](../sauvegarde-et-maintenance.md), § 2)
 | Situation | Que faire |
 |---|---|
 | Le site ne marche pas après la **première** mise en ligne | rien n'est perdu : le local et `base-locale-sauvegarde.sql` sont intacts. Corriger (§ 5.11) puis recommencer les § 5.6 à 5.8. Pour remettre la page d'attente : vider `www/` |
-| Une **mise à jour** ou un **nouvel envoi de fichiers** casse un site déjà en ligne | restaurer la sauvegarde UpdraftPlus de la veille, ou l'espace de stockage d'OVHcloud (J-1, J-2, J-3, 1 ou 2 semaines) : [sauvegarde et maintenance, § 4](../sauvegarde-et-maintenance.md#4-restaurer) |
+| Une **mise à jour** ou un **nouvel envoi de fichiers** casse un site déjà en ligne | restaurer la sauvegarde UpdraftPlus de la veille, ou l'espace de stockage d'OVHcloud (J-1, J-2, J-3, 1 ou 2 semaines) : [sauvegarde et maintenance, § 4](backup-and-maintenance.md#4-restaurer) |
 | Une **erreur dans la base** (import raté, mauvais remplacement) | *Bases de données > ⋮ > Restaurer une sauvegarde* (sauvegardes automatiques d'OVHcloud) ou réimport du dernier export |
 
 Règle d'or : **toujours une sauvegarde complète juste avant** une mise en ligne, une
@@ -1144,7 +1144,7 @@ dcp logs --since 24h wordpress | grep -i 'fatal\|error' | tail
 ## 8. Exploitation et maintenance
 
 Le guide détaillé pour l'hébergement web (UpdraftPlus, restaurations, mises à jour, RGPD) est
-[sauvegarde et maintenance](../sauvegarde-et-maintenance.md). Ce chapitre résume les
+[sauvegarde et maintenance](backup-and-maintenance.md). Ce chapitre résume les
 procédures pour les trois variantes.
 
 ### 8.1 Sauvegardes
@@ -1154,14 +1154,14 @@ procédures pour les trois variantes.
 | Base | sauvegardes OVHcloud + UpdraftPlus quotidien (14 copies) | `mariadb-dump` quotidien (§ 6.13) + UpdraftPlus | `backup-docker-prod.sh` quotidien + UpdraftPlus |
 | Fichiers | OVHcloud (J-1 à 2 semaines) + UpdraftPlus hebdomadaire (4 copies) | archive quotidienne (§ 6.13) + sauvegarde du VPS | archive du script + sauvegarde du VPS |
 | Copie hors serveur | UpdraftPlus vers un stockage distant (Google Drive, Dropbox, FTP…) | `rsync` vers une autre machine, ou UpdraftPlus | idem B |
-| Contrôle | tester une restauration **tous les 3 mois** ([procédure](../sauvegarde-et-maintenance.md#5-tester-la-restauration-tous-les-3-mois)) | idem | idem |
+| Contrôle | tester une restauration **tous les 3 mois** ([procédure](backup-and-maintenance.md#5-tester-la-restauration-tous-les-3-mois)) | idem | idem |
 
 Les sauvegardes contiennent des **données personnelles** (demandes de devis) : stockage chiffré
 ou à accès restreint.
 
 ### 8.2 Restauration
 
-- A : [sauvegarde et maintenance, § 4](../sauvegarde-et-maintenance.md#4-restaurer).
+- A : [sauvegarde et maintenance, § 4](backup-and-maintenance.md#4-restaurer).
 - B : `gunzip -c base-AAAA-MM-JJ.sql.gz | sudo mariadb oasis_wp` puis
   `sudo tar -C /var/www/oasiscouleurs -xzf fichiers-AAAA-MM-JJ.tar.gz` et
   `sudo chown -R www-data:www-data /var/www/oasiscouleurs`.
@@ -1233,7 +1233,7 @@ personnelles.
 - Pièces jointes des devis hors de la racine web (`PCC_PRIVATE_DIR`).
 - B / C : SSH par clé uniquement, fail2ban, pare-feu, `unattended-upgrades`, aucun port de base
   de données ouvert, `.env.production` en 600.
-- Détails : [sauvegarde et maintenance, § 7](../sauvegarde-et-maintenance.md#7-sécurité-au-quotidien).
+- Détails : [sauvegarde et maintenance, § 7](backup-and-maintenance.md#7-sécurité-au-quotidien).
 
 ### 8.9 Renouvellement des certificats SSL
 

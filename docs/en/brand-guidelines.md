@@ -1,6 +1,6 @@
 # Brand guidelines of the site styles
 
-*Version française : [../chartes-graphiques.md](../chartes-graphiques.md)*
+*Version française : [../fr/brand-guidelines.md](../fr/brand-guidelines.md)*
 
 The site offers several **styles** in *Oasis Couleurs > Site appearance* (*Apparence du
 site*; see the [administration guide](administration-guide.md), §12). This document
@@ -83,7 +83,7 @@ friendly. Soft shapes, rounded typography.
 ## Previews
 
 Generated with a simplified parent theme (without GeneratePress): the overall look is
-right, not every detail. [Prestige](../apercu-style-prestige.png) · [Nature, bottom of the page](../apercu-style-nature.png)
+right, not every detail. [Prestige](../assets/apercu-style-prestige.png) · [Nature, bottom of the page](../assets/apercu-style-nature.png)
 
 ## Changing or creating a brand guideline
 
