@@ -51,3 +51,4 @@ foreach ( array( 'administrator', 'editor' ) as $pcc_role_name ) {
 }
 
 delete_option( 'pcc_settings' );
+delete_option( 'pcc_theme_styles' );

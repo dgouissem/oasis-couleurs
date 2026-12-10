@@ -1008,3 +1008,303 @@ msgstr "L'import crée, dans chaque langue, les pages (accueil, à propos, servi
 
 msgid "The three languages are configured."
 msgstr "Les trois langues sont configurées."
+
+msgid "%s (copy)"
+msgstr "%s (copie)"
+
+msgid "0 = keep the GeneratePress setting (Customize > Layout). Otherwise between 960 and 1600."
+msgstr "0 = garder le réglage de GeneratePress (Personnaliser > Mise en page). Sinon entre 960 et 1600."
+
+msgid "A style groups colours, fonts, shapes and header, footer and announcement options. Visitors see the active style. Preview another style to check it on the real site (only you see it), then activate it in one click."
+msgstr "Un style regroupe couleurs, polices, formes et options de l'en-tête, du pied de page et de la barre d'annonce. Les visiteurs voient le style actif. Prévisualisez un autre style pour le vérifier sur le vrai site (vous seul le voyez), puis activez-le en un clic."
+
+msgid "Activate"
+msgstr "Activer"
+
+msgid "Activate this style"
+msgstr "Activer ce style"
+
+msgid "Active"
+msgstr "Actif"
+
+msgid "Add the ready-made styles again"
+msgstr "Rajouter les styles prêts à l'emploi"
+
+msgid "Additional CSS for this style"
+msgstr "CSS additionnel pour ce style"
+
+msgid "Advanced"
+msgstr "Avancé"
+
+msgid "All styles"
+msgstr "Tous les styles"
+
+msgid "Announcement bar"
+msgstr "Barre d'annonce"
+
+msgid "Announcement text"
+msgstr "Texte de l'annonce"
+
+msgid "Arabic font"
+msgstr "Police arabe"
+
+msgid "Bar colour"
+msgstr "Couleur de la barre"
+
+msgid "Black (text, footer)"
+msgstr "Noir (texte, pied de page)"
+
+msgid "Button shape"
+msgstr "Forme des boutons"
+
+msgid "Button text"
+msgstr "Texte du bouton"
+
+msgid "Button text is hard to read on this button colour (contrast below 4.5:1)."
+msgstr "Le texte des boutons est peu lisible sur cette couleur (contraste inférieur à 4,5:1)."
+
+msgid "Button text turns black or white automatically to stay readable."
+msgstr "Le texte des boutons passe automatiquement en noir ou en blanc pour rester lisible."
+
+msgid "Buttons"
+msgstr "Boutons"
+
+msgid "Colours"
+msgstr "Couleurs"
+
+msgid "Content width (pixels)"
+msgstr "Largeur du contenu (pixels)"
+
+msgid "Copyright line"
+msgstr "Ligne de copyright"
+
+msgid "Corner rounding of cards and images (pixels)"
+msgstr "Arrondi des cartes et des images (pixels)"
+
+msgid "Cyan (decorations)"
+msgstr "Cyan (décors)"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Delete this style? This cannot be undone (export it first to keep a copy)."
+msgstr "Supprimer ce style ? Action irréversible (exportez-le d'abord pour en garder une copie)."
+
+msgid "Duplicate"
+msgstr "Dupliquer"
+
+msgid "Edit"
+msgstr "Modifier"
+
+msgid "Edit style: %s"
+msgstr "Modifier le style : %s"
+
+msgid "Edit the active style with live preview (Customizer)"
+msgstr "Modifier le style actif avec aperçu en direct (Personnaliser)"
+
+msgid "Elegant (black and white)"
+msgstr "Élégant (noir et blanc)"
+
+msgid "Empty: \"Get a Quote\", already translated in every language. A custom text is translated in Languages > Translations."
+msgstr "Vide : « Obtenir un devis », déjà traduit dans chaque langue. Un texte personnalisé se traduit dans Langues > Traductions."
+
+msgid "Empty: \"© {year} {site}. All rights reserved.\" in each language. {year} and {site} are replaced automatically."
+msgstr "Vide : « © {year} {site}. Tous droits réservés. » dans chaque langue. {year} et {site} sont remplacés automatiquement."
+
+msgid "Exit preview"
+msgstr "Quitter l'aperçu"
+
+msgid "Export"
+msgstr "Exporter"
+
+msgid "File exported from this page (here or on another site, e.g. the local copy). The imported style is added without being activated."
+msgstr "Fichier exporté depuis cette page (ici ou sur un autre site, par ex. la copie locale). Le style importé est ajouté sans être activé."
+
+msgid "Footer"
+msgstr "Pied de page"
+
+msgid "Friendly (rounded, cyan)"
+msgstr "Convivial (arrondi, cyan)"
+
+msgid "Header"
+msgstr "En-tête"
+
+msgid "Headings font (French, English)"
+msgstr "Police des titres (français, anglais)"
+
+msgid "Headings weight (400 = normal, 900 = very bold)"
+msgstr "Graisse des titres (400 = normal, 900 = très gras)"
+
+msgid "High readability"
+msgstr "Lisibilité renforcée"
+
+msgid "Import"
+msgstr "Importer"
+
+msgid "Import a style"
+msgstr "Importer un style"
+
+msgid "Import failed: the file is not a valid style export (JSON)."
+msgstr "Échec de l'import : le fichier n'est pas un export de style valide (JSON)."
+
+msgid "Imported style"
+msgstr "Style importé"
+
+msgid "In preview"
+msgstr "En aperçu"
+
+msgid "Keep a dark enough colour so that text stays readable (contrast 4.5:1)."
+msgstr "Gardez une couleur assez foncée pour que le texte reste lisible (contraste 4,5:1)."
+
+msgid "Keep the header visible when scrolling (sticky)"
+msgstr "Garder l'en-tête visible au défilement (fixe)"
+
+msgid "Layout and shapes"
+msgstr "Mise en page et formes"
+
+msgid "Link (optional)"
+msgstr "Lien (facultatif)"
+
+msgid "Links"
+msgstr "Liens"
+
+msgid "Links are hard to read on a white background (contrast below 4.5:1). Choose a darker colour."
+msgstr "Les liens sont peu lisibles sur fond blanc (contraste inférieur à 4,5:1). Choisissez une couleur plus foncée."
+
+msgid "Magenta (decorations)"
+msgstr "Magenta (décors)"
+
+msgid "Maximum number of styles reached. Delete a style first."
+msgstr "Nombre maximal de styles atteint. Supprimez d'abord un style."
+
+msgid "Missing ready-made styles have been added again."
+msgstr "Les styles prêts à l'emploi manquants ont été rajoutés."
+
+msgid "Oasis Couleurs (CMYK)"
+msgstr "Oasis Couleurs (CMJN)"
+
+msgid "Only applied while this style is active. Reserved for administrators allowed to publish unfiltered HTML."
+msgstr "Appliqué seulement quand ce style est actif. Réservé aux administrateurs autorisés à publier du HTML non filtré."
+
+msgid "Only used while no logo image is set (Customize > Site Identity)."
+msgstr "Utilisé uniquement tant qu'aucune image de logo n'est définie (Personnaliser > Identité du site)."
+
+msgid "Pill (fully rounded)"
+msgstr "Pilule (entièrement arrondi)"
+
+msgid "Preview"
+msgstr "Aperçu"
+
+msgid "Preview ended."
+msgstr "Aperçu terminé."
+
+msgid "Preview of the style \"%s\" — only you can see it."
+msgstr "Aperçu du style « %s » — vous seul le voyez."
+
+msgid "Provisional logo: line under the name"
+msgstr "Logo provisoire : ligne sous le nom"
+
+msgid "Rounded corners"
+msgstr "Coins arrondis"
+
+msgid "Same as text"
+msgstr "Identique au texte"
+
+msgid "Save and activate"
+msgstr "Enregistrer et activer"
+
+msgid "Save and preview"
+msgstr "Enregistrer et prévisualiser"
+
+msgid "Show a top bar with the phone number and email"
+msgstr "Afficher une barre supérieure avec le téléphone et l'e-mail"
+
+msgid "Show an announcement bar at the top of every page"
+msgstr "Afficher une barre d'annonce en haut de chaque page"
+
+msgid "Show the CMYK stripe under the header and above the footer"
+msgstr "Afficher la bande CMJN sous l'en-tête et au-dessus du pied de page"
+
+msgid "Show the \"Get a Quote\" button"
+msgstr "Afficher le bouton « Obtenir un devis »"
+
+msgid "Show the contact details"
+msgstr "Afficher les coordonnées"
+
+msgid "Show the language switcher (requires Polylang)"
+msgstr "Afficher le sélecteur de langue (nécessite Polylang)"
+
+msgid "Show the slogan"
+msgstr "Afficher le slogan"
+
+msgid "Show the social network links"
+msgstr "Afficher les liens des réseaux sociaux"
+
+msgid "Site appearance"
+msgstr "Apparence du site"
+
+msgid "Site appearance: %s"
+msgstr "Apparence du site : %s"
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "Désolé, vous n'avez pas l'autorisation de faire cela."
+
+msgid "Square"
+msgstr "Carré"
+
+msgid "Style activated: visitors now see it."
+msgstr "Style activé : les visiteurs le voient maintenant."
+
+msgid "Style deleted."
+msgstr "Style supprimé."
+
+msgid "Style duplicated."
+msgstr "Style dupliqué."
+
+msgid "Style file (.json)"
+msgstr "Fichier de style (.json)"
+
+msgid "Style imported. It is not active yet: preview it, then activate it."
+msgstr "Style importé. Il n'est pas encore actif : prévisualisez-le, puis activez-le."
+
+msgid "Style name"
+msgstr "Nom du style"
+
+msgid "Style preview"
+msgstr "Aperçu du style"
+
+msgid "Style saved."
+msgstr "Style enregistré."
+
+msgid "System font (fastest)"
+msgstr "Police du système (la plus rapide)"
+
+msgid "Text font (French, English)"
+msgstr "Police du texte (français, anglais)"
+
+msgid "Text size (pixels)"
+msgstr "Taille du texte (pixels)"
+
+msgid "The active style cannot be deleted. Activate another style first."
+msgstr "Le style actif ne peut pas être supprimé. Activez d'abord un autre style."
+
+msgid "The text colour is chosen automatically."
+msgstr "La couleur du texte est choisie automatiquement."
+
+msgid "This style does not exist."
+msgstr "Ce style n'existe pas."
+
+msgid "Translated in Languages > Translations. Not shown while empty."
+msgstr "Se traduit dans Langues > Traductions. Non affiché tant qu'il est vide."
+
+msgid "Typography"
+msgstr "Typographie"
+
+msgid "Uses the contact details of Oasis Couleurs > Settings; values still in [brackets] are never shown."
+msgstr "Utilise les coordonnées de Oasis Couleurs > Réglages ; les valeurs encore entre [crochets] ne sont jamais affichées."
+
+msgid "Yellow (decorations)"
+msgstr "Jaune (décors)"
+
+msgid "You are editing the active style. To create, switch, preview or export styles: Oasis Couleurs > Site appearance."
+msgstr "Vous modifiez le style actif. Pour créer, changer, prévisualiser ou exporter des styles : Oasis Couleurs > Apparence du site."

@@ -267,3 +267,26 @@ function pcc_visitor_hash(): string {
 	$ip = isset( $_SERVER['REMOTE_ADDR'] ) ? sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ) ) : '';
 	return hash_hmac( 'sha256', $ip, wp_salt( 'nonce' ) );
 }
+
+/**
+ * Value of a theme setting from the style shown to the current visitor
+ * (Oasis Couleurs > Site appearance). Read by the oasis-couleurs child theme.
+ *
+ * @param string $key     Setting key (see PrintingCompanyCore\Theme_Styles::schema()).
+ * @param mixed  $default Fallback for unknown keys.
+ * @return mixed
+ */
+function pcc_style_value( string $key, $default = null ) {
+	return PrintingCompanyCore\Theme_Styles::value( $key, $default );
+}
+
+/**
+ * Free text of the current style, translated through Polylang when available.
+ * Returns '' when the text is empty.
+ *
+ * @param string $key Setting key.
+ */
+function pcc_style_text( string $key ): string {
+	$value = trim( (string) pcc_style_value( $key, '' ) );
+	return '' === $value ? '' : pcc_translate( $value );
+}

@@ -1,6 +1,7 @@
 <?php
 /**
- * Header: provisional logo, language switcher and "Get a Quote" button.
+ * Header: announcement bar, top bar (phone, email), provisional logo, language switcher
+ * and "Get a Quote" button. Each part follows the style chosen in Oasis Couleurs > Site appearance.
  *
  * @package OasisCouleurs
  */
@@ -30,7 +31,10 @@ function oasis_couleurs_site_title( $output ) {
 	if ( has_custom_logo() ) {
 		return $output;
 	}
-	$subtitle = (string) get_theme_mod( 'oc_logo_subtitle', 'Design & Print' );
+	$subtitle = (string) oasis_couleurs_setting( 'logo_subtitle', 'Design & Print' );
+	if ( function_exists( 'pcc_style_text' ) ) {
+		$subtitle = pcc_style_text( 'logo_subtitle' );
+	}
 	return '<div class="oc-provisional-logo">'
 		. '<a class="oc-provisional-logo__mark" href="' . esc_url( home_url( '/' ) ) . '" tabindex="-1" aria-hidden="true">' . oasis_couleurs_logo_mark() . '</a>'
 		. '<div class="oc-provisional-logo__text">' . $output
@@ -117,12 +121,53 @@ function oasis_couleurs_language_switcher(): string {
 add_action(
 	'generate_menu_bar_items',
 	static function () {
-		if ( get_theme_mod( 'oc_header_languages', true ) ) {
+		if ( oasis_couleurs_setting( 'header_languages', true ) ) {
 			echo oasis_couleurs_language_switcher(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in the function.
 		}
-		if ( get_theme_mod( 'oc_header_cta', true ) ) {
+		if ( oasis_couleurs_setting( 'header_cta', true ) ) {
 			$url = function_exists( 'pcc_quote_url' ) ? pcc_quote_url() : home_url( '/' );
-			echo '<a class="oc-header-cta" href="' . esc_url( $url ) . '">' . esc_html__( 'Get a Quote', 'oasis-couleurs' ) . '</a>';
+			echo '<a class="oc-header-cta" href="' . esc_url( $url ) . '">' . esc_html( oasis_couleurs_text( 'header_cta_label', __( 'Get a Quote', 'oasis-couleurs' ) ) ) . '</a>';
 		}
 	}
+);
+
+/**
+ * Announcement bar and top bar, above the header (both optional, off by default).
+ */
+add_action(
+	'generate_before_header',
+	static function () {
+		if ( oasis_couleurs_setting( 'announcement', false ) ) {
+			$text = function_exists( 'pcc_style_text' ) ? pcc_style_text( 'announcement_text' ) : '';
+			$link = (string) oasis_couleurs_setting( 'announcement_link', '' );
+			if ( '' !== $text ) {
+				echo '<div class="oc-announcement" role="region" aria-label="' . esc_attr__( 'Announcement', 'oasis-couleurs' ) . '"><p class="grid-container">';
+				if ( '' !== $link ) {
+					echo '<a href="' . esc_url( $link ) . '">' . esc_html( $text ) . '</a>';
+				} else {
+					echo esc_html( $text );
+				}
+				echo '</p></div>';
+			}
+		}
+
+		if ( oasis_couleurs_setting( 'topbar', false ) && function_exists( 'pcc_contact_details' ) ) {
+			$contact = array_intersect_key( pcc_contact_details(), array_flip( array( 'phone', 'email' ) ) );
+			if ( $contact ) {
+				echo '<div class="oc-topbar"><ul class="grid-container">';
+				foreach ( $contact as $key => $item ) {
+					printf(
+						'<li class="oc-topbar__%1$s"><span class="screen-reader-text">%2$s : </span><a href="%3$s"%4$s>%5$s</a></li>',
+						esc_attr( $key ),
+						esc_html( $item['label'] ),
+						esc_url( $item['url'] ),
+						'phone' === $key ? ' dir="ltr"' : '',
+						esc_html( $item['value'] )
+					);
+				}
+				echo '</ul></div>';
+			}
+		}
+	},
+	1
 );

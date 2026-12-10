@@ -2,7 +2,8 @@
 /**
  * Footer: brand + slogan, links menu, contact details, social networks, legal menu, dynamic copyright.
  * Contact details and social links come from the printing-company-core settings and are only
- * displayed once they have been filled in (placeholders are never shown).
+ * displayed once they have been filled in (placeholders are never shown). Slogan, contact,
+ * social links and copyright line follow the style chosen in Oasis Couleurs > Site appearance.
  *
  * @package OasisCouleurs
  */
@@ -15,9 +16,9 @@ defined( 'ABSPATH' ) || exit;
 add_action(
 	'generate_footer',
 	static function () {
-		$slogan  = get_bloginfo( 'description' );
-		$contact = function_exists( 'pcc_contact_details' ) ? pcc_contact_details() : array();
-		$social  = function_exists( 'pcc_social_links' ) ? pcc_social_links() : array();
+		$slogan  = oasis_couleurs_setting( 'footer_slogan', true ) ? get_bloginfo( 'description' ) : '';
+		$contact = function_exists( 'pcc_contact_details' ) && oasis_couleurs_setting( 'footer_contact', true ) ? pcc_contact_details() : array();
+		$social  = function_exists( 'pcc_social_links' ) && oasis_couleurs_setting( 'footer_social', true ) ? pcc_social_links() : array();
 		?>
 		<div class="oc-footer">
 			<div class="oc-footer__inner grid-container">
@@ -88,11 +89,24 @@ add_action(
 );
 
 /**
- * Dynamic copyright: "© {year} Oasis Couleurs. All rights reserved." (translated).
+ * Dynamic copyright: "© {year} Oasis Couleurs. All rights reserved." (translated), or the
+ * line set in the current style, where {year} and {site} are replaced.
  */
 add_filter(
 	'generate_copyright',
 	static function () {
+		$custom = oasis_couleurs_text( 'footer_copyright', '' );
+		if ( '' !== $custom ) {
+			return esc_html(
+				strtr(
+					$custom,
+					array(
+						'{year}' => wp_date( 'Y' ),
+						'{site}' => get_bloginfo( 'name' ),
+					)
+				)
+			);
+		}
 		return esc_html(
 			sprintf(
 				/* translators: 1: current year, 2: site name. */

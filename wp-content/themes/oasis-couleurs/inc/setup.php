@@ -58,12 +58,39 @@ add_action(
 );
 
 /**
+ * The block editor shows the fonts, sizes and shapes of the active style too.
+ */
+add_filter(
+	'block_editor_settings_all',
+	static function ( $settings ) {
+		if ( is_array( $settings ) ) {
+			$settings['styles']   = $settings['styles'] ?? array();
+			$settings['styles'][] = array( 'css' => oasis_couleurs_color_css() );
+		}
+		return $settings;
+	}
+);
+
+/**
  * Preload the main font for the current script (Latin or Arabic) to avoid a flash of fallback text.
  */
 add_action(
 	'wp_head',
 	static function () {
-		$font = is_rtl() ? 'noto-sans-arabic-arabic-wght-normal.woff2' : 'inter-latin-wght-normal.woff2';
+		$files = array(
+			'inter'            => 'inter-latin-wght-normal.woff2',
+			'montserrat'       => 'montserrat-latin-wght-normal.woff2',
+			'nunito'           => 'nunito-latin-wght-normal.woff2',
+			'playfair'         => 'playfair-display-latin-wght-normal.woff2',
+			'noto-sans-arabic' => 'noto-sans-arabic-arabic-wght-normal.woff2',
+			'cairo'            => 'cairo-arabic-wght-normal.woff2',
+			'noto-kufi-arabic' => 'noto-kufi-arabic-arabic-wght-normal.woff2',
+		);
+		$key   = (string) oasis_couleurs_setting( is_rtl() ? 'font_arabic' : 'font_body', is_rtl() ? 'noto-sans-arabic' : 'inter' );
+		if ( ! isset( $files[ $key ] ) ) {
+			return; // System font: nothing to download.
+		}
+		$font = $files[ $key ];
 		printf( '<link rel="preload" href="%s" as="font" type="font/woff2" crossorigin />' . "\n", esc_url( OASIS_COULEURS_URI . '/assets/fonts/' . $font ) );
 	},
 	2

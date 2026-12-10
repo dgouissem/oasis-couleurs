@@ -120,3 +120,5 @@ msgstr "رمادي فاتح"
 msgid "White"
 msgstr "أبيض"
 
+msgid "Announcement"
+msgstr "إعلان"
