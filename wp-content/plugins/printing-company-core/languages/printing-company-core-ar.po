@@ -1312,3 +1312,9 @@ msgstr "الأصفر (الزخارف)"
 
 msgid "You are editing the active style. To create, switch, preview or export styles: Oasis Couleurs > Site appearance."
 msgstr "أنت تعدّل النمط النشط. لإنشاء الأنماط أو تبديلها أو معاينتها أو تصديرها: Oasis Couleurs > مظهر الموقع."
+
+msgid "Prestige (navy and gold)"
+msgstr "بريستيج (كحلي وذهبي)"
+
+msgid "Nature (green and kraft)"
+msgstr "طبيعة (أخضر وكرافت)"

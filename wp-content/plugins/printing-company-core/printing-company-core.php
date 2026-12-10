@@ -3,7 +3,7 @@
  * Plugin Name:       Printing Company Core
  * Plugin URI:        https://oasiscouleurs.com
  * Description:       Fonctionnalités métier d'Oasis Couleurs : services, produits, réalisations, témoignages, demandes de devis et de contact, pièces jointes sécurisées, tableau de bord, contenus de démonstration et styles du site (apparence modifiable et commutable depuis l'administration).
- * Version:           0.4.0
+ * Version:           0.4.1
  * Requires at least: 6.8
  * Requires PHP:      8.1
  * Author:            Oasis Couleurs
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PCC_VERSION', '0.4.0' );
+define( 'PCC_VERSION', '0.4.1' );
 define( 'PCC_FILE', __FILE__ );
 define( 'PCC_PATH', plugin_dir_path( __FILE__ ) );
 define( 'PCC_URL', plugin_dir_url( __FILE__ ) );

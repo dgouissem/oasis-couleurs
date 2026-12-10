@@ -594,7 +594,7 @@ msgstr ""
 msgid "Rated %d out of 5"
 msgstr ""
 
-#: includes/class-frontend.php:467 includes/class-theme-styles.php:929
+#: includes/class-frontend.php:467 includes/class-theme-styles.php:1043
 msgid "(opens in a new tab)"
 msgstr ""
 
@@ -809,7 +809,7 @@ msgstr ""
 msgid "Never shown to the client."
 msgstr ""
 
-#: includes/class-quotes-admin.php:319 includes/class-theme-styles.php:1032
+#: includes/class-quotes-admin.php:319 includes/class-theme-styles.php:1146
 msgid "Save"
 msgstr ""
 
@@ -1201,195 +1201,203 @@ msgstr ""
 msgid "Only applied while this style is active. Reserved for administrators allowed to publish unfiltered HTML."
 msgstr ""
 
-#: includes/class-theme-styles.php:266
+#: includes/class-theme-styles.php:265
 msgid "Oasis Couleurs (CMYK)"
 msgstr ""
 
-#: includes/class-theme-styles.php:270
+#: includes/class-theme-styles.php:266
 msgid "Elegant (black and white)"
 msgstr ""
 
-#: includes/class-theme-styles.php:288
+#: includes/class-theme-styles.php:267
 msgid "Friendly (rounded, cyan)"
 msgstr ""
 
-#: includes/class-theme-styles.php:302
+#: includes/class-theme-styles.php:268
 msgid "High readability"
 msgstr ""
 
-#: includes/class-theme-styles.php:620
+#: includes/class-theme-styles.php:269
+msgid "Prestige (navy and gold)"
+msgstr ""
+
+#: includes/class-theme-styles.php:270
+msgid "Nature (green and kraft)"
+msgstr ""
+
+#: includes/class-theme-styles.php:734
 msgid "Links are hard to read on a white background (contrast below 4.5:1). Choose a darker colour."
 msgstr ""
 
-#: includes/class-theme-styles.php:624
+#: includes/class-theme-styles.php:738
 msgid "Button text is hard to read on this button colour (contrast below 4.5:1)."
 msgstr ""
 
-#: includes/class-theme-styles.php:663
+#: includes/class-theme-styles.php:777
 msgid "Style preview"
 msgstr ""
 
-#: includes/class-theme-styles.php:667
+#: includes/class-theme-styles.php:781
 msgid "Preview of the style \"%s\" — only you can see it."
 msgstr ""
 
-#: includes/class-theme-styles.php:670
+#: includes/class-theme-styles.php:784
 msgid "Activate this style"
 msgstr ""
 
-#: includes/class-theme-styles.php:671
+#: includes/class-theme-styles.php:785
 msgid "Exit preview"
 msgstr ""
 
-#: includes/class-theme-styles.php:708 includes/class-theme-styles.php:810 includes/class-theme-styles.php:810 includes/class-theme-styles.php:907
+#: includes/class-theme-styles.php:822 includes/class-theme-styles.php:924 includes/class-theme-styles.php:924 includes/class-theme-styles.php:1021
 msgid "Site appearance"
 msgstr ""
 
-#: includes/class-theme-styles.php:738
+#: includes/class-theme-styles.php:852
 msgid "Site appearance: %s"
 msgstr ""
 
-#: includes/class-theme-styles.php:739
+#: includes/class-theme-styles.php:853
 msgid "You are editing the active style. To create, switch, preview or export styles: Oasis Couleurs > Site appearance."
 msgstr ""
 
-#: includes/class-theme-styles.php:872
+#: includes/class-theme-styles.php:986
 msgid "Style activated: visitors now see it."
 msgstr ""
 
-#: includes/class-theme-styles.php:873
+#: includes/class-theme-styles.php:987
 msgid "Style saved."
 msgstr ""
 
-#: includes/class-theme-styles.php:874
+#: includes/class-theme-styles.php:988
 msgid "Style duplicated."
 msgstr ""
 
-#: includes/class-theme-styles.php:875
+#: includes/class-theme-styles.php:989
 msgid "Style deleted."
 msgstr ""
 
-#: includes/class-theme-styles.php:876
+#: includes/class-theme-styles.php:990
 msgid "Style imported. It is not active yet: preview it, then activate it."
 msgstr ""
 
-#: includes/class-theme-styles.php:877
+#: includes/class-theme-styles.php:991
 msgid "Missing ready-made styles have been added again."
 msgstr ""
 
-#: includes/class-theme-styles.php:878
+#: includes/class-theme-styles.php:992
 msgid "Preview ended."
 msgstr ""
 
-#: includes/class-theme-styles.php:879
+#: includes/class-theme-styles.php:993
 msgid "Import failed: the file is not a valid style export (JSON)."
 msgstr ""
 
-#: includes/class-theme-styles.php:880
+#: includes/class-theme-styles.php:994
 msgid "Maximum number of styles reached. Delete a style first."
 msgstr ""
 
-#: includes/class-theme-styles.php:881
+#: includes/class-theme-styles.php:995
 msgid "The active style cannot be deleted. Activate another style first."
 msgstr ""
 
-#: includes/class-theme-styles.php:908
+#: includes/class-theme-styles.php:1022
 msgid "A style groups colours, fonts, shapes and header, footer and announcement options. Visitors see the active style. Preview another style to check it on the real site (only you see it), then activate it in one click."
 msgstr ""
 
-#: includes/class-theme-styles.php:918
+#: includes/class-theme-styles.php:1032
 msgid "Active"
 msgstr ""
 
-#: includes/class-theme-styles.php:921
+#: includes/class-theme-styles.php:1035
 msgid "In preview"
 msgstr ""
 
-#: includes/class-theme-styles.php:928
+#: includes/class-theme-styles.php:1042
 msgid "Activate"
 msgstr ""
 
-#: includes/class-theme-styles.php:929
+#: includes/class-theme-styles.php:1043
 msgid "Preview"
 msgstr ""
 
-#: includes/class-theme-styles.php:931
+#: includes/class-theme-styles.php:1045
 msgid "Edit"
 msgstr ""
 
-#: includes/class-theme-styles.php:932
+#: includes/class-theme-styles.php:1046
 msgid "Duplicate"
 msgstr ""
 
-#: includes/class-theme-styles.php:933
+#: includes/class-theme-styles.php:1047
 msgid "Export"
 msgstr ""
 
-#: includes/class-theme-styles.php:935
+#: includes/class-theme-styles.php:1049
 msgid "Delete this style? This cannot be undone (export it first to keep a copy)."
 msgstr ""
 
-#: includes/class-theme-styles.php:935
+#: includes/class-theme-styles.php:1049
 msgid "Delete"
 msgstr ""
 
-#: includes/class-theme-styles.php:941
+#: includes/class-theme-styles.php:1055
 msgid "Edit the active style with live preview (Customizer)"
 msgstr ""
 
-#: includes/class-theme-styles.php:942
+#: includes/class-theme-styles.php:1056
 msgid "Add the ready-made styles again"
 msgstr ""
 
-#: includes/class-theme-styles.php:944
+#: includes/class-theme-styles.php:1058
 msgid "Import a style"
 msgstr ""
 
-#: includes/class-theme-styles.php:945
+#: includes/class-theme-styles.php:1059
 msgid "File exported from this page (here or on another site, e.g. the local copy). The imported style is added without being activated."
 msgstr ""
 
-#: includes/class-theme-styles.php:949
+#: includes/class-theme-styles.php:1063
 msgid "Style file (.json)"
 msgstr ""
 
-#: includes/class-theme-styles.php:951
+#: includes/class-theme-styles.php:1065
 msgid "Import"
 msgstr ""
 
-#: includes/class-theme-styles.php:973
+#: includes/class-theme-styles.php:1087
 msgid "Edit style: %s"
 msgstr ""
 
-#: includes/class-theme-styles.php:974
+#: includes/class-theme-styles.php:1088
 msgid "All styles"
 msgstr ""
 
-#: includes/class-theme-styles.php:981
+#: includes/class-theme-styles.php:1095
 msgid "Style name"
 msgstr ""
 
-#: includes/class-theme-styles.php:1035
+#: includes/class-theme-styles.php:1149
 msgid "Save and preview"
 msgstr ""
 
-#: includes/class-theme-styles.php:1037
+#: includes/class-theme-styles.php:1151
 msgid "Save and activate"
 msgstr ""
 
-#: includes/class-theme-styles.php:1052
+#: includes/class-theme-styles.php:1166
 msgid "Sorry, you are not allowed to do that."
 msgstr ""
 
-#: includes/class-theme-styles.php:1058
+#: includes/class-theme-styles.php:1172
 msgid "This style does not exist."
 msgstr ""
 
-#: includes/class-theme-styles.php:1125
+#: includes/class-theme-styles.php:1239
 msgid "%s (copy)"
 msgstr ""
 
-#: includes/class-theme-styles.php:1179
+#: includes/class-theme-styles.php:1293
 msgid "Imported style"
 msgstr ""
 

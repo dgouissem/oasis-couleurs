@@ -266,6 +266,8 @@ final class Theme_Styles {
 			'elegant'  => array( 'Elegant (black and white)', __( 'Elegant (black and white)', 'printing-company-core' ) ),
 			'friendly' => array( 'Friendly (rounded, cyan)', __( 'Friendly (rounded, cyan)', 'printing-company-core' ) ),
 			'readable' => array( 'High readability', __( 'High readability', 'printing-company-core' ) ),
+			'prestige' => array( 'Prestige (navy and gold)', __( 'Prestige (navy and gold)', 'printing-company-core' ) ),
+			'nature'   => array( 'Nature (green and kraft)', __( 'Nature (green and kraft)', 'printing-company-core' ) ),
 		);
 	}
 
@@ -334,6 +336,53 @@ final class Theme_Styles {
 						'heading_weight' => 800,
 						'radius'         => 8,
 						'button_shape'   => 'rounded',
+					)
+				),
+			),
+			// Brand guide: docs/chartes-graphiques.md, section "Prestige".
+			'prestige' => array(
+				'name'   => 'Prestige (navy and gold)',
+				'values' => array_merge(
+					$base,
+					array(
+						'cyan'               => '#3d5a80',
+						'magenta'            => '#7a1f3d',
+						'yellow'             => '#c9a227',
+						'black'              => '#14213d',
+						'button'             => '#14213d',
+						'link'               => '#7a1f3d',
+						'font_body'          => 'inter',
+						'font_headings'      => 'playfair',
+						'font_arabic'        => 'noto-kufi-arabic',
+						'heading_weight'     => 600,
+						'radius'             => 2,
+						'button_shape'       => 'square',
+						'cmyk_stripe'        => 0,
+						'announcement_color' => '#14213d',
+					)
+				),
+			),
+			// Brand guide: docs/chartes-graphiques.md, section "Nature".
+			'nature'   => array(
+				'name'   => 'Nature (green and kraft)',
+				'values' => array_merge(
+					$base,
+					array(
+						'cyan'               => '#52b788',
+						'magenta'            => '#bc4b2b',
+						'yellow'             => '#e9c46a',
+						'black'              => '#1b2a24',
+						'button'             => '#2d6a4f',
+						'link'               => '#1d5c46',
+						'font_body'          => 'nunito',
+						'font_headings'      => 'montserrat',
+						'font_arabic'        => 'cairo',
+						'font_size'          => 18,
+						'heading_weight'     => 700,
+						'radius'             => 20,
+						'button_shape'       => 'pill',
+						'cmyk_stripe'        => 0,
+						'announcement_color' => '#e9c46a',
 					)
 				),
 			),
@@ -449,10 +498,43 @@ final class Theme_Styles {
 		if ( ! isset( $styles[ $active ] ) ) {
 			$active = (string) array_key_first( $styles );
 		}
+		$seen = array();
+		foreach ( (array) ( $store['seen'] ?? array() ) as $seen_id ) {
+			$seen[] = sanitize_key( (string) $seen_id );
+		}
 		return array(
 			'active' => $active,
 			'styles' => $styles,
+			'seen'   => array_values( array_unique( array_merge( $seen, array_intersect( array_keys( self::builtin_styles() ), array_keys( $styles ) ) ) ) ),
 		);
+	}
+
+	/**
+	 * Add the ready-made styles released after the store was created (once: a ready-made
+	 * style the administrator deleted does not come back, see "seen").
+	 *
+	 * @param array $stored Store.
+	 * @return array Store, with "changed" set when something was added.
+	 */
+	public static function add_new_builtins( array $stored ): array {
+		// Stores created before the list existed already offered the first four styles.
+		$seen    = isset( $stored['seen'] ) && is_array( $stored['seen'] ) ? $stored['seen'] : array( 'oasis', 'elegant', 'friendly', 'readable' );
+		$changed = false;
+		foreach ( self::builtin_styles() as $id => $style ) {
+			if ( in_array( $id, $seen, true ) ) {
+				continue;
+			}
+			$seen[] = $id;
+			if ( ! isset( $stored['styles'][ $id ] ) && count( $stored['styles'] ) < self::MAX_STYLES ) {
+				$stored['styles'][ $id ] = $style;
+			}
+			$changed = true;
+		}
+		$stored['seen'] = $seen;
+		if ( $changed ) {
+			$stored['changed'] = true;
+		}
+		return $stored;
 	}
 
 	// Store.
@@ -480,14 +562,21 @@ final class Theme_Styles {
 			$stored                    = array(
 				'active' => 'oasis',
 				'styles' => $styles,
+				'seen'   => array_keys( $styles ),
 			);
 			if ( function_exists( 'update_option' ) ) {
 				update_option( self::OPTION, $stored );
 			}
 		}
+		$stored = self::add_new_builtins( $stored );
+		if ( ! empty( $stored['changed'] ) && function_exists( 'update_option' ) ) {
+			unset( $stored['changed'] );
+			update_option( self::OPTION, $stored );
+		}
 		self::$cache = array(
 			'active' => (string) ( $stored['active'] ?? '' ),
 			'styles' => (array) $stored['styles'],
+			'seen'   => (array) ( $stored['seen'] ?? array() ),
 		);
 		if ( ! isset( self::$cache['styles'][ self::$cache['active'] ] ) ) {
 			self::$cache['active'] = (string) array_key_first( self::$cache['styles'] );
