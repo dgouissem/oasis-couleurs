@@ -43,6 +43,7 @@ Puis ouvrir http://localhost:8080. Détails et alternative XAMPP :
 - [Sauvegardes, restauration et maintenance](docs/sauvegarde-et-maintenance.md)
 - [Guide d'administration des contenus](docs/guide-administration.md)
 - [Chartes graphiques des styles du site (CMJN, Prestige, Nature)](docs/chartes-graphiques.md)
+- [Schéma de la base de données : tables, colonnes, relations, données de l'extension](docs/database-schema.fr.md)
 
 ### Documentation in English
 
@@ -58,6 +59,7 @@ The French version is the reference; update both when one changes.
 - [Backups, restoring and maintenance](docs/en/backup-and-maintenance.md)
 - [Content administration guide](docs/en/administration-guide.md)
 - [Brand guidelines of the site styles (CMYK, Prestige, Nature)](docs/en/brand-guidelines.md)
+- [Database schema: tables, columns, relationships, plugin data](docs/en/database-schema.en.md)
 
 ## Avancement
 
