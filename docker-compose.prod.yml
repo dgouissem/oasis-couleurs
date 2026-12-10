@@ -1,0 +1,114 @@
+# Environnement Docker de PRODUCTION Oasis Couleurs (VPS ou Public Cloud OVHcloud).
+# À ne pas confondre avec docker-compose.yml (développement local : phpMyAdmin, Mailpit,
+# débogage, ports ouverts). Ici : aucun outil de développement, aucune base exposée.
+#
+#   cp .env.production.example .env.production   # puis compléter
+#   docker compose -f docker-compose.prod.yml --env-file .env.production up -d --build
+#
+# Guide : docs/fr/docker-deployment.md et docs/fr/ovhcloud-deployment.md
+# (English: docs/en/docker-deployment.md, docs/en/ovhcloud-deployment.md).
+
+name: ${COMPOSE_PROJECT_NAME:-oasis-couleurs-prod}
+
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "5"
+
+x-wp-env: &wp-env
+  WORDPRESS_DB_HOST: db
+  WORDPRESS_DB_NAME: ${DB_NAME:?DB_NAME manquant dans .env.production}
+  WORDPRESS_DB_USER: ${DB_USER:?DB_USER manquant dans .env.production}
+  WORDPRESS_DB_PASSWORD: ${DB_PASSWORD:?DB_PASSWORD manquant dans .env.production}
+  WORDPRESS_TABLE_PREFIX: ${DB_TABLE_PREFIX:-oc_}
+  PCC_PRIVATE_DIR: /var/www/pcc-private
+  SMTP_USERNAME: ${SMTP_USERNAME:-}
+  SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+  WORDPRESS_CONFIG_EXTRA: |
+    define( 'WP_ENVIRONMENT_TYPE', 'production' );
+    define( 'DISALLOW_FILE_EDIT', true );
+    define( 'FORCE_SSL_ADMIN', true );
+    define( 'WP_POST_REVISIONS', 15 );
+    define( 'AUTOSAVE_INTERVAL', 120 );
+    define( 'PCC_PRIVATE_DIR', getenv( 'PCC_PRIVATE_DIR' ) );
+    define( 'FLUENTMAIL_SMTP_USERNAME', (string) getenv( 'SMTP_USERNAME' ) );
+    define( 'FLUENTMAIL_SMTP_PASSWORD', (string) getenv( 'SMTP_PASSWORD' ) );
+
+services:
+  db:
+    image: mariadb:11.8
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: ${DB_NAME}
+      MARIADB_USER: ${DB_USER}
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?DB_ROOT_PASSWORD manquant dans .env.production}
+    volumes:
+      - db_data:/var/lib/mysql
+    networks: [backend]
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    logging: *logging
+
+  wordpress:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: oasis-couleurs-wordpress:${IMAGE_TAG:-latest}
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment: *wp-env
+    volumes:
+      - wp_html:/var/www/html
+      - pcc_private:/var/www/pcc-private
+    networks: [backend, frontend]
+    logging: *logging
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    depends_on:
+      - wordpress
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DOMAIN: ${DOMAIN:?DOMAIN manquant dans .env.production}
+      ACME_EMAIL: ${ACME_EMAIL:?ACME_EMAIL manquant dans .env.production}
+    volumes:
+      - ./config/production/docker/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    networks: [frontend]
+    logging: *logging
+
+  # Outil ponctuel : docker compose -f docker-compose.prod.yml --env-file .env.production run --rm wpcli wp …
+  wpcli:
+    image: wordpress:cli-php8.4
+    profiles: ["tools"]
+    user: "33:33"
+    depends_on:
+      - wordpress
+    environment: *wp-env
+    volumes:
+      - wp_html:/var/www/html
+      - pcc_private:/var/www/pcc-private
+    networks: [backend, frontend]
+
+networks:
+  frontend:
+  backend:
+    internal: true
+
+volumes:
+  db_data:
+  wp_html:
+  pcc_private:
+  caddy_data:
+  caddy_config:

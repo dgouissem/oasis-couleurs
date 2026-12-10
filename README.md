@@ -16,6 +16,7 @@ uniquement avec des outils gratuits et libres, hébergé sur OVHcloud.
 | `docs/` | Documentation technique et guides (versions anglaises dans `docs/en/`) |
 | `assets/brand/` | Logo et palette de couleurs |
 | `config/`, `scripts/`, `docker-compose.yml` | Environnement local ; `config/production/` et `scripts/prepare-ovh.sh` pour la mise en ligne |
+| `Dockerfile`, `docker-compose.prod.yml`, `config/production/docker/` | Production Docker sur VPS / Public Cloud OVHcloud (variante facultative) |
 | `tests/`, `tools/` | Tests sans WordPress, outils de traduction |
 
 Le cœur WordPress, le thème parent et les extensions tierces ne sont pas
@@ -29,16 +30,22 @@ docker compose up -d
 ./scripts/bootstrap.sh
 ```
 
-Puis ouvrir http://localhost:8080. Détails et alternative XAMPP :
-[docs/local-setup.md](docs/local-setup.md).
+Puis ouvrir http://localhost:8080. Détails, Linux natif et XAMPP :
+[docs/fr/local-development-setup.md](docs/fr/local-development-setup.md).
 
 ## Documentation
 
+Installation et déploiement (`docs/fr/`, versions anglaises de même nom dans `docs/en/`) :
+
+- [Installation de l'environnement de développement local (Docker, Linux natif, XAMPP)](docs/fr/local-development-setup.md)
+- [Déploiement Docker : environnement local et image de production](docs/fr/docker-deployment.md)
+- [Mise en ligne sur OVHcloud : choix de l'hébergement, hébergement web avec FileZilla, VPS, Docker, exploitation](docs/fr/ovhcloud-deployment.md)
+
+Autres documents (`docs/`) :
+
 - [Note technique : choix des outils et licences](docs/technical-brief.md)
-- [Installation locale (Docker ou XAMPP)](docs/local-setup.md)
 - [Extension métier et thème enfant : fonctionnement, administration, tests](docs/plugin-and-theme.md)
 - [Contenus FR / EN / AR et SEO : import, traductions, éléments à compléter](docs/content-and-seo.md)
-- [Mise en ligne sur OVHcloud avec FileZilla (fichiers, base de données, HTTPS, e-mails)](docs/deploiement-ovhcloud.md)
 - [Liste de contrôle avant la mise en ligne](docs/checklist-mise-en-ligne.md)
 - [Sauvegardes, restauration et maintenance](docs/sauvegarde-et-maintenance.md)
 - [Guide d'administration des contenus](docs/guide-administration.md)
@@ -47,14 +54,15 @@ Puis ouvrir http://localhost:8080. Détails et alternative XAMPP :
 
 ### Documentation in English
 
-Each French document in `docs/` has an English version in `docs/en/` (same name when the French name is already English, otherwise an English name: see the list below).
+Each French document has an English version in `docs/en/`. The three installation and deployment guides live in `docs/fr/` and `docs/en/` with identical file names (`local-development-setup.md`, `docker-deployment.md`, `ovhcloud-deployment.md`); the other French documents are in `docs/` (English names listed below).
 The French version is the reference; update both when one changes.
 
 - [Technical brief: choice of tools and licences](docs/en/technical-brief.md)
-- [Local setup (Docker or XAMPP)](docs/en/local-setup.md)
+- [Local development environment setup (Docker, native Linux, XAMPP)](docs/en/local-development-setup.md)
+- [Docker deployment: local environment and production image](docs/en/docker-deployment.md)
 - [Business plugin and child theme: features, administration, tests](docs/en/plugin-and-theme.md)
 - [FR / EN / AR content and SEO: import, translations, items to complete](docs/en/content-and-seo.md)
-- [Going live on OVHcloud with FileZilla (files, database, HTTPS, emails)](docs/en/ovhcloud-deployment.md)
+- [Going live on OVHcloud: hosting choice, Web Hosting with FileZilla, VPS, Docker, operations](docs/en/ovhcloud-deployment.md)
 - [Go-live checklist](docs/en/go-live-checklist.md)
 - [Backups, restoring and maintenance](docs/en/backup-and-maintenance.md)
 - [Content administration guide](docs/en/administration-guide.md)
@@ -69,6 +77,7 @@ The French version is the reference; update both when one changes.
 4. ✅ Déploiement OVHcloud et documentation de maintenance
 5. ✅ Apparence du site modifiable depuis l'administration (styles commutables, chartes Prestige et Nature)
 6. ✅ Documentation en anglais (`docs/en/`)
+7. ✅ Guides d'installation et de déploiement bilingues (`docs/fr/`, `docs/en/`) et configuration Docker de production
 
 ## Règles du projet
 

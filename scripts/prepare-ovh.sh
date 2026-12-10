@@ -12,12 +12,12 @@
 #
 # La base locale n'est jamais modifiée : le remplacement des adresses se fait
 # dans une copie temporaire (base « oc_export »), supprimée à la fin.
-# Guide complet : docs/deploiement-ovhcloud.md
+# Guide complet : docs/fr/ovhcloud-deployment.md (English: docs/en/ovhcloud-deployment.md)
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
 if [ ! -f .env ]; then
-	echo "Fichier .env manquant (voir docs/local-setup.md)." >&2
+	echo "Fichier .env manquant (voir docs/fr/local-development-setup.md)." >&2
 	exit 1
 fi
 set -a; . ./.env; set +a
@@ -113,6 +113,6 @@ echo
 echo "✔ Paquet prêt : $OUT"
 if [ "$LEFT" -gt 0 ]; then
 	echo "⚠ « $LOCAL_HOST » apparaît encore $LEFT fois dans la base exportée."
-	echo "  Vérifier après l'import avec Better Search Replace (docs/deploiement-ovhcloud.md, § 8.4)."
+	echo "  Vérifier après l'import avec Better Search Replace (docs/fr/ovhcloud-deployment.md, § 5.8.4)."
 fi
-echo "Étapes suivantes : compléter $OUT/wp-config.php, puis suivre docs/deploiement-ovhcloud.md (§ 6 à 9)."
+echo "Étapes suivantes : compléter $OUT/wp-config.php, puis suivre docs/fr/ovhcloud-deployment.md (§ 5.6 à 5.9)."

@@ -42,7 +42,7 @@ Without this information, the related lines stay hidden on the site, but some of
 - [ ] No invented price, lead time, figure or review.
 - [ ] English and Arabic texts proofread by a fluent speaker (recommended).
 - [ ] Images: rights checked, reasonable size, **alternative text** filled in (ADM § 11).
-- [ ] Test requests and test accounts deleted (GL § 2).
+- [ ] Test requests and test accounts deleted (GL § 5.2).
 - [ ] Unused plugins and themes deleted locally before the export (Hello Dolly, Akismet if
       unused, old default themes; keep GeneratePress, Oasis Couleurs and a recent Twenty…
       theme as a fallback).
@@ -50,27 +50,27 @@ Without this information, the related lines stay hidden on the site, but some of
 
 ## C. OVHcloud
 
-- [ ] Domain `oasiscouleurs.com` **and** `www` attached to the hosting, `www` folder (GL § 4.1).
-- [ ] DNS pointing to the hosting; MX, SPF, DKIM, DMARC in place (GL § 4.2).
-- [ ] Let's Encrypt SSL certificate active for both names (GL § 4.3).
-- [ ] Database created, credentials stored in a password manager (GL § 4.4).
-- [ ] SFTP enabled; FileZilla connected over **SFTP** (GL § 4.5 and § 5).
-- [ ] Sending email address created (GL § 4.7).
+- [ ] Domain `oasiscouleurs.com` **and** `www` attached to the hosting, `www` folder (GL § 5.4.1).
+- [ ] DNS pointing to the hosting; MX, SPF, DKIM, DMARC in place (GL § 5.4.2).
+- [ ] Let's Encrypt SSL certificate active for both names (GL § 5.4.3).
+- [ ] Database created, credentials stored in a password manager (GL § 5.4.4).
+- [ ] SFTP enabled; FileZilla connected over **SFTP** (GL § 5.4.5 and § 5.5).
+- [ ] Sending email address created (GL § 5.4.7).
 
 ## D. Transfer and database
 
-- [ ] Package prepared (`./scripts/prepare-ovh.sh`) and local backup kept (GL § 3).
-- [ ] `.ovhconfig` at the root, content of `www/` uploaded, no failed transfer (GL § 6).
+- [ ] Package prepared (`./scripts/prepare-ovh.sh`) and local backup kept (GL § 5.3).
+- [ ] `.ovhconfig` at the root, content of `www/` uploaded, no failed transfer (GL § 5.6).
 - [ ] `wp-config.php` completed: database, **new** secret keys, `oc_` prefix, SMTP,
-      `PCC_PRIVATE_DIR` (GL § 7). Local copy deleted or stored somewhere safe.
-- [ ] Database imported; no `localhost` address left (GL § 8).
+      `PCC_PRIVATE_DIR` (GL § 5.7). Local copy deleted or stored somewhere safe.
+- [ ] Database imported; no `localhost` address left (GL § 5.8).
 
 ## E. Going live
 
-- [ ] HTTPS and non-`www` redirect enabled in `.htaccess` and tested (GL § 9.1).
-- [ ] Permalinks saved; FR, EN and AR pages without 404 errors (GL § 9.2).
-- [ ] FluentSMTP configured, test email received outside the spam folder (GL § 9.4).
-- [ ] Tests of the GL § 9.5 table passed (forms in the 3 languages, attachments, private
+- [ ] HTTPS and non-`www` redirect enabled in `.htaccess` and tested (GL § 5.9.1).
+- [ ] Permalinks saved; FR, EN and AR pages without 404 errors (GL § 5.9.2).
+- [ ] FluentSMTP configured, test email received outside the spam folder (GL § 5.9.4).
+- [ ] Tests of the GL § 5.9.5 table passed (forms in the 3 languages, attachments, private
       folder not reachable, RTL, language switcher, sitemap, accounts).
 - [ ] Requests created during the tests deleted.
 - [ ] Accounts: strong passwords, minimal roles, named administrator account (not
@@ -86,10 +86,10 @@ Without this information, the related lines stay hidden on the site, but some of
 ## G. Opening to the public (last)
 
 - [ ] *Settings > Reading*: "Discourage search engines from indexing this site"
-      **unticked** (GL § 9.3).
-- [ ] Final check on desktop + mobile, FR / EN / AR (GL § 10.1).
+      **unticked** (GL § 5.9.3).
+- [ ] Final check on desktop + mobile, FR / EN / AR (GL § 5.10.1).
 - [ ] Google Search Console and Bing Webmaster Tools: site declared, `sitemap.xml` submitted
       (optional, recommended).
-- [ ] Rollback procedure reread (GL § 10.2).
+- [ ] Rollback procedure reread (GL § 5.10.2).
 
 Go-live date: ____________ Checked by: ____________

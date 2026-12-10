@@ -106,11 +106,11 @@ fetched from Google Drive / Dropbox if it is no longer on the server.
 
 ### 4.5 Starting from scratch (hosting lost, hacking)
 
-1. New empty hosting / database, § 4 of the [go-live guide](ovhcloud-deployment.md).
+1. New empty hosting / database, § 5.4 of the [go-live guide](ovhcloud-deployment.md).
 2. Install WordPress in French, then UpdraftPlus, connect it to the same Google Drive /
    Dropbox, **Rescan remote storage**, and restore everything.
 3. Or: reinstall from Git + latest database export + latest copy of the media
-   (§ 6 to 9 of the go-live guide).
+   (§ 5.6 to 5.9 of the go-live guide).
 4. After a hack: change **all** passwords (WordPress, database, FTP, email, customer area)
    and use new secret keys in `wp-config.php`.
 
@@ -143,7 +143,7 @@ environment afterwards (`docker compose down -v`).
 | Every week (10 min) | *Dashboard > Updates*: WordPress, plugins, themes, translations | backup (§ 3), then update **one thing at a time**; check the FR / AR home page and the quote form after each important plugin |
 | Security updates | WordPress applies minor updates on its own (7.x.**y**) | leave enabled |
 | Every month | *Tools > Site Health*: handle the recommendations; check the PHP version | |
-| Every year | PHP version (`.ovhconfig`, § 4.6 of the go-live guide) | move to the next version offered by OVHcloud, **locally first** (change the image in `docker-compose.yml`), then online |
+| Every year | PHP version (`.ovhconfig`, § 5.4.6 of the go-live guide) | move to the next version offered by OVHcloud, **locally first** (change the image in `docker-compose.yml`), then online |
 
 Recommended order when everything needs updating: plugins → parent theme → WordPress →
 translations. GeneratePress (parent theme) can be updated safely: the customisations are in
@@ -199,7 +199,7 @@ overwritten by the update. Any customisation goes into the child theme or into
 The site can later host, without any mandatory paid dependency: a shop and online payment
 (WooCommerce, free), a customer area, order tracking, product customisation and automated
 quotes (building on the content types and the quote module of `printing-company-core`).
-Each of these developments is built and tested locally, then deployed as in § 10.3 of the
+Each of these developments is built and tested locally, then deployed as in § 5.10.3 of the
 go-live guide.
 
 ## Sources

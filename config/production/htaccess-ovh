@@ -1,9 +1,9 @@
 # .htaccess de PRODUCTION – oasiscouleurs.com (OVHcloud, Apache)
 # À envoyer dans www/ sous le nom « .htaccess » (avec le point).
-# Voir docs/deploiement-ovhcloud.md, § 6.
+# Voir docs/fr/ovhcloud-deployment.md, § 5.6 (English: docs/en/ovhcloud-deployment.md).
 
 # --- 1. Tout en HTTPS, sans « www » -------------------------------------
-# À activer SEULEMENT après l'activation du certificat SSL (§ 4.3),
+# À activer SEULEMENT après l'activation du certificat SSL (§ 5.4.3),
 # sinon le site devient inaccessible. Retirer les « # » des 6 lignes suivantes.
 # <IfModule mod_rewrite.c>
 # RewriteEngine On

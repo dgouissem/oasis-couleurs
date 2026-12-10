@@ -2,7 +2,7 @@
 /**
  * wp-config.php de PRODUCTION pour OVHcloud – MODÈLE À COMPLÉTER.
  *
- * 1. Remplacer chaque valeur entre « [ ] » (voir docs/deploiement-ovhcloud.md, § 5).
+ * 1. Remplacer chaque valeur entre « [ ] » (voir docs/fr/ovhcloud-deployment.md, § 5.7 ; variante VPS : § 6.11).
  * 2. Enregistrer sous le nom wp-config.php et l'envoyer dans le dossier www/ avec FileZilla.
  * 3. Ne JAMAIS committer la version complétée dans Git (elle contient des mots de passe).
  */
@@ -44,7 +44,7 @@ define( 'WP_POST_REVISIONS', 15 );     // limite la taille de la base
 define( 'AUTOSAVE_INTERVAL', 120 );
 
 // Pièces jointes des demandes de devis HORS du dossier www (recommandé).
-// Chemin absolu : voir docs/deploiement-ovhcloud.md, § 7.3. Décommenter une fois le dossier créé.
+// Chemin absolu : voir docs/fr/ovhcloud-deployment.md, § 5.7.3. Décommenter une fois le dossier créé.
 // define( 'PCC_PRIVATE_DIR', '/home/[identifiant-ftp]/pcc-private' );
 
 // ** E-mails : identifiants SMTP pour FluentSMTP (option « Access Keys in Config File ») ** //

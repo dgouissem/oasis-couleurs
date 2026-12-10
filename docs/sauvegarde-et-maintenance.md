@@ -3,7 +3,7 @@
 *English version: [en/backup-and-maintenance.md](en/backup-and-maintenance.md)*
 
 Ce guide s'adresse à la personne qui entretient le site https://oasiscouleurs.com après sa
-mise en ligne ([guide de mise en ligne](deploiement-ovhcloud.md)). Tout se fait avec des
+mise en ligne ([guide de mise en ligne](fr/ovhcloud-deployment.md)). Tout se fait avec des
 outils gratuits : UpdraftPlus (gratuit), les sauvegardes incluses dans l'hébergement
 OVHcloud, phpMyAdmin et FileZilla.
 
@@ -105,11 +105,11 @@ elle n'est plus sur le serveur.
 
 ### 4.5 Repartir de zéro (hébergement perdu, piratage)
 
-1. Nouvel hébergement / base vides, § 4 du [guide de mise en ligne](deploiement-ovhcloud.md).
+1. Nouvel hébergement / base vides, § 5.4 du [guide de mise en ligne](fr/ovhcloud-deployment.md).
 2. Installer WordPress en français, puis UpdraftPlus, le connecter au même Google Drive /
    Dropbox, **Récupérer les sauvegardes distantes**, et restaurer tout.
 3. Ou : réinstaller à partir de Git + dernier export de base + dernière copie des médias
-   (§ 6 à 9 du guide de mise en ligne).
+   (§ 5.6 à 5.9 du guide de mise en ligne).
 4. Après un piratage : changer **tous** les mots de passe (WordPress, base, FTP, e-mail,
    espace client) et de nouvelles clés secrètes dans `wp-config.php`.
 
@@ -143,7 +143,7 @@ l'environnement local de test après (`docker compose down -v`).
 | Chaque semaine (10 min) | *Tableau de bord > Mises à jour* : WordPress, extensions, thèmes, traductions | sauvegarde (§ 3), puis mettre à jour **une chose à la fois** ; vérifier l'accueil FR / AR et le formulaire de devis après chaque extension importante |
 | Mises à jour de sécurité | WordPress applique seul les mises à jour mineures (7.x.**y**) | laisser activé |
 | Chaque mois | *Outils > Santé du site* : traiter les recommandations ; vérifier la version de PHP | |
-| Chaque année | version de PHP (`.ovhconfig`, § 4.6 du guide de mise en ligne) | passer à la version supérieure proposée par OVHcloud **d'abord en local** (changer l'image dans `docker-compose.yml`), puis en ligne |
+| Chaque année | version de PHP (`.ovhconfig`, § 5.4.6 du guide de mise en ligne) | passer à la version supérieure proposée par OVHcloud **d'abord en local** (changer l'image dans `docker-compose.yml`), puis en ligne |
 
 Ordre conseillé quand tout est à mettre à jour : extensions → thème parent → WordPress →
 traductions. GeneratePress (thème parent) se met à jour sans risque : les personnalisations
@@ -204,7 +204,7 @@ Le site peut accueillir plus tard, sans dépendance payante obligatoire : une bo
 paiement en ligne (WooCommerce, gratuit), un espace client, le suivi des commandes, la
 personnalisation de produits et des devis automatisés (en s'appuyant sur les types de
 contenus et le module de devis de `printing-company-core`). Chacune de ces évolutions se
-développe et se teste en local, puis se déploie comme au § 10.3 du guide de mise en ligne.
+développe et se teste en local, puis se déploie comme au § 5.10.3 du guide de mise en ligne.
 
 ## Sources
 
