@@ -140,7 +140,7 @@ reste dans l'extension métier.
 - La mise en ligne initiale n'utilise pas UpdraftPlus : `scripts/prepare-ovh.sh`
   remplace les adresses avec WP-CLI (`wp search-replace`, compatible données
   sérialisées) ; Better Search Replace (gratuit, open source) sert de solution
-  sans ligne de commande. Voir [mise en ligne](deploiement-ovhcloud.md).
+  sans ligne de commande. Voir [mise en ligne](fr/ovhcloud-deployment.md).
 
 ## 8. E-mails
 
@@ -152,7 +152,7 @@ jusqu'à WordPress 7.2, version 2.5.0 en décembre 2026). Les identifiants SMTP
 sont lus dans `wp-config.php` (constantes `FLUENTMAIL_SMTP_USERNAME` /
 `FLUENTMAIL_SMTP_PASSWORD`), jamais stockés en base. WP Mail SMTP (version
 gratuite d'un produit payant) reste un plan B. Voir
-[mise en ligne, § 9.4](deploiement-ovhcloud.md#94-notifications-e-mail-fluentsmtp).
+[mise en ligne, § 5.9.4](fr/ovhcloud-deployment.md#594-notifications-e-mail-fluentsmtp).
 
 ## 9. Polices et identité visuelle
 

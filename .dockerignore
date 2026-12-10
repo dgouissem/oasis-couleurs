@@ -1,0 +1,19 @@
+# Contexte de construction de l'image de production (Dockerfile) :
+# seuls le thème enfant, l'extension et config/production/docker/ sont utiles.
+.git
+.github
+.env
+.env.*
+!.env.production.example
+deploy/
+backups/
+docs/
+tests/
+tools/
+assets/
+node_modules/
+vendor/
+*.sql
+*.sql.gz
+*.log
+**/.DS_Store

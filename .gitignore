@@ -1,5 +1,6 @@
 # --- Secrets et configuration locale ---
 .env
+.env.production
 wp-config.php
 wp-config-local.php
 *.sql

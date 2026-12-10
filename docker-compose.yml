@@ -1,7 +1,8 @@
 # Environnement de développement local Oasis Couleurs.
 # Équivalent Docker de XAMPP : WordPress (PHP 8.4 + Apache), MariaDB 11.8 LTS,
 # phpMyAdmin et Mailpit (capture des e-mails envoyés par le site).
-# Usage : voir docs/local-setup.md
+# Usage : voir docs/fr/docker-deployment.md (English: docs/en/docker-deployment.md).
+# Production sur VPS : docker-compose.prod.yml (ne jamais lancer ce fichier-ci sur un serveur public).
 
 x-wp-env: &wp-env
   WORDPRESS_DB_HOST: db

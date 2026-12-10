@@ -79,7 +79,7 @@ Shortcodes ("Shortcode" block): `[pcc_quote_form]`, `[pcc_contact_form]`,
   a download (never displayed).
 - Recommended in production: store these files **outside the `www` folder** by adding to
   `wp-config.php`: `define( 'PCC_PRIVATE_DIR', '/homez.xxx/youraccount/pcc-private' );`
-  (exact path: [going live, § 7.3](ovhcloud-deployment.md#73-quote-attachments-outside-www-recommended)).
+  (exact path: [going live, § 5.7.3](ovhcloud-deployment.md#573-quote-attachments-outside-www-recommended)).
 - Only administrators and editors see the requests (dedicated capabilities).
 
 ### GDPR

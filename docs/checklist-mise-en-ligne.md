@@ -3,7 +3,7 @@
 *English version: [en/go-live-checklist.md](en/go-live-checklist.md)*
 
 À imprimer ou copier, et cocher dans l'ordre. Les références renvoient au
-[guide de mise en ligne](deploiement-ovhcloud.md) (MEL), au [guide d'administration](guide-administration.md)
+[guide de mise en ligne](fr/ovhcloud-deployment.md) (MEL), au [guide d'administration](guide-administration.md)
 (ADM), au guide [sauvegarde et maintenance](sauvegarde-et-maintenance.md) (SAV) et au document
 [contenus et SEO](content-and-seo.md) (SEO).
 
@@ -42,7 +42,7 @@ sont **obligatoires légalement** avant d'ouvrir le site au public.
 - [ ] Aucun prix, délai, chiffre ou avis inventé.
 - [ ] Textes anglais et arabes relus par une personne qui maîtrise la langue (recommandé).
 - [ ] Images : droits vérifiés, taille raisonnable, **texte alternatif** renseigné (ADM § 11).
-- [ ] Demandes de test et comptes de test supprimés (MEL § 2).
+- [ ] Demandes de test et comptes de test supprimés (MEL § 5.2).
 - [ ] Extensions et thèmes inutiles supprimés en local avant l'export (Hello Dolly, Akismet s'il
       n'est pas utilisé, anciens thèmes par défaut ; garder GeneratePress, Oasis Couleurs et un
       thème Twenty… récent en secours).
@@ -50,27 +50,27 @@ sont **obligatoires légalement** avant d'ouvrir le site au public.
 
 ## C. OVHcloud
 
-- [ ] Domaine `oasiscouleurs.com` **et** `www` associés à l'hébergement, dossier `www` (MEL § 4.1).
-- [ ] DNS pointés vers l'hébergement ; MX, SPF, DKIM, DMARC en place (MEL § 4.2).
-- [ ] Certificat SSL Let's Encrypt actif pour les deux noms (MEL § 4.3).
-- [ ] Base de données créée, identifiants rangés dans un gestionnaire de mots de passe (MEL § 4.4).
-- [ ] SFTP activé ; FileZilla connecté en **SFTP** (MEL § 4.5 et § 5).
-- [ ] Adresse e-mail d'envoi créée (MEL § 4.7).
+- [ ] Domaine `oasiscouleurs.com` **et** `www` associés à l'hébergement, dossier `www` (MEL § 5.4.1).
+- [ ] DNS pointés vers l'hébergement ; MX, SPF, DKIM, DMARC en place (MEL § 5.4.2).
+- [ ] Certificat SSL Let's Encrypt actif pour les deux noms (MEL § 5.4.3).
+- [ ] Base de données créée, identifiants rangés dans un gestionnaire de mots de passe (MEL § 5.4.4).
+- [ ] SFTP activé ; FileZilla connecté en **SFTP** (MEL § 5.4.5 et § 5.5).
+- [ ] Adresse e-mail d'envoi créée (MEL § 5.4.7).
 
 ## D. Transfert et base
 
-- [ ] Paquet préparé (`./scripts/prepare-ovh.sh`) et sauvegarde locale conservée (MEL § 3).
-- [ ] `.ovhconfig` à la racine, contenu de `www/` envoyé, aucun transfert échoué (MEL § 6).
+- [ ] Paquet préparé (`./scripts/prepare-ovh.sh`) et sauvegarde locale conservée (MEL § 5.3).
+- [ ] `.ovhconfig` à la racine, contenu de `www/` envoyé, aucun transfert échoué (MEL § 5.6).
 - [ ] `wp-config.php` complété : base, **nouvelles** clés secrètes, préfixe `oc_`, SMTP,
-      `PCC_PRIVATE_DIR` (MEL § 7). Copie locale supprimée ou rangée en lieu sûr.
-- [ ] Base importée ; aucune adresse `localhost` restante (MEL § 8).
+      `PCC_PRIVATE_DIR` (MEL § 5.7). Copie locale supprimée ou rangée en lieu sûr.
+- [ ] Base importée ; aucune adresse `localhost` restante (MEL § 5.8).
 
 ## E. Mise en service
 
-- [ ] Redirection HTTPS et sans `www` activée dans `.htaccess` et testée (MEL § 9.1).
-- [ ] Permaliens enregistrés ; pages FR, EN et AR sans erreur 404 (MEL § 9.2).
-- [ ] FluentSMTP configuré, e-mail de test reçu hors spam (MEL § 9.4).
-- [ ] Tests du tableau MEL § 9.5 réussis (formulaires dans les 3 langues, pièces jointes,
+- [ ] Redirection HTTPS et sans `www` activée dans `.htaccess` et testée (MEL § 5.9.1).
+- [ ] Permaliens enregistrés ; pages FR, EN et AR sans erreur 404 (MEL § 5.9.2).
+- [ ] FluentSMTP configuré, e-mail de test reçu hors spam (MEL § 5.9.4).
+- [ ] Tests du tableau MEL § 5.9.5 réussis (formulaires dans les 3 langues, pièces jointes,
       dossier privé inaccessible, RTL, sélecteur de langue, sitemap, comptes).
 - [ ] Demandes créées pendant les tests supprimées.
 - [ ] Comptes : mots de passe forts, rôles minimaux, compte administrateur nominatif (pas
@@ -86,10 +86,10 @@ sont **obligatoires légalement** avant d'ouvrir le site au public.
 ## G. Ouverture au public (en dernier)
 
 - [ ] *Réglages > Lecture* : « Demander aux moteurs de recherche de ne pas indexer ce site »
-      **décoché** (MEL § 9.3).
-- [ ] Contrôle final ordinateur + mobile, FR / EN / AR (MEL § 10.1).
+      **décoché** (MEL § 5.9.3).
+- [ ] Contrôle final ordinateur + mobile, FR / EN / AR (MEL § 5.10.1).
 - [ ] Google Search Console et Bing Webmaster Tools : site déclaré, `sitemap.xml` envoyé
       (facultatif, conseillé).
-- [ ] Procédure de retour arrière relue (MEL § 10.2).
+- [ ] Procédure de retour arrière relue (MEL § 5.10.2).
 
 Date de mise en ligne : ____________ Vérifiée par : ____________

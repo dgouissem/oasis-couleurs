@@ -143,7 +143,7 @@ paid version, tested up to WordPress 7.2, version 2.5.0 in December 2026). The S
 credentials are read from `wp-config.php` (constants `FLUENTMAIL_SMTP_USERNAME` /
 `FLUENTMAIL_SMTP_PASSWORD`), never stored in the database. WP Mail SMTP (free version of a
 paid product) remains a plan B. See
-[going live, § 9.4](ovhcloud-deployment.md#94-email-notifications-fluentsmtp).
+[going live, § 5.9.4](ovhcloud-deployment.md#594-email-notifications-fluentsmtp).
 
 ## 9. Fonts and visual identity
 
