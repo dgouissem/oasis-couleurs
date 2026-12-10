@@ -16,6 +16,6 @@
 | Neutre foncé | textes secondaires | `#3D3D3D` |
 
 Ce sont les valeurs par défaut du style « Oasis Couleurs (CMJN) », modifiables dans
-*Oasis Couleurs > Apparence du site* (voir [chartes graphiques](../../docs/chartes-graphiques.md)). Attention au contraste : le jaune et le
+*Oasis Couleurs > Apparence du site* (voir [chartes graphiques](../../docs/fr/brand-guidelines.md)). Attention au contraste : le jaune et le
 cyan ne conviennent pas pour du texte sur fond blanc ; on les réserve aux
 accents, fonds et éléments décoratifs.

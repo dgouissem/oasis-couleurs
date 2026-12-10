@@ -17,7 +17,7 @@ prefix, same FR / EN / AR content):
 Related guides: [Docker deployment](docker-deployment.md) ·
 [OVHcloud deployment](ovhcloud-deployment.md) ·
 [plugin and theme](plugin-and-theme.md) · [content and SEO](content-and-seo.md) ·
-[database schema](database-schema.en.md).
+[database schema](database-schema.md).
 
 ## Contents
 
@@ -288,7 +288,7 @@ wp option update blog_public 0   # no indexing locally
 `wp pcc languages` and `wp pcc seed` are the project's initialisation commands (provided by the
 `printing-company-core` plugin). There is **no other migration**: the plugin creates no
 table, its data lives in the WordPress tables (see the
-[database schema](database-schema.en.md)).
+[database schema](database-schema.md)).
 
 ### 5.9 File permissions
 

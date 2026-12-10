@@ -16,8 +16,8 @@ préfixe de tables `oc_`, mêmes contenus FR / EN / AR) :
 
 Guides liés : [déploiement Docker](docker-deployment.md) ·
 [mise en ligne OVHcloud](ovhcloud-deployment.md) ·
-[extension et thème](../plugin-and-theme.md) · [contenus et SEO](../content-and-seo.md) ·
-[schéma de la base de données](../database-schema.fr.md).
+[extension et thème](plugin-and-theme.md) · [contenus et SEO](content-and-seo.md) ·
+[schéma de la base de données](database-schema.md).
 
 ## Sommaire
 
@@ -59,7 +59,7 @@ déjà prêts à servir, et les polices sont auto-hébergées dans le thème. Il
 lancer PHPCS (§ 8.3).
 
 Extensions WordPress utilisées (toutes gratuites et libres, détail dans la
-[note technique](../technical-brief.md)) :
+[note technique](technical-brief.md)) :
 
 | Extension / thème | Slug wordpress.org | Installée par `bootstrap.sh` | Rôle |
 |---|---|---|---|
@@ -289,7 +289,7 @@ wp option update blog_public 0   # pas d'indexation en local
 `wp pcc languages` et `wp pcc seed` sont les commandes d'initialisation du projet (fournies par
 l'extension `printing-company-core`). Il n'y a **pas d'autre migration** : l'extension ne crée
 aucune table, ses données sont dans les tables WordPress (voir
-[schéma de la base](../database-schema.fr.md)).
+[schéma de la base](database-schema.md)).
 
 ### 5.9 Permissions des fichiers
 
@@ -342,7 +342,7 @@ Ouvrir http://oasis.test. Administration : http://oasis.test/wp-admin.
 11. Réglages PHP : dans `xampp/php/php.ini`, mettre les valeurs du § 3.3, puis redémarrer
     Apache.
 12. Langues et contenus : lancer `wp pcc languages` puis `wp pcc seed` avec WP-CLI
-    (installer WP-CLI : https://wp-cli.org/), ou suivre [contenus et SEO](../content-and-seo.md).
+    (installer WP-CLI : https://wp-cli.org/), ou suivre [contenus et SEO](content-and-seo.md).
 
 **Facultatif : domaine local `oasis.test` avec XAMPP.**
 
@@ -405,7 +405,7 @@ Modèle : `.env.example`. **Ne jamais committer `.env`.**
 - *Oasis Couleurs > Réglages* : coordonnées, e-mail de notification, limites des pièces jointes.
 - *Oasis Couleurs > Apparence du site* : style actif (CMJN, Prestige, Nature…).
 - *Langues* (Polylang) : français par défaut, URL « nom du dossier » (`/en/`, `/ar/`).
-- Détails : [extension et thème](../plugin-and-theme.md), [guide d'administration](../guide-administration.md).
+- Détails : [extension et thème](plugin-and-theme.md), [guide d'administration](administration-guide.md).
 
 ---
 
@@ -453,7 +453,7 @@ composer global require --dev wp-coding-standards/wpcs dealerdirect/phpcodesniff
    Printing Company Core actives ; *Apparence > Thèmes* : Oasis Couleurs actif.
 3. *Outils > Santé du site > Informations > Serveur* : PHP 8.1 ou plus ; « Taille maximale de
    téléversement » 16 Mo.
-4. Faire la recette locale décrite dans [extension et thème, § 6](../plugin-and-theme.md#6-tests)
+4. Faire la recette locale décrite dans [extension et thème, § 6](plugin-and-theme.md#6-tests)
    (formulaire de devis, pièce jointe refusée, dossier privé en 403…).
 5. `php tests/unit.php && php tests/content.php` : 0 échec.
 
@@ -496,4 +496,4 @@ mariadb -u oasis_wp -p -h localhost oasis_wp -e 'SHOW TABLES;'
 | E-mails absents (Docker) | Mailpit | ouvrir http://localhost:8025 ; vérifier `WP_ENVIRONMENT_TYPE` = `local` |
 
 Plus de cas : [Déploiement Docker, § 10](docker-deployment.md#10-dépannage) et
-[sauvegarde et maintenance, § 9](../sauvegarde-et-maintenance.md#9-problèmes-courants).
+[sauvegarde et maintenance, § 9](backup-and-maintenance.md#9-problèmes-courants).

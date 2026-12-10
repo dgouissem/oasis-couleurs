@@ -1,6 +1,6 @@
 # Database schema
 
-*Version française : [../database-schema.fr.md](../database-schema.fr.md)*
+*Version française : [../fr/database-schema.md](../fr/database-schema.md)*
 
 This document describes the MariaDB/MySQL database of oasiscouleurs.com:
 architecture, entity-relationship diagrams, details of every table (columns, types,
@@ -1031,6 +1031,6 @@ docker compose run --rm wpcli wp db export - --no-data > schema.sql   # structur
 ```
 
 Compare with § 4, then update **both versions** of this document (French: reference,
-`docs/database-schema.fr.md`; English: this file), diagrams included. For a new plugin
+`docs/fr/database-schema.md`; English: this file), diagrams included. For a new plugin
 meta key or option, update § 5 (keys are declared in `includes/class-fields.php`,
 `class-forms.php`, `class-settings.php` and `class-theme-styles.php`).

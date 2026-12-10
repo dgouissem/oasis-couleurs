@@ -1,6 +1,6 @@
 # Extension `printing-company-core` et thème enfant `oasis-couleurs` (étape 2)
 
-*English version: [en/plugin-and-theme.md](en/plugin-and-theme.md)*
+*English version: [../en/plugin-and-theme.md](../en/plugin-and-theme.md)*
 
 Ce document décrit ce que font l'extension métier et le thème enfant, comment
 les utiliser dans l'administration, et comment les tester en local.
@@ -79,7 +79,7 @@ Codes courts (bloc « Code court ») : `[pcc_quote_form]`, `[pcc_contact_form]`,
   administrateur ou un éditeur, toujours en téléchargement (jamais affichés).
 - Recommandé en production : stocker ces fichiers **hors du dossier `www`** en ajoutant
   dans `wp-config.php` : `define( 'PCC_PRIVATE_DIR', '/homez.xxx/votrecompte/pcc-private' );`
-  (chemin exact : [mise en ligne, § 5.7.3](fr/ovhcloud-deployment.md#573-pièces-jointes-des-devis-hors-de-www-recommandé)).
+  (chemin exact : [mise en ligne, § 5.7.3](ovhcloud-deployment.md#573-pièces-jointes-des-devis-hors-de-www-recommandé)).
 - Seuls les administrateurs et éditeurs voient les demandes (capacités dédiées).
 
 ### RGPD
@@ -112,7 +112,7 @@ Codes courts (bloc « Code court ») : `[pcc_quote_form]`, `[pcc_contact_form]`,
   site », aperçu en direct) ; la section « Oasis Couleurs » du thème n'y apparaît plus
   quand l'extension est active. Au premier chargement, le style « Oasis Couleurs (CMJN) »
   reprend les couleurs et options déjà réglées dans le Personnalisateur. Styles prêts à
-  l'emploi : 6, dont les chartes Prestige et Nature ([chartes-graphiques.md](chartes-graphiques.md)) ;
+  l'emploi : 6, dont les chartes Prestige et Nature ([chartes graphiques](brand-guidelines.md)) ;
   la clé `seen` du stockage ajoute une seule fois aux sites existants ceux qui arrivent
   avec une mise à jour.
   Le thème lit les valeurs avec `oasis_couleurs_setting()` (→ `pcc_style_value()`) et
@@ -150,7 +150,7 @@ Codes courts (bloc « Code court ») : `[pcc_quote_form]`, `[pcc_contact_form]`,
 - Accessibilité : focus clavier visible, cibles tactiles ≥ 40 px, contrastes AA,
   animations désactivées si le visiteur le demande (`prefers-reduced-motion`).
 
-![Apparence du site : liste des styles](apercu-apparence-styles.png)
+![Apparence du site : liste des styles](../assets/apercu-apparence-styles.png)
 
 ## 5. Traductions
 
@@ -184,5 +184,5 @@ Recette manuelle en local (à faire après `bootstrap.sh`) :
    privée montre toujours l'ancien style, activer, puis réactiver « Oasis Couleurs (CMJN) ».
 
 Aperçus (approximatifs : générés sans GeneratePress, seulement avec les styles du thème
-et de l'extension) : [français, ordinateur](apercu-fr-ordinateur.png) ·
-[arabe, mobile](apercu-ar-mobile.png).
+et de l'extension) : [français, ordinateur](../assets/apercu-fr-ordinateur.png) ·
+[arabe, mobile](../assets/apercu-ar-mobile.png).

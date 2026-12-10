@@ -1,6 +1,6 @@
 # Technical brief – choice of tools (step 1)
 
-*Version française : [../technical-brief.md](../technical-brief.md)*
+*Version française : [../fr/technical-brief.md](../fr/technical-brief.md)*
 
 Project: Oasis Couleurs WordPress site (oasiscouleurs.com)
 Date: 8 December 2026
@@ -172,7 +172,9 @@ Credentials (database, SMTP, WordPress salts) are never in Git: `.env` locally,
 ```
 assets/brand/                     logo and palette
 config/                           PHP settings and mu-plugins of the local site
-docs/                             documentation (this brief, local setup…); docs/en/: English versions
+docs/fr/                          French documentation (reference): this brief, setup, deployment…
+docs/en/                          English versions, same file names
+docs/assets/                      screenshots used by the documentation
 scripts/bootstrap.sh              automatic local installation (WP-CLI)
 wp-content/themes/oasis-couleurs/ child theme
 wp-content/plugins/printing-company-core/ business plugin

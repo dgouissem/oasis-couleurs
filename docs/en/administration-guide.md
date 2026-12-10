@@ -1,6 +1,6 @@
 # Content administration guide
 
-*Version française : [../guide-administration.md](../guide-administration.md)*
+*Version française : [../fr/administration-guide.md](../fr/administration-guide.md)*
 
 For the Oasis Couleurs team: how to edit the site https://oasiscouleurs.com without any
 programming knowledge. Everything is done in the WordPress administration.

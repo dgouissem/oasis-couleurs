@@ -1,10 +1,10 @@
 # Liste de contrôle avant la mise en ligne
 
-*English version: [en/go-live-checklist.md](en/go-live-checklist.md)*
+*English version: [../en/go-live-checklist.md](../en/go-live-checklist.md)*
 
 À imprimer ou copier, et cocher dans l'ordre. Les références renvoient au
-[guide de mise en ligne](fr/ovhcloud-deployment.md) (MEL), au [guide d'administration](guide-administration.md)
-(ADM), au guide [sauvegarde et maintenance](sauvegarde-et-maintenance.md) (SAV) et au document
+[guide de mise en ligne](ovhcloud-deployment.md) (MEL), au [guide d'administration](administration-guide.md)
+(ADM), au guide [sauvegarde et maintenance](backup-and-maintenance.md) (SAV) et au document
 [contenus et SEO](content-and-seo.md) (SEO).
 
 ## A. Informations à fournir par Oasis Couleurs (bloquant)

@@ -1,6 +1,6 @@
 # French, English and Arabic content, and SEO (step 3)
 
-*Version française : [../content-and-seo.md](../content-and-seo.md)*
+*Version française : [../fr/content-and-seo.md](../fr/content-and-seo.md)*
 
 This document explains what the site contains in the three languages, how to import it,
 what remains to be completed before going live, and how search engine optimisation is set up.

@@ -339,7 +339,7 @@ final class Theme_Styles {
 					)
 				),
 			),
-			// Brand guide: docs/chartes-graphiques.md, section "Prestige".
+			// Brand guide: docs/fr/brand-guidelines.md, section "Prestige".
 			'prestige' => array(
 				'name'   => 'Prestige (navy and gold)',
 				'values' => array_merge(
@@ -362,7 +362,7 @@ final class Theme_Styles {
 					)
 				),
 			),
-			// Brand guide: docs/chartes-graphiques.md, section "Nature".
+			// Brand guide: docs/fr/brand-guidelines.md, section "Nature".
 			'nature'   => array(
 				'name'   => 'Nature (green and kraft)',
 				'values' => array_merge(

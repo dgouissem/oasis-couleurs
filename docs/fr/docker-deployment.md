@@ -10,7 +10,7 @@ l'étape 1) et la **configuration Docker de production** (`Dockerfile`,
 Guides liés : [installation locale (toutes méthodes)](local-development-setup.md) ·
 [mise en ligne OVHcloud](ovhcloud-deployment.md) (dont le
 [déploiement Docker sur VPS](ovhcloud-deployment.md#7-variante-c--docker-sur-vps-ou-public-cloud)) ·
-[sauvegarde et maintenance](../sauvegarde-et-maintenance.md).
+[sauvegarde et maintenance](backup-and-maintenance.md).
 
 ## Sommaire
 

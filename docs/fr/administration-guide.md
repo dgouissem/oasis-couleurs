@@ -1,12 +1,12 @@
 # Guide d'administration des contenus
 
-*English version: [en/administration-guide.md](en/administration-guide.md)*
+*English version: [../en/administration-guide.md](../en/administration-guide.md)*
 
 Pour l'équipe d'Oasis Couleurs : comment modifier le site https://oasiscouleurs.com sans
 connaissances en programmation. Tout se fait dans l'administration WordPress.
 
 Détails techniques (champs, codes courts, sécurité) : [extension et thème](plugin-and-theme.md).
-Sauvegardes et mises à jour : [sauvegarde et maintenance](sauvegarde-et-maintenance.md).
+Sauvegardes et mises à jour : [sauvegarde et maintenance](backup-and-maintenance.md).
 
 ## 1. Se connecter
 
@@ -44,7 +44,7 @@ langues) y est enregistré, même si l'e-mail de notification n'est pas parti.
 
 Les pièces jointes sont des fichiers de clients : ne les ouvrir que si on en attend, et ne
 jamais les transférer hors de l'entreprise. Durée de conservation et demandes RGPD :
-[sauvegarde et maintenance, § 8](sauvegarde-et-maintenance.md#8-rgpd--demandes-et-données-personnelles).
+[sauvegarde et maintenance, § 8](backup-and-maintenance.md#8-rgpd--demandes-et-données-personnelles).
 
 E-mail qui reçoit les notifications : *Oasis Couleurs > Réglages*.
 
@@ -191,7 +191,7 @@ de copyright) et CSS additionnel. Les visiteurs voient le **style actif**.
 Six styles prêts à l'emploi sont fournis : *Oasis Couleurs (CMJN)* (celui d'origine),
 *Élégant (noir et blanc)*, *Convivial (arrondi, cyan)*, *Lisibilité renforcée*, et deux
 chartes graphiques complètes, *Prestige (marine et or)* et *Nature (vert et kraft)*,
-décrites dans [chartes-graphiques.md](chartes-graphiques.md). Un style prêt à l'emploi
+décrites dans [chartes graphiques](brand-guidelines.md). Un style prêt à l'emploi
 ajouté par une mise à jour apparaît automatiquement dans la liste (sans être activé) ;
 un style supprimé ne revient pas, sauf avec « Rajouter les styles prêts à l'emploi ».
 
@@ -234,4 +234,4 @@ l'éviter, ou ajouter une redirection depuis l'ancienne adresse.
 - Sauvegarde avant toute modification importante (*Réglages > Sauvegardes UpdraftPlus >
   Sauvegarder maintenant*).
 - Les mises à jour de WordPress et des extensions sont faites par l'administrateur
-  ([sauvegarde et maintenance, § 6](sauvegarde-et-maintenance.md#6-mises-à-jour)).
+  ([sauvegarde et maintenance, § 6](backup-and-maintenance.md#6-mises-à-jour)).

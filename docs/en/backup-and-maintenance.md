@@ -1,6 +1,6 @@
 # Backups, restoring and maintenance
 
-*Version française : [../sauvegarde-et-maintenance.md](../sauvegarde-et-maintenance.md)*
+*Version française : [../fr/backup-and-maintenance.md](../fr/backup-and-maintenance.md)*
 
 This guide is for the person who maintains the site https://oasiscouleurs.com after it goes
 live ([go-live guide](ovhcloud-deployment.md)). Everything is done with free tools:

@@ -1,6 +1,6 @@
 # `printing-company-core` plugin and `oasis-couleurs` child theme (step 2)
 
-*Version française : [../plugin-and-theme.md](../plugin-and-theme.md)*
+*Version française : [../fr/plugin-and-theme.md](../fr/plugin-and-theme.md)*
 
 This document describes what the business plugin and the child theme do, how to use
 them in the administration, and how to test them locally.
@@ -147,7 +147,7 @@ Shortcodes ("Shortcode" block): `[pcc_quote_form]`, `[pcc_contact_form]`,
 - Accessibility: visible keyboard focus, touch targets ≥ 40 px, AA contrast, animations
   disabled when the visitor asks for it (`prefers-reduced-motion`).
 
-![Site appearance: list of styles](../apercu-apparence-styles.png)
+![Site appearance: list of styles](../assets/apercu-apparence-styles.png)
 
 ## 5. Translations
 
@@ -181,5 +181,5 @@ Manual acceptance test locally (after `bootstrap.sh`):
    the previous style, activate it, then activate "Oasis Couleurs (CMYK)" again.
 
 Previews (approximate: generated without GeneratePress, only with the theme and plugin
-styles): [French, desktop](../apercu-fr-ordinateur.png) ·
-[Arabic, mobile](../apercu-ar-mobile.png).
+styles): [French, desktop](../assets/apercu-fr-ordinateur.png) ·
+[Arabic, mobile](../assets/apercu-ar-mobile.png).

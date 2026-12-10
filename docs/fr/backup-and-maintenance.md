@@ -1,9 +1,9 @@
 # Sauvegardes, restauration et maintenance
 
-*English version: [en/backup-and-maintenance.md](en/backup-and-maintenance.md)*
+*English version: [../en/backup-and-maintenance.md](../en/backup-and-maintenance.md)*
 
 Ce guide s'adresse à la personne qui entretient le site https://oasiscouleurs.com après sa
-mise en ligne ([guide de mise en ligne](fr/ovhcloud-deployment.md)). Tout se fait avec des
+mise en ligne ([guide de mise en ligne](ovhcloud-deployment.md)). Tout se fait avec des
 outils gratuits : UpdraftPlus (gratuit), les sauvegardes incluses dans l'hébergement
 OVHcloud, phpMyAdmin et FileZilla.
 
@@ -105,7 +105,7 @@ elle n'est plus sur le serveur.
 
 ### 4.5 Repartir de zéro (hébergement perdu, piratage)
 
-1. Nouvel hébergement / base vides, § 5.4 du [guide de mise en ligne](fr/ovhcloud-deployment.md).
+1. Nouvel hébergement / base vides, § 5.4 du [guide de mise en ligne](ovhcloud-deployment.md).
 2. Installer WordPress en français, puis UpdraftPlus, le connecter au même Google Drive /
    Dropbox, **Récupérer les sauvegardes distantes**, et restaurer tout.
 3. Ou : réinstaller à partir de Git + dernier export de base + dernière copie des médias
@@ -189,7 +189,7 @@ sont dans le thème enfant.
 |---|---|
 | Les notifications de devis n'arrivent plus | *Réglages > FluentSMTP > Email Test* ; *Email Logs* pour l'erreur ; mot de passe de l'adresse e-mail changé ? (le mettre à jour dans `wp-config.php`). La demande reste toujours enregistrée dans *Oasis Couleurs > Demandes* |
 | Un client dit que son envoi a échoué | taille ou type de fichier : limites dans *Oasis Couleurs > Réglages* ; trop d'envois depuis la même connexion (limite antispam par heure) |
-| Une page affiche du texte d'une autre langue | la traduction n'existe pas : *Pages*, colonne du drapeau, **+** pour la créer ([guide d'administration](guide-administration.md), § 9) |
+| Une page affiche du texte d'une autre langue | la traduction n'existe pas : *Pages*, colonne du drapeau, **+** pour la créer ([guide d'administration](administration-guide.md), § 9) |
 | Une page traduite renvoie une erreur 404 | *Réglages > Permaliens > Enregistrer* |
 | L'arabe s'affiche de gauche à droite | *Langues* : la langue arabe doit avoir l'option « De droite à gauche » ; vider le cache du navigateur |
 | Message « Le site rencontre des difficultés techniques » | WordPress envoie un e-mail à l'administrateur avec un lien de mode de récupération : l'ouvrir, désactiver l'extension en cause, puis § 4.2 |

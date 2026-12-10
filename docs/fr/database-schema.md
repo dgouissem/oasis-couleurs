@@ -1,6 +1,6 @@
 # Schéma de la base de données
 
-*English version: [en/database-schema.en.md](en/database-schema.en.md)*
+*English version: [../en/database-schema.md](../en/database-schema.md)*
 
 Ce document décrit la base de données MariaDB/MySQL du site oasiscouleurs.com :
 architecture, diagrammes entité-relation, détail de chaque table (colonnes, types,
@@ -965,7 +965,7 @@ bien à The SEO Framework.
 | Identifiants (base, SMTP, clés) | `wp-config.php` | aucun |
 
 Une sauvegarde complète comprend donc la base **et** `wp-content/uploads/` (dont
-`pcc-private`) : voir [sauvegarde-et-maintenance.md](sauvegarde-et-maintenance.md).
+`pcc-private`) : voir [sauvegarde et maintenance](backup-and-maintenance.md).
 
 ## 10. Requêtes SQL utiles
 
@@ -1039,7 +1039,7 @@ docker compose run --rm wpcli wp db export - --no-data > schema.sql   # structur
 ```
 
 Comparer avec le § 4, puis mettre à jour **les deux versions** de ce document
-(français : référence ; anglais : `docs/en/database-schema.en.md`), diagrammes compris.
+(français : référence ; anglais : `docs/en/database-schema.md`), diagrammes compris.
 Pour une nouvelle métadonnée ou option de l'extension, mettre à jour le § 5 (les clés
 sont déclarées dans `includes/class-fields.php`, `class-forms.php`,
 `class-settings.php` et `class-theme-styles.php`).

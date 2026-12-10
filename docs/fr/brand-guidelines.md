@@ -1,9 +1,9 @@
 # Chartes graphiques des styles du site
 
-*English version: [en/brand-guidelines.md](en/brand-guidelines.md)*
+*English version: [../en/brand-guidelines.md](../en/brand-guidelines.md)*
 
 Le site propose plusieurs **styles** dans *Oasis Couleurs > Apparence du site* (voir le
-[guide d'administration](guide-administration.md), §12). Ce document décrit les trois
+[guide d'administration](administration-guide.md), §12). Ce document décrit les trois
 chartes complètes : la charte principale **Oasis Couleurs (CMJN)**, issue du logo, et deux
 chartes alternatives, **Prestige** et **Nature**. Elles s'activent en un clic, avec un
 aperçu privé avant l'activation.
@@ -83,7 +83,7 @@ proche. Formes douces, typographie arrondie.
 ## Aperçus
 
 Générés avec un thème parent simplifié (sans GeneratePress) : l'allure générale est juste,
-pas chaque détail. [Prestige](apercu-style-prestige.png) · [Nature, bas de page](apercu-style-nature.png)
+pas chaque détail. [Prestige](../assets/apercu-style-prestige.png) · [Nature, bas de page](../assets/apercu-style-nature.png)
 
 ## Modifier ou créer une charte
 

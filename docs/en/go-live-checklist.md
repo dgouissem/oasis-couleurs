@@ -1,6 +1,6 @@
 # Go-live checklist
 
-*Version française : [../checklist-mise-en-ligne.md](../checklist-mise-en-ligne.md)*
+*Version française : [../fr/go-live-checklist.md](../fr/go-live-checklist.md)*
 
 Print or copy it, and tick in order. References point to the
 [go-live guide](ovhcloud-deployment.md) (GL), the [administration guide](administration-guide.md)
